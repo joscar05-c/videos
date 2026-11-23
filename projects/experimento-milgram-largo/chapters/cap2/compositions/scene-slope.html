@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 56px; font-weight: 700; color: #eae4d3; }
+    .step-labels { display: flex; justify-content: space-between; font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #d1d5db; }
+  </style>
+  <div id="root" data-composition-id="scene-slope" data-width="1920" data-height="1080">
+    <div id="c2s-clip" class="clip" data-start="0" data-duration="28.8" data-track-index="0">
+      <div id="c2s-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">CAPÍTULO II · LA PENDIENTE GRADUAL</span>
+          <span class="sub-tag">ESCALADA DE +15V</span>
+        </div>
+        <h2 class="headline">Pendiente suave, no un precipicio moral</h2>
+        <svg width="1550" height="360" viewBox="0 0 1550 360" fill="none">
+          <rect x="2" y="2" width="1546" height="356" rx="10" fill="#111418" stroke="rgba(234,228,211,0.18)" stroke-width="2" />
+          <line x1="60" y1="310" x2="1490" y2="310" stroke="#4B5563" stroke-width="3" />
+          <!-- Ascending staircase line -->
+          <path
+            id="c2s-steps"
+            d="M80 296 L220 296 L220 264 L360 264 L360 232 L500 232 L500 200 L640 200 L640 168 L780 168 L780 136 L920 136 L920 104 L1060 104 L1060 72 L1450 48"
+            stroke="#E09F3E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+            stroke-dasharray="1800" stroke-dashoffset="1650"
+          />
+          <circle id="c2s-end" cx="1450" cy="48" r="14" fill="#F06464" />
+        </svg>
+        <div class="step-labels">
+          <span>15V · COSQUILLEO</span>
+          <span>30V → 45V → 60V</span>
+          <span>CADA SALTO: SOLO +15V</span>
+          <span style="color: #f06464; font-weight: 700;">450V · PELIGRO XXX</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2s-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c2s-steps", { strokeDashoffset: 1650 }, { strokeDashoffset: 0, duration: 13.5, ease: "power1.inOut" }, 12.5);
+    tl.fromTo("#c2s-end", { opacity: 0, scale: 0.5, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1.2, duration: 0.4 }, 25.0);
+    tl.to("#c2s-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 28.62);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-slope"] = tl;
+  </script>
+</template>

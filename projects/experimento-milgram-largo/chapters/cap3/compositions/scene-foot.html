@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 58px; font-weight: 700; color: #eae4d3; }
+    .loop-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .loop-card { background: #111418; border: 1px solid rgba(234, 228, 211, 0.22); border-radius: 10px; padding: 34px 28px; display: flex; flex-direction: column; gap: 14px; }
+    .step-k { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #e09f3e; }
+    .step-t { font-family: "EB Garamond", serif; font-size: 44px; font-weight: 700; color: #f4f1ea; line-height: 1.1; }
+    .step-d { font-size: 28px; line-height: 1.38; color: #b7bec9; }
+  </style>
+  <div id="root" data-composition-id="scene-foot" data-width="1920" data-height="1080">
+    <div id="c3f-clip" class="clip" data-start="0" data-duration="17.4" data-track-index="0">
+      <div id="c3f-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">MECANISMO 02 · PIE EN LA PUERTA</span>
+          <span class="sub-tag">DISONANCIA COGNITIVA</span>
+        </div>
+        <h2 class="headline">02. El Compromiso Escalonado</h2>
+        <div class="loop-grid">
+          <div id="c3f-c1" class="loop-card"><span class="step-k">PASO 1</span><h3 class="step-t">120V aceptados</h3><p class="step-d">Ya diste la descarga hace dos minutos.</p></div>
+          <div id="c3f-c2" class="loop-card" style="border-color: rgba(240,100,100,0.5);"><span class="step-k" style="color: #f06464;">PASO 2</span><h3 class="step-t">¿Parar en 135V?</h3><p class="step-d">Significa admitir que lo anterior estuvo mal.</p></div>
+          <div id="c3f-c3" class="loop-card"><span class="step-k">PASO 3</span><h3 class="step-t">Seguir (+15V)</h3><p class="step-d">El cerebro justifica el siguiente paso.</p></div>
+        </div>
+        <div class="sub-tag">COHERENCIA CON EL PASADO → OBEDIENCIA FUTURA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3f-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c3f-c1", { opacity: 0.25, y: 16 }, { opacity: 1, y: 0, duration: 0.45 }, 3.4);
+    tl.fromTo("#c3f-c2", { opacity: 0.25, y: 16 }, { opacity: 1, y: 0, duration: 0.45 }, 6.8);
+    tl.fromTo("#c3f-c3", { opacity: 0.25, y: 16 }, { opacity: 1, y: 0, duration: 0.45 }, 12.2);
+    tl.to("#c3f-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 17.22);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-foot"] = tl;
+  </script>
+</template>

@@ -1,0 +1,859 @@
+1
+00:00:00,300 --> 00:00:02,688
+Imagina entrar a un laboratorio universitario
+
+2
+00:00:02,700 --> 00:00:03,850
+por cuatro dólares
+
+3
+00:00:04,712 --> 00:00:06,000
+Frente a ti hay una máquina
+
+4
+00:00:06,012 --> 00:00:07,962
+con treinta interruptores metálicos
+
+5
+00:00:08,825 --> 00:00:10,375
+Empiezan en quince voltios
+
+6
+00:00:10,612 --> 00:00:12,400
+y terminan en cuatrocientos cincuenta
+
+7
+00:00:12,638 --> 00:00:13,625
+peligro severo
+
+8
+00:00:14,488 --> 00:00:15,700
+Al otro lado de la pared
+
+9
+00:00:16,025 --> 00:00:17,888
+un desconocido grita de dolor cada
+
+10
+00:00:17,900 --> 00:00:19,425
+vez que se equivoca de respuesta
+
+11
+00:00:19,438 --> 00:00:20,938
+y te ordenan presionar el siguiente
+
+12
+00:00:20,950 --> 00:00:22,875
+interruptor Tú te detendrías
+
+13
+00:00:23,112 --> 00:00:23,562
+verdad
+
+14
+00:00:24,450 --> 00:00:25,888
+Antes de iniciar el estudio
+
+15
+00:00:26,150 --> 00:00:28,300
+cuarenta psiquiatras predijeron que casi nadie
+
+16
+00:00:28,312 --> 00:00:29,375
+llegaría al final
+
+17
+00:00:30,238 --> 00:00:31,588
+Menos del uno por ciento
+
+18
+00:00:31,812 --> 00:00:33,125
+solo casos extremos
+
+19
+00:00:33,988 --> 00:00:35,862
+Pero se equivocaron por completo
+
+20
+00:00:36,725 --> 00:00:38,425
+En 1961
+
+21
+00:00:38,650 --> 00:00:39,900
+en la Universidad de Yale
+
+22
+00:00:40,200 --> 00:00:42,225
+el psicólogo Stanley Milgram demostró que
+
+23
+00:00:42,238 --> 00:00:43,625
+el sesenta y cinco por ciento
+
+24
+00:00:43,638 --> 00:00:46,475
+de personas completamente normales presionó hasta
+
+25
+00:00:46,488 --> 00:00:47,550
+la descarga máxima
+
+26
+00:00:47,838 --> 00:00:49,150
+solo porque un hombre con bata
+
+27
+00:00:49,162 --> 00:00:50,112
+blanca les repitió
+
+28
+00:00:50,375 --> 00:00:52,412
+el experimento requiere que continúe
+
+29
+00:00:53,275 --> 00:00:55,175
+Lo que descubrió aquel verano todavía
+
+30
+00:00:55,188 --> 00:00:57,262
+explica cómo obedecemos hoy sin darnos
+
+31
+00:00:57,275 --> 00:00:57,812
+cuenta
+
+32
+00:00:59,600 --> 00:01:01,688
+En julio de 1961
+
+33
+00:01:01,950 --> 00:01:03,562
+en New Haven Connecticut
+
+34
+00:01:03,812 --> 00:01:05,438
+apareció un pequeño anuncio en el
+
+35
+00:01:05,450 --> 00:01:06,475
+periódico local
+
+36
+00:01:07,338 --> 00:01:09,825
+Ofrecían cuatro dólares más cincuenta centavos
+
+37
+00:01:09,838 --> 00:01:11,575
+de transporte por participar una hora
+
+38
+00:01:11,588 --> 00:01:13,462
+en un estudio sobre la memoria
+
+39
+00:01:13,475 --> 00:01:15,038
+y el aprendizaje en la Universidad
+
+40
+00:01:15,050 --> 00:01:15,675
+de Yale
+
+41
+00:01:16,538 --> 00:01:19,488
+No buscaban estudiantes impresionables ni criminales
+
+42
+00:01:20,350 --> 00:01:22,512
+Respondieron obreros oficinistas
+
+43
+00:01:22,750 --> 00:01:25,312
+maestros ingenieros y vendedores entre veinte
+
+44
+00:01:25,325 --> 00:01:26,412
+y cincuenta años
+
+45
+00:01:27,275 --> 00:01:29,438
+Al llegar el participante conocía al
+
+46
+00:01:29,450 --> 00:01:30,312
+otro voluntario
+
+47
+00:01:30,575 --> 00:01:31,950
+un hombre amable de cuarenta y
+
+48
+00:01:31,962 --> 00:01:33,438
+siete años llamado Wallace
+
+49
+00:01:33,688 --> 00:01:34,262
+contable
+
+50
+00:01:34,538 --> 00:01:36,288
+con aspecto tranquilo y un historial
+
+51
+00:01:36,300 --> 00:01:38,638
+médico que mencionaría más tarde problemas
+
+52
+00:01:38,650 --> 00:01:39,700
+leves del corazón
+
+53
+00:01:40,562 --> 00:01:42,388
+El sorteo para decidir quién sería
+
+54
+00:01:42,400 --> 00:01:44,500
+maestro y quién alumno parecía limpio
+
+55
+00:01:45,362 --> 00:01:46,925
+En realidad estaba amañado
+
+56
+00:01:47,225 --> 00:01:48,900
+ambos papeles decían maestro
+
+57
+00:01:49,762 --> 00:01:52,175
+El participante siempre terminaba sentado frente
+
+58
+00:01:52,188 --> 00:01:53,075
+a los interruptores
+
+59
+00:01:53,362 --> 00:01:55,088
+el contable era un actor entrenado
+
+60
+00:01:55,100 --> 00:01:55,850
+por Milgram
+
+61
+00:01:56,712 --> 00:01:57,950
+A Wallace lo ataban a una
+
+62
+00:01:57,962 --> 00:01:59,425
+silla en otra habitación con un
+
+63
+00:01:59,438 --> 00:02:00,688
+electrodo en la muñeca
+
+64
+00:02:01,550 --> 00:02:02,662
+Para darle realismo
+
+65
+00:02:02,925 --> 00:02:05,150
+el participante recibía una descarga real
+
+66
+00:02:05,162 --> 00:02:06,588
+de cuarenta y cinco voltios en
+
+67
+00:02:06,600 --> 00:02:07,512
+su propia mano
+
+68
+00:02:08,375 --> 00:02:10,425
+Era suficiente para doler y convencerle
+
+69
+00:02:10,438 --> 00:02:11,938
+de que el aparato funcionaba
+
+70
+00:02:12,800 --> 00:02:13,812
+Pero al otro lado de la
+
+71
+00:02:13,825 --> 00:02:15,462
+pared no había cables conectados a
+
+72
+00:02:15,462 --> 00:02:16,512
+ninguna corriente
+
+73
+00:02:17,375 --> 00:02:19,462
+Solo había un magnetófono con respuestas
+
+74
+00:02:19,475 --> 00:02:21,062
+grabadas que iban desde un quejido
+
+75
+00:02:21,075 --> 00:02:22,162
+leve a los setenta y cinco
+
+76
+00:02:22,175 --> 00:02:22,662
+voltios
+
+77
+00:02:22,950 --> 00:02:24,625
+golpes desesperados en el muro a
+
+78
+00:02:24,612 --> 00:02:25,462
+los trescientos
+
+79
+00:02:25,725 --> 00:02:27,412
+hasta un silencio absoluto a partir
+
+80
+00:02:27,425 --> 00:02:28,725
+de los trescientos treinta
+
+81
+00:02:30,400 --> 00:02:31,850
+Por qué casi nadie se levantó
+
+82
+00:02:31,862 --> 00:02:32,725
+al primer grito
+
+83
+00:02:33,588 --> 00:02:35,600
+Porque el experimento estaba diseñado como
+
+84
+00:02:35,612 --> 00:02:36,675
+una pendiente suave
+
+85
+00:02:36,912 --> 00:02:38,162
+no como un precipicio
+
+86
+00:02:39,025 --> 00:02:41,688
+Ningún sujeto empezó dando cuatrocientos cincuenta
+
+87
+00:02:41,700 --> 00:02:42,312
+voltios
+
+88
+00:02:43,175 --> 00:02:44,538
+Empezaron con quince
+
+89
+00:02:45,400 --> 00:02:46,712
+Apenas un cosquilleo
+
+90
+00:02:47,575 --> 00:02:48,450
+Luego treinta
+
+91
+00:02:49,312 --> 00:02:50,688
+Luego cuarenta y cinco
+
+92
+00:02:51,550 --> 00:02:53,562
+Cada paso añadía solo quince voltios
+
+93
+00:02:53,575 --> 00:02:54,462
+más que el anterior
+
+94
+00:02:54,788 --> 00:02:57,412
+una diferencia moralmente diminuta en comparación
+
+95
+00:02:57,425 --> 00:02:58,538
+con el salto previo
+
+96
+00:02:59,400 --> 00:03:00,575
+Cuando el maestro dudaba
+
+97
+00:03:00,838 --> 00:03:02,900
+el investigador un profesor de biología
+
+98
+00:03:02,912 --> 00:03:04,012
+llamado John Williams
+
+99
+00:03:04,312 --> 00:03:06,150
+vestido con bata gris de laboratorio
+
+100
+00:03:06,162 --> 00:03:07,225
+y tono imperturbable
+
+101
+00:03:07,538 --> 00:03:08,862
+no lo amenazaba con armas ni
+
+102
+00:03:08,875 --> 00:03:09,638
+con cárcel
+
+103
+00:03:10,500 --> 00:03:13,388
+Tenía exactamente cuatro frases progresivas escritas
+
+104
+00:03:13,400 --> 00:03:14,038
+en protocolo
+
+105
+00:03:14,300 --> 00:03:14,575
+Uno
+
+106
+00:03:14,812 --> 00:03:16,150
+Por favor continúe
+
+107
+00:03:17,012 --> 00:03:17,450
+Dos
+
+108
+00:03:17,700 --> 00:03:20,000
+El experimento requiere que usted continúe
+
+109
+00:03:20,862 --> 00:03:21,312
+Tres
+
+110
+00:03:21,600 --> 00:03:24,012
+Es absolutamente esencial que usted continúe
+
+111
+00:03:24,875 --> 00:03:25,375
+Cuatro
+
+112
+00:03:25,688 --> 00:03:26,700
+No tiene otra opción
+
+113
+00:03:27,038 --> 00:03:28,000
+debe continuar
+
+114
+00:03:28,862 --> 00:03:30,850
+Si el voluntario seguía negándose tras
+
+115
+00:03:30,862 --> 00:03:31,712
+la cuarta frase
+
+116
+00:03:31,938 --> 00:03:33,675
+el estudio terminaba al instante
+
+117
+00:03:34,538 --> 00:03:36,112
+Podían irse en cualquier momento y
+
+118
+00:03:36,112 --> 00:03:37,312
+quedarse con el dinero
+
+119
+00:03:38,175 --> 00:03:38,888
+Y aun así
+
+120
+00:03:39,212 --> 00:03:40,475
+el ochenta y dos por ciento
+
+121
+00:03:40,488 --> 00:03:42,312
+cruzó los ciento cincuenta voltios
+
+122
+00:03:42,650 --> 00:03:44,812
+cuando Wallace exigía que lo liberaran
+
+123
+00:03:45,675 --> 00:03:47,188
+Una vez pasado ese umbral
+
+124
+00:03:47,488 --> 00:03:49,350
+casi todos siguieron hasta el interruptor
+
+125
+00:03:49,362 --> 00:03:51,700
+final de cuatrocientos cincuenta voltios marcado
+
+126
+00:03:51,712 --> 00:03:53,100
+con tres equis rojas
+
+127
+00:03:53,962 --> 00:03:54,625
+Sudaban
+
+128
+00:03:54,862 --> 00:03:55,412
+temblaban
+
+129
+00:03:55,650 --> 00:03:57,725
+reían nerviosos o suplicaban al profesor
+
+130
+00:03:57,738 --> 00:03:59,425
+que revisara la habitación contigua
+
+131
+00:03:59,725 --> 00:04:01,412
+pero sus dedos seguían bajando las
+
+132
+00:04:01,425 --> 00:04:02,188
+palancas
+
+133
+00:04:03,900 --> 00:04:06,175
+Milgram repitió el experimento en diecinueve
+
+134
+00:04:06,188 --> 00:04:08,612
+variaciones con más de setecientas personas
+
+135
+00:04:09,475 --> 00:04:10,912
+Y lo que encontró desmonta la
+
+136
+00:04:10,925 --> 00:04:12,550
+idea cómoda de que solo obedecen
+
+137
+00:04:12,562 --> 00:04:13,825
+las personas crueles
+
+138
+00:04:14,688 --> 00:04:16,862
+Cuatro mecanismos explican lo ocurrido
+
+139
+00:04:17,138 --> 00:04:18,912
+Primero el Estado Agéntico
+
+140
+00:04:19,162 --> 00:04:20,838
+en lugar de sentirse autor moral
+
+141
+00:04:20,850 --> 00:04:21,600
+de sus actos
+
+142
+00:04:21,888 --> 00:04:24,200
+el sujeto transfiere la responsabilidad hacia
+
+143
+00:04:24,212 --> 00:04:25,400
+quien dirige el cuarto
+
+144
+00:04:26,262 --> 00:04:27,838
+Yo solo cumplo con mi parte
+
+145
+00:04:28,075 --> 00:04:30,062
+pensaban cuando el investigador aseguraba
+
+146
+00:04:30,325 --> 00:04:32,025
+yo asumo toda la responsabilidad
+
+147
+00:04:32,888 --> 00:04:33,550
+Segundo
+
+148
+00:04:33,775 --> 00:04:35,438
+el Compromiso Escalonado o pie en
+
+149
+00:04:35,450 --> 00:04:35,975
+la puerta
+
+150
+00:04:36,238 --> 00:04:37,875
+si ya aceptaste dar ciento veinte
+
+151
+00:04:37,888 --> 00:04:39,250
+voltios hace dos minutos
+
+152
+00:04:39,575 --> 00:04:41,362
+detenerte en ciento treinta y cinco
+
+153
+00:04:41,375 --> 00:04:42,562
+te obliga a admitir que lo
+
+154
+00:04:42,575 --> 00:04:44,250
+que hiciste antes ya estuvo mal
+
+155
+00:04:45,112 --> 00:04:47,125
+Para evitar esa disonancia cognitiva
+
+156
+00:04:47,388 --> 00:04:49,500
+el cerebro justifica el siguiente paso
+
+157
+00:04:50,362 --> 00:04:50,925
+Tercero
+
+158
+00:04:51,162 --> 00:04:52,425
+Autoridad Institucional
+
+159
+00:04:52,662 --> 00:04:54,225
+cuando Milgram sacó el estudio de
+
+160
+00:04:54,238 --> 00:04:56,012
+la prestigiosa Universidad de Yale y
+
+161
+00:04:56,012 --> 00:04:57,675
+lo trasladó a una oficina anodina
+
+162
+00:04:57,688 --> 00:04:59,975
+en Bridgeport bajo una supuesta firma
+
+163
+00:04:59,988 --> 00:05:00,438
+privada
+
+164
+00:05:00,762 --> 00:05:02,712
+la obediencia total cayó del sesenta
+
+165
+00:05:02,725 --> 00:05:03,950
+y cinco al cuarenta y siete
+
+166
+00:05:03,962 --> 00:05:05,312
+coma cinco por ciento
+
+167
+00:05:06,200 --> 00:05:07,662
+El edificio y la bata daban
+
+168
+00:05:07,675 --> 00:05:08,638
+permiso moral
+
+169
+00:05:09,500 --> 00:05:10,025
+Cuarto
+
+170
+00:05:10,250 --> 00:05:12,112
+Distancia Psicológica y Proximidad
+
+171
+00:05:12,375 --> 00:05:14,600
+cuando el maestro debía forzar físicamente
+
+172
+00:05:14,612 --> 00:05:15,900
+la mano del alumno sobre una
+
+173
+00:05:15,912 --> 00:05:16,788
+placa eléctrica
+
+174
+00:05:17,062 --> 00:05:18,788
+la obediencia cayó al treinta por
+
+175
+00:05:18,800 --> 00:05:19,362
+ciento
+
+176
+00:05:20,225 --> 00:05:22,088
+Y cuando dos compañeros cómplices se
+
+177
+00:05:22,100 --> 00:05:24,312
+negaban a continuar delante del participante
+
+178
+00:05:24,625 --> 00:05:26,325
+el noventa por ciento también se
+
+179
+00:05:26,338 --> 00:05:27,012
+rebelaba
+
+180
+00:05:27,875 --> 00:05:29,788
+Ver a una sola persona desobedecer
+
+181
+00:05:29,800 --> 00:05:30,812
+rompe el hechizo
+
+182
+00:05:32,500 --> 00:05:34,012
+Hoy nadie te pide presionar un
+
+183
+00:05:34,025 --> 00:05:35,775
+generador de descargas en Yale
+
+184
+00:05:36,638 --> 00:05:38,550
+Pero los mismos cuatro resortes siguen
+
+185
+00:05:38,562 --> 00:05:39,512
+operando cada día
+
+186
+00:05:39,825 --> 00:05:41,825
+en decisiones corporativas donde así lo
+
+187
+00:05:41,838 --> 00:05:42,700
+pide dirección
+
+188
+00:05:43,025 --> 00:05:44,675
+en dinámicas de grupo donde nadie
+
+189
+00:05:44,688 --> 00:05:45,950
+quiere ser el primero en decir
+
+190
+00:05:45,962 --> 00:05:46,962
+que algo no está bien
+
+191
+00:05:47,262 --> 00:05:49,325
+o en peticiones escalonadas que empiezan
+
+192
+00:05:49,338 --> 00:05:50,500
+siendo inofensivas
+
+193
+00:05:51,362 --> 00:05:52,938
+La vacuna práctica que dejan los
+
+194
+00:05:52,950 --> 00:05:54,362
+datos de Milgram es simple pero
+
+195
+00:05:54,375 --> 00:05:54,888
+incómoda
+
+196
+00:05:55,112 --> 00:05:55,600
+primero
+
+197
+00:05:55,900 --> 00:05:57,575
+pregunta en voz alta quién responde
+
+198
+00:05:57,588 --> 00:05:59,500
+realmente por las consecuencias si algo
+
+199
+00:05:59,512 --> 00:06:00,762
+sale mal segundo
+
+200
+00:06:01,062 --> 00:06:02,800
+evalúa cada escalón como si fuera
+
+201
+00:06:02,812 --> 00:06:04,325
+la primera vez que aceptas y
+
+202
+00:06:04,325 --> 00:06:04,850
+tercero
+
+203
+00:06:05,188 --> 00:06:06,788
+recuerda que basta una sola voz
+
+204
+00:06:06,800 --> 00:06:08,425
+disidente para que el noventa por
+
+205
+00:06:08,438 --> 00:06:09,938
+ciento de una sala recupere su
+
+206
+00:06:09,950 --> 00:06:10,600
+criterio
+
+207
+00:06:11,462 --> 00:06:12,712
+Pero qué pasa cuando no hay
+
+208
+00:06:12,725 --> 00:06:14,550
+un profesor con bata blanca dándote
+
+209
+00:06:14,562 --> 00:06:15,062
+órdenes
+
+210
+00:06:15,362 --> 00:06:17,950
+sino siete personas comunes diciendo exactamente
+
+211
+00:06:17,962 --> 00:06:19,088
+lo contrario de lo que estás
+
+212
+00:06:19,100 --> 00:06:20,638
+viendo con tus propios ojos
+
+213
+00:06:21,500 --> 00:06:23,488
+En el siguiente expediente analizamos el
+
+214
+00:06:23,500 --> 00:06:25,200
+experimento de Solomon Asch sobre la
+
+215
+00:06:25,212 --> 00:06:26,612
+conformidad silenciosa

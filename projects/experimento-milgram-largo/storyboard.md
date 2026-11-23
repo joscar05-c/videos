@@ -73,3 +73,13 @@
   La vacuna práctica que dejan los datos de Milgram es simple pero incómoda: primero, pregunta en voz alta quién responde realmente por las consecuencias si algo sale mal; segundo, evalúa cada escalón como si fuera la primera vez que aceptas; y tercero, recuerda que basta **una sola voz disidente** para que el noventa por ciento de una sala recupere su criterio.
 - `[SCENE: end-card abierta hacia próximo video]`
   Pero ¿qué pasa cuando no hay un profesor con bata blanca dándote órdenes… sino siete personas comunes diciendo exactamente lo contrario de lo que estás viendo con tus propios ojos? En el siguiente expediente analizamos el experimento de Solomon Asch sobre la conformidad silenciosa.
+
+---
+
+## Marcas de Tiempo de YouTube (Render Completo `06:28` · `388.1 s`)
+
+- `00:00` Cold Open — El Experimento de Milgram
+- `00:59` Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa
+- `02:30` Capítulo II — La Escalada y las 4 Órdenes del Protocolo
+- `04:04` Capítulo III — 4 Mecanismos Psicológicos de la Obediencia
+- `05:32` Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)

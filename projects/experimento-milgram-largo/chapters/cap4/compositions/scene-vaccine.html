@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 56px; font-weight: 700; color: #eae4d3; }
+    .rules { display: flex; flex-direction: column; gap: 22px; }
+    .rule-item { background: #111418; border-left: 6px solid #34d399; border-radius: 8px; padding: 26px 32px; display: flex; align-items: center; gap: 28px; }
+    .rule-num { font-family: "IBM Plex Mono", monospace; font-size: 32px; font-weight: 700; color: #34d399; min-width: 72px; }
+    .rule-txt { font-size: 34px; font-weight: 600; color: #f4f1ea; line-height: 1.25; }
+  </style>
+  <div id="root" data-composition-id="scene-vaccine" data-width="1920" data-height="1080">
+    <div id="c4v-clip" class="clip" data-start="0" data-duration="20.1" data-track-index="0">
+      <div id="c4v-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">VACUNA PRÁCTICA · 3 PREGUNTAS DE RUPTURA</span>
+          <span class="sub-tag">ANTÍDOTO COGNITIVO</span>
+        </div>
+        <h2 class="headline">Cómo recuperar el control en tres pasos</h2>
+        <div class="rules">
+          <div id="c4v-r1" class="rule-item"><span class="rule-num">01</span><span class="rule-txt">Pregunta en voz alta quién responde si algo sale mal.</span></div>
+          <div id="c4v-r2" class="rule-item"><span class="rule-num">02</span><span class="rule-txt">Evalúa cada escalón como si fuera la primera vez.</span></div>
+          <div id="c4v-r3" class="rule-item"><span class="rule-num">03</span><span class="rule-txt">Recuerda: basta una sola voz disidente para liberar al 90%.</span></div>
+        </div>
+        <div class="sub-tag">BASADO EN LAS 19 VARIACIONES DE STANLEY MILGRAM</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c4v-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c4v-r1", { opacity: 0.25, x: -18 }, { opacity: 1, x: 0, duration: 0.45 }, 4.0);
+    tl.fromTo("#c4v-r2", { opacity: 0.25, x: -18 }, { opacity: 1, x: 0, duration: 0.45 }, 9.8);
+    tl.fromTo("#c4v-r3", { opacity: 0.25, x: -18 }, { opacity: 1, x: 0, duration: 0.45 }, 14.0);
+    tl.to("#c4v-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 19.92);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-vaccine"] = tl;
+  </script>
+</template>

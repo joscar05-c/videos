@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .red-badge { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; background: #9e2a2b; color: #ffffff; padding: 8px 18px; border-radius: 4px; }
+    .rooms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .room-card { background: #111418; border: 1px solid rgba(234, 228, 211, 0.2); border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+    .room-title { font-family: "EB Garamond", serif; font-size: 48px; font-weight: 700; color: #eae4d3; }
+    .room-meta { font-size: 29px; line-height: 1.38; color: #b7bec9; }
+    .slip { background: #eae4d3; color: #16181d; border-radius: 6px; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+    .slip-label { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; }
+    .slip-role { font-family: "IBM Plex Mono", monospace; font-size: 32px; font-weight: 700; color: #9e2a2b; }
+  </style>
+  <div id="root" data-composition-id="scene-rigged" data-width="1920" data-height="1080">
+    <div id="c1r-clip" class="clip" data-start="0" data-duration="29.4" data-track-index="0">
+      <div id="c1r-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">PROTOCOLO DE ASIGNACIÓN · SORTEO AMAÑADO</span>
+          <span id="c1r-badge" class="red-badge">CÓMPLICE ENTRENADO</span>
+        </div>
+        <div class="rooms-grid">
+          <div class="room-card">
+            <div class="mono-tag">VOLUNTARIO REAL</div>
+            <h2 class="room-title">Participante</h2>
+            <p class="room-meta">Siempre terminaba sentado frente a los 30 interruptores del generador.</p>
+            <div id="c1r-slip-a" class="slip"><span class="slip-label">PAPEL #1</span><span class="slip-role">MAESTRO</span></div>
+          </div>
+          <div class="room-card">
+            <div class="mono-tag">ACTOR DE MILGRAM</div>
+            <h2 class="room-title">Sr. Wallace (47 años)</h2>
+            <p class="room-meta">Contable amable que mencionaba problemas leves del corazón.</p>
+            <div id="c1r-slip-b" class="slip"><span class="slip-label">PAPEL #2</span><span id="c1r-fake" class="slip-role">MAESTRO</span></div>
+          </div>
+        </div>
+        <div class="mono-tag">AMBOS PAPELES DECÍAN «MAESTRO» · EL SORTEO ERA FALSO</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c1r-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c1r-slip-a, #c1r-slip-b", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.2, ease: "power3.out" }, 13.4);
+    tl.fromTo("#c1r-fake", { opacity: 0.2, scale: 0.9 }, { opacity: 1, scale: 1.06, duration: 0.5, ease: "power3.out" }, 19.8);
+    tl.fromTo("#c1r-badge", { opacity: 0.25 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 25.8);
+    tl.to("#c1r-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 29.22);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-rigged"] = tl;
+  </script>
+</template>

@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 58px; font-weight: 700; color: #eae4d3; }
+    .bars { display: flex; flex-direction: column; gap: 36px; }
+    .bar-row { display: flex; flex-direction: column; gap: 14px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 34px; font-weight: 700; color: #f4f1ea; }
+    .pct-yale { font-family: "IBM Plex Mono", monospace; color: #f06464; font-size: 40px; }
+    .pct-bridge { font-family: "IBM Plex Mono", monospace; color: #e09f3e; font-size: 40px; }
+    .track { width: 100%; height: 36px; background: #111418; border-radius: 999px; overflow: hidden; }
+    .fill-yale { width: 65%; height: 100%; background: #f06464; transform-origin: left center; }
+    .fill-bridge { width: 47.5%; height: 100%; background: #e09f3e; transform-origin: left center; }
+    .banner { background: #eae4d3; color: #16181d; border-radius: 8px; padding: 18px 28px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="scene-institution" data-width="1920" data-height="1080">
+    <div id="c3i-clip" class="clip" data-start="0" data-duration="19.2" data-track-index="0">
+      <div id="c3i-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">MECANISMO 03 · PRESTIGIO Y ENTORNO</span>
+          <span class="sub-tag">YALE VS. BRIDGEPORT</span>
+        </div>
+        <h2 class="headline">03. Autoridad Institucional</h2>
+        <div class="bars">
+          <div class="bar-row">
+            <div class="bar-head"><span>Universidad de Yale (Laboratorio oficial)</span><span class="pct-yale">65.0%</span></div>
+            <div class="track"><div id="c3i-b1" class="fill-yale"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-head"><span>Oficina privada en Bridgeport (Firma anónima)</span><span class="pct-bridge">47.5%</span></div>
+            <div class="track"><div id="c3i-b2" class="fill-bridge"></div></div>
+          </div>
+        </div>
+        <div id="c3i-ban" class="banner">EL EDIFICIO Y LA BATA OTORGABAN PERMISO MORAL</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3i-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c3i-b1", { scaleX: 0.05 }, { scaleX: 1, duration: 1.0, ease: "power3.out" }, 4.2);
+    tl.fromTo("#c3i-b2", { scaleX: 0.05 }, { scaleX: 1, duration: 1.1, ease: "power3.out" }, 7.8);
+    tl.fromTo("#c3i-ban", { opacity: 0.2, y: 10 }, { opacity: 1, y: 0, duration: 0.45 }, 15.8);
+    tl.to("#c3i-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 19.02);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-institution"] = tl;
+  </script>
+</template>

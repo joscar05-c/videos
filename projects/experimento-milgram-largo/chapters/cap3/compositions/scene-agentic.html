@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 60px; font-weight: 700; color: #eae4d3; }
+    .flow-row { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
+    .node { flex: 1; background: #111418; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 10px; padding: 30px; display: flex; flex-direction: column; gap: 10px; }
+    .node-k { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #e09f3e; }
+    .node-v { font-family: "EB Garamond", serif; font-size: 46px; font-weight: 700; color: #f4f1ea; }
+    .arrow { font-family: "IBM Plex Mono", monospace; font-size: 48px; color: #e09f3e; }
+    .quote { background: #111418; border-left: 6px solid #f06464; padding: 24px 32px; font-family: "EB Garamond", serif; font-size: 46px; font-style: italic; color: #eae4d3; border-radius: 6px; }
+  </style>
+  <div id="root" data-composition-id="scene-agentic" data-width="1920" data-height="1080">
+    <div id="c3a-clip" class="clip" data-start="0" data-duration="28.8" data-track-index="0">
+      <div id="c3a-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">CAPÍTULO III · 19 VARIACIONES (+700 PERSONAS)</span>
+          <span class="sub-tag">MECANISMO 01</span>
+        </div>
+        <h2 class="headline">01. El Estado Agéntico</h2>
+        <div class="flow-row">
+          <div id="c3a-n1" class="node"><span class="node-k">SUJETO</span><span class="node-v">Agente ejecutor</span></div>
+          <div class="arrow">→</div>
+          <div id="c3a-n2" class="node"><span class="node-k">AUTORIDAD</span><span class="node-v">Asume la moral</span></div>
+        </div>
+        <div id="c3a-q" class="quote">«Yo asumo toda la responsabilidad.» — El Investigador</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3a-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c3a-n1, #c3a-n2", { opacity: 0.25, y: 16 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.35 }, 13.0);
+    tl.fromTo("#c3a-q", { opacity: 0.15, x: -16 }, { opacity: 1, x: 0, duration: 0.5 }, 22.6);
+    tl.to("#c3a-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 28.62);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-agentic"] = tl;
+  </script>
+</template>

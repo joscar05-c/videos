@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .headline { font-family: "EB Garamond", serif; font-size: 56px; font-weight: 700; color: #eae4d3; }
+    .bars { display: flex; flex-direction: column; gap: 28px; }
+    .bar-row { display: flex; flex-direction: column; gap: 10px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 32px; font-weight: 700; color: #f4f1ea; }
+    .track { width: 100%; height: 30px; background: #111418; border-radius: 999px; overflow: hidden; }
+    .f1 { width: 65%; height: 100%; background: #f06464; transform-origin: left center; }
+    .f2 { width: 30%; height: 100%; background: #e09f3e; transform-origin: left center; }
+    .f3 { width: 10%; height: 100%; background: #34d399; transform-origin: left center; }
+    .banner { background: #111418; border-left: 6px solid #34d399; border-radius: 8px; padding: 18px 28px; font-family: "EB Garamond", serif; font-size: 42px; font-weight: 700; color: #eae4d3; }
+  </style>
+  <div id="root" data-composition-id="scene-proximity" data-width="1920" data-height="1080">
+    <div id="c3p-clip" class="clip" data-start="0" data-duration="23.2" data-track-index="0">
+      <div id="c3p-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">MECANISMO 04 · PROXIMIDAD Y PARES DISIDENTES</span>
+          <span class="sub-tag">CÓMO SE ROMPE</span>
+        </div>
+        <h2 class="headline">04. Distancia Psicológica y Rebeldía</h2>
+        <div class="bars">
+          <div class="bar-row"><div class="bar-head"><span>Sala separada (Estándar)</span><span style="font-family: 'IBM Plex Mono', monospace; color: #f06464;">65% obedece</span></div><div class="track"><div id="c3p-f1" class="f1"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Forzar la mano sobre placa eléctrica</span><span style="font-family: 'IBM Plex Mono', monospace; color: #e09f3e;">30% obedece</span></div><div class="track"><div id="c3p-f2" class="f2"></div></div></div>
+          <div class="bar-row"><div class="bar-head"><span>Con 2 compañeros que se niegan</span><span style="font-family: 'IBM Plex Mono', monospace; color: #34d399;">90% SE REBELA</span></div><div class="track"><div id="c3p-f3" class="f3"></div></div></div>
+        </div>
+        <div id="c3p-ban" class="banner">Ver a una sola persona desobedecer rompe el hechizo.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3p-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c3p-f1", { scaleX: 0.05 }, { scaleX: 1, duration: 0.8 }, 3.2);
+    tl.fromTo("#c3p-f2", { scaleX: 0.05 }, { scaleX: 1, duration: 0.9 }, 7.0);
+    tl.fromTo("#c3p-f3", { scaleX: 0.05 }, { scaleX: 1, duration: 1.0 }, 11.2);
+    tl.fromTo("#c3p-ban", { opacity: 0.2, x: -16 }, { opacity: 1, x: 0, duration: 0.5 }, 18.2);
+    tl.to("#c3p-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 23.02);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-proximity"] = tl;
+  </script>
+</template>

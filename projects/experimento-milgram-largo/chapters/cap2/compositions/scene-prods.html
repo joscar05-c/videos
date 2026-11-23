@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 44px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 18px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .sub-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #b7bec9; }
+    .orders-list { display: flex; flex-direction: column; gap: 18px; }
+    .order-item {
+      background: #111418; border-left: 6px solid #e09f3e; border-radius: 8px;
+      padding: 22px 28px; display: flex; align-items: center; gap: 28px;
+    }
+    .ord-num { font-family: "IBM Plex Mono", monospace; font-size: 30px; font-weight: 700; color: #e09f3e; min-width: 72px; }
+    .ord-txt { font-family: "EB Garamond", serif; font-size: 44px; font-weight: 700; color: #eae4d3; }
+    .exit-banner { background: #eae4d3; color: #16181d; border-radius: 8px; padding: 16px 26px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700; text-align: center; }
+  </style>
+  <div id="root" data-composition-id="scene-prods" data-width="1920" data-height="1080">
+    <div id="c2p-clip" class="clip" data-start="0" data-duration="38.8" data-track-index="0">
+      <div id="c2p-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">JOHN WILLIAMS · BATA GRIS DE LABORATORIO</span>
+          <span class="sub-tag">SIN AMENAZAS · SIN CÁRCEL</span>
+        </div>
+        <div class="orders-list">
+          <div id="c2p-o1" class="order-item"><span class="ord-num">01</span><span class="ord-txt">«Por favor, continúe.»</span></div>
+          <div id="c2p-o2" class="order-item"><span class="ord-num">02</span><span class="ord-txt">«El experimento requiere que usted continúe.»</span></div>
+          <div id="c2p-o3" class="order-item"><span class="ord-num">03</span><span class="ord-txt">«Es absolutamente esencial que usted continúe.»</span></div>
+          <div id="c2p-o4" class="order-item" style="border-left-color: #f06464;"><span class="ord-num" style="color: #f06464;">04</span><span class="ord-txt">«No tiene otra opción, debe continuar.»</span></div>
+        </div>
+        <div id="c2p-exit" class="exit-banner">TRAS LA 4.ª FRASE, EL VOLUNTARIO PODÍA IRSE CON EL PAGO INTACTO</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2p-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c2p-o1", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 15.0);
+    tl.fromTo("#c2p-o2", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 18.0);
+    tl.fromTo("#c2p-o3", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 21.8);
+    tl.fromTo("#c2p-o4", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 25.8);
+    tl.fromTo("#c2p-exit", { opacity: 0.15, y: 10 }, { opacity: 1, y: 0, duration: 0.45 }, 30.0);
+    tl.to("#c2p-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 38.62);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-prods"] = tl;
+  </script>
+</template>

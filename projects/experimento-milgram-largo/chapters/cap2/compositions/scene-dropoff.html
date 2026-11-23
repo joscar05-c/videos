@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f4f1ea; overflow: hidden; }
+    .stage {
+      position: absolute; left: 120px; top: 72px; width: 1680px; height: 798px;
+      background: #171b21; border: 1px solid rgba(234, 228, 211, 0.25); border-radius: 12px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(234, 228, 211, 0.16); padding-bottom: 20px; }
+    .mono-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #e09f3e; }
+    .red-badge { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; background: #9e2a2b; color: #ffffff; padding: 8px 18px; border-radius: 4px; }
+    .metrics-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .stat-box { background: #111418; border: 1px solid rgba(234, 228, 211, 0.2); border-radius: 10px; padding: 36px; display: flex; flex-direction: column; gap: 16px; }
+    .big { font-family: "EB Garamond", serif; font-size: 124px; font-weight: 700; line-height: 0.95; color: #e09f3e; }
+    .big-red { color: #f06464; }
+    .title { font-family: "EB Garamond", serif; font-size: 46px; font-weight: 700; color: #eae4d3; }
+    .desc { font-size: 29px; line-height: 1.38; color: #b7bec9; }
+    .stress-row { display: flex; gap: 20px; }
+    .stress-chip { flex: 1; background: #111418; border: 1px solid rgba(240, 100, 100, 0.45); border-radius: 8px; padding: 16px; text-align: center; font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #f4f1ea; }
+  </style>
+  <div id="root" data-composition-id="scene-dropoff" data-width="1920" data-height="1080">
+    <div id="c2d-clip" class="clip" data-start="0" data-duration="25.9" data-track-index="0">
+      <div id="c2d-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">CURVA DE OBEDIENCIA Y TENSIÓN</span>
+          <span class="red-badge">82% → 65%</span>
+        </div>
+        <div class="metrics-grid">
+          <div id="c2d-b1" class="stat-box">
+            <div class="big">82%</div>
+            <h3 class="title">Cruzó los 150 voltios</h3>
+            <p class="desc">Umbral donde Wallace exigía a gritos que lo liberaran de la silla.</p>
+          </div>
+          <div id="c2d-b2" class="stat-box">
+            <div class="big big-red">65%</div>
+            <h3 class="title">Llegó hasta 450V (XXX)</h3>
+            <p class="desc">Siguieron bajando palancas incluso con señales extremas de angustia.</p>
+          </div>
+        </div>
+        <div id="c2d-stress" class="stress-row">
+          <div class="stress-chip">SUDORACIÓN</div>
+          <div class="stress-chip">TEMBLOR</div>
+          <div class="stress-chip">RISA NERVIOSA</div>
+          <div class="stress-chip">SÚPLICAS AL PROFESOR</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2d-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c2d-b1", { opacity: 0.3, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 1.2);
+    tl.fromTo("#c2d-b2", { opacity: 0.2, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 9.2);
+    tl.fromTo("#c2d-stress .stress-chip", { opacity: 0.15, y: 12 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.45 }, 16.0);
+    tl.to("#c2d-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 25.72);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-dropoff"] = tl;
+  </script>
+</template>

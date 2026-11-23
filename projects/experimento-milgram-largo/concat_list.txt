@@ -1,0 +1,5 @@
+file 'raw-min1.mp4'
+file 'chapters/cap1/raw.mp4'
+file 'chapters/cap2/raw.mp4'
+file 'chapters/cap3/raw.mp4'
+file 'chapters/cap4/raw.mp4'

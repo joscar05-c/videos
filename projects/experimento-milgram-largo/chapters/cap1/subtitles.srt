@@ -1,0 +1,195 @@
+1
+00:00:00,100 --> 00:00:02,188
+En julio de 1961
+
+2
+00:00:02,450 --> 00:00:04,062
+en New Haven Connecticut
+
+3
+00:00:04,312 --> 00:00:05,938
+apareció un pequeño anuncio en el
+
+4
+00:00:05,950 --> 00:00:06,975
+periódico local
+
+5
+00:00:07,838 --> 00:00:10,325
+Ofrecían cuatro dólares más cincuenta centavos
+
+6
+00:00:10,338 --> 00:00:12,075
+de transporte por participar una hora
+
+7
+00:00:12,088 --> 00:00:13,962
+en un estudio sobre la memoria
+
+8
+00:00:13,975 --> 00:00:15,538
+y el aprendizaje en la Universidad
+
+9
+00:00:15,550 --> 00:00:16,175
+de Yale
+
+10
+00:00:17,038 --> 00:00:19,988
+No buscaban estudiantes impresionables ni criminales
+
+11
+00:00:20,850 --> 00:00:23,012
+Respondieron obreros oficinistas
+
+12
+00:00:23,250 --> 00:00:25,812
+maestros ingenieros y vendedores entre veinte
+
+13
+00:00:25,825 --> 00:00:26,912
+y cincuenta años
+
+14
+00:00:27,775 --> 00:00:29,938
+Al llegar el participante conocía al
+
+15
+00:00:29,950 --> 00:00:30,812
+otro voluntario
+
+16
+00:00:31,075 --> 00:00:32,450
+un hombre amable de cuarenta y
+
+17
+00:00:32,462 --> 00:00:33,938
+siete años llamado Wallace
+
+18
+00:00:34,188 --> 00:00:34,762
+contable
+
+19
+00:00:35,038 --> 00:00:36,788
+con aspecto tranquilo y un historial
+
+20
+00:00:36,800 --> 00:00:39,138
+médico que mencionaría más tarde problemas
+
+21
+00:00:39,150 --> 00:00:40,200
+leves del corazón
+
+22
+00:00:41,062 --> 00:00:42,888
+El sorteo para decidir quién sería
+
+23
+00:00:42,900 --> 00:00:45,000
+maestro y quién alumno parecía limpio
+
+24
+00:00:45,862 --> 00:00:47,425
+En realidad estaba amañado
+
+25
+00:00:47,725 --> 00:00:49,400
+ambos papeles decían maestro
+
+26
+00:00:50,262 --> 00:00:52,675
+El participante siempre terminaba sentado frente
+
+27
+00:00:52,688 --> 00:00:53,575
+a los interruptores
+
+28
+00:00:53,862 --> 00:00:55,588
+el contable era un actor entrenado
+
+29
+00:00:55,600 --> 00:00:56,350
+por Milgram
+
+30
+00:00:57,212 --> 00:00:58,450
+A Wallace lo ataban a una
+
+31
+00:00:58,462 --> 00:00:59,925
+silla en otra habitación con un
+
+32
+00:00:59,938 --> 00:01:01,188
+electrodo en la muñeca
+
+33
+00:01:02,050 --> 00:01:03,162
+Para darle realismo
+
+34
+00:01:03,425 --> 00:01:05,650
+el participante recibía una descarga real
+
+35
+00:01:05,662 --> 00:01:07,088
+de cuarenta y cinco voltios en
+
+36
+00:01:07,100 --> 00:01:08,012
+su propia mano
+
+37
+00:01:08,875 --> 00:01:10,925
+Era suficiente para doler y convencerle
+
+38
+00:01:10,938 --> 00:01:12,438
+de que el aparato funcionaba
+
+39
+00:01:13,300 --> 00:01:14,312
+Pero al otro lado de la
+
+40
+00:01:14,325 --> 00:01:15,962
+pared no había cables conectados a
+
+41
+00:01:15,962 --> 00:01:17,012
+ninguna corriente
+
+42
+00:01:17,875 --> 00:01:19,962
+Solo había un magnetófono con respuestas
+
+43
+00:01:19,975 --> 00:01:21,562
+grabadas que iban desde un quejido
+
+44
+00:01:21,575 --> 00:01:22,662
+leve a los setenta y cinco
+
+45
+00:01:22,675 --> 00:01:23,162
+voltios
+
+46
+00:01:23,450 --> 00:01:25,125
+golpes desesperados en el muro a
+
+47
+00:01:25,112 --> 00:01:25,962
+los trescientos
+
+48
+00:01:26,225 --> 00:01:27,912
+hasta un silencio absoluto a partir
+
+49
+00:01:27,925 --> 00:01:29,225
+de los trescientos treinta
