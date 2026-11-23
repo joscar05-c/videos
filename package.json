@@ -1,0 +1,15 @@
+{
+  "name": "ai-videos-psychology-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local AI faceless video production studio for psychology content (16:9 long-form and 9:16 shorts/reels)",
+  "scripts": {
+    "doctor": "hyperframes doctor",
+    "catalog": ".venv\\Scripts\\python.exe studio/style_catalog.py",
+    "qa": ".venv\\Scripts\\python.exe studio/qa_check.py"
+  },
+  "dependencies": {
+    "hyperframes": "^0.9.83"
+  }
+}

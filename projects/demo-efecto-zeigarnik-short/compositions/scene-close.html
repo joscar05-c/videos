@@ -1,0 +1,129 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f2efe9;
+      overflow: hidden;
+    }
+    .safe-box {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 660px;
+      height: 700px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      text-align: center;
+    }
+    .eyebrow {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #d4a359;
+    }
+    .seal-stage {
+      width: 260px;
+      height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .headline {
+      font-family: "Playfair Display", serif;
+      font-size: 58px;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #f2efe9;
+    }
+    .headline span {
+      color: #d4a359;
+    }
+    .cta-pill {
+      background: #12141b;
+      border: 2px solid #d4a359;
+      border-radius: 14px;
+      padding: 20px 28px;
+      font-family: "Inter", sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: #f2efe9;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-close" data-width="1080" data-height="1920">
+    <div id="scl-clip" class="clip" data-start="0" data-duration="6.7" data-track-index="0">
+      <div id="scl-box" class="safe-box">
+        <div class="eyebrow">SOLUCIÓN INMEDIATA</div>
+
+        <div class="seal-stage">
+          <svg width="260" height="260" viewBox="0 0 260 260" fill="none">
+            <circle cx="130" cy="130" r="102" stroke="rgba(212,163,89,0.2)" stroke-width="12" />
+            <circle
+              id="scl-ring-seal"
+              cx="130"
+              cy="130"
+              r="102"
+              stroke="#D4A359"
+              stroke-width="12"
+              stroke-linecap="round"
+              stroke-dasharray="641"
+              stroke-dashoffset="420"
+            />
+            <path
+              id="scl-check"
+              d="M90 134 L118 162 L172 104"
+              stroke="#D4A359"
+              stroke-width="12"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-dasharray="140"
+              stroke-dashoffset="140"
+            />
+          </svg>
+        </div>
+
+        <h2 class="headline">Escribe tu <span>siguiente paso</span> en papel</h2>
+        <div id="scl-pill" class="cta-pill">Guarda este truco para cerrar el bucle</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#scl-box",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#scl-ring-seal",
+      { strokeDashoffset: 420 },
+      { strokeDashoffset: 0, duration: 1.4, ease: "power3.out" },
+      0.5
+    );
+    tl.fromTo(
+      "#scl-check",
+      { strokeDashoffset: 140 },
+      { strokeDashoffset: 0, duration: 0.65, ease: "power3.out" },
+      1.7
+    );
+    tl.fromTo(
+      "#scl-pill",
+      { opacity: 0, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" },
+      2.6
+    );
+    // Hold cleanly until end so the closing message stays readable (> 3.5s)
+    tl.to("#scl-box", { opacity: 0.99, duration: 0.2 }, 6.45);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-close"] = tl;
+  </script>
+</template>

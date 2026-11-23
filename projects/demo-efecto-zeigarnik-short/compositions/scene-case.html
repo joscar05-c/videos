@@ -1,0 +1,166 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f2efe9;
+      overflow: hidden;
+    }
+    .safe-box {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 660px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .dossier-card {
+      background: #12141b;
+      border: 1px solid rgba(212, 163, 89, 0.35);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .eyebrow {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #d4a359;
+    }
+    .title {
+      font-family: "Playfair Display", serif;
+      font-size: 56px;
+      font-weight: 900;
+      line-height: 1.08;
+      color: #f2efe9;
+    }
+    .cite {
+      font-family: "Inter", sans-serif;
+      font-size: 30px;
+      line-height: 1.38;
+      color: #d1d5db;
+    }
+    .meter-card {
+      background: #12141b;
+      border: 1px solid rgba(242, 239, 233, 0.16);
+      border-radius: 16px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .meter-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .meter-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 28px;
+      font-weight: 700;
+      color: #e5e7eb;
+    }
+    .meter-label span.val-open {
+      color: #f06464;
+      font-family: "IBM Plex Mono", monospace;
+    }
+    .meter-label span.val-closed {
+      color: #9ca3af;
+      font-family: "IBM Plex Mono", monospace;
+    }
+    .bar-bg {
+      width: 100%;
+      height: 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-fill-closed {
+      width: 44%;
+      height: 100%;
+      background: #64748b;
+      transform-origin: left center;
+    }
+    .bar-fill-open {
+      width: 90%;
+      height: 100%;
+      background: linear-gradient(90deg, #d4a359, #f06464);
+      transform-origin: left center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-case" data-width="1080" data-height="1920">
+    <div id="sc-clip" class="clip" data-start="0" data-duration="11.0" data-track-index="0">
+      <div id="sc-box" class="safe-box">
+        <div id="sc-card" class="dossier-card">
+          <div class="eyebrow">EXPEDIENTE · 1927</div>
+          <h2 class="title">Efecto Zeigarnik</h2>
+          <p class="cite">
+            Bluma Zeigarnik probó que el cerebro retiene casi el doble las tareas inconclusas.
+          </p>
+        </div>
+
+        <div id="sc-meters" class="meter-card">
+          <div class="meter-row">
+            <div class="meter-label">
+              <span>Tarea completada</span>
+              <span class="val-closed">ARCHIVADA</span>
+            </div>
+            <div class="bar-bg">
+              <div id="sc-bar-closed" class="bar-fill-closed"></div>
+            </div>
+          </div>
+
+          <div class="meter-row">
+            <div class="meter-label">
+              <span>Tarea inconclusa</span>
+              <span class="val-open">ACTIVA ×2</span>
+            </div>
+            <div class="bar-bg">
+              <div id="sc-bar-open" class="bar-fill-open"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#sc-card",
+      { opacity: 0, y: 24 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#sc-meters",
+      { opacity: 0, y: 24 },
+      { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" },
+      2.6
+    );
+    tl.fromTo(
+      "#sc-bar-closed",
+      { scaleX: 0 },
+      { scaleX: 1, duration: 0.7, ease: "power3.out" },
+      3.1
+    );
+    tl.fromTo(
+      "#sc-bar-open",
+      { scaleX: 0 },
+      { scaleX: 1, duration: 0.9, ease: "power4.out" },
+      4.0
+    );
+    tl.to("#sc-box", { opacity: 0, duration: 0.25, ease: "power2.in" }, 10.7);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-case"] = tl;
+  </script>
+</template>

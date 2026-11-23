@@ -1,0 +1,206 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 42%, #1b2028 0%, #111418 78%);
+      color: #f4f1ea;
+      font-family: "Inter", sans-serif;
+      overflow: hidden;
+    }
+    .ci-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(234, 228, 211, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(234, 228, 211, 0.04) 1px, transparent 1px);
+      background-size: 64px 64px;
+      pointer-events: none;
+    }
+    .ci-frame {
+      position: absolute;
+      left: 160px;
+      top: 130px;
+      width: 1600px;
+      height: 820px;
+      background: #171b21;
+      border: 1px solid rgba(234, 228, 211, 0.22);
+      box-shadow: 0 36px 90px rgba(0, 0, 0, 0.55);
+      padding: 64px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .ci-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid rgba(234, 228, 211, 0.16);
+      padding-bottom: 24px;
+    }
+    .ci-code {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: #e09f3e;
+    }
+    .ci-stamp {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: #ffffff;
+      background: #9e2a2b;
+      padding: 10px 22px;
+      border-radius: 4px;
+    }
+    .ci-main {
+      position: relative;
+      padding: 20px 0;
+    }
+    .ci-year {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      letter-spacing: 0.1em;
+      color: #c5ccd6;
+      margin-bottom: 18px;
+    }
+    .ci-title-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .ci-title {
+      font-family: "EB Garamond", serif;
+      font-size: 92px;
+      font-weight: 700;
+      line-height: 1.05;
+      color: #eae4d3;
+      max-width: 1320px;
+    }
+    .ci-redact {
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 100%;
+      height: 84px;
+      background: #171b21;
+      border-left: 6px solid #e09f3e;
+      transform-origin: right center;
+      pointer-events: none;
+    }
+    .ci-summary {
+      margin-top: 26px;
+      font-family: "Inter", sans-serif;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #e2ddd2;
+      max-width: 1240px;
+    }
+    .ci-timeline {
+      border-top: 1px solid rgba(234, 228, 211, 0.16);
+      padding-top: 26px;
+    }
+    .ci-track {
+      position: relative;
+      width: 100%;
+      height: 8px;
+      background: rgba(234, 228, 211, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .ci-track-fill {
+      width: 100%;
+      height: 100%;
+      background: #e09f3e;
+      transform-origin: left center;
+    }
+    .ci-years-row {
+      display: flex;
+      justify-content: space-between;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #a8b1be;
+    }
+    .ci-years-row span.ci-active-yr {
+      color: #e09f3e;
+      font-weight: 600;
+    }
+  </style>
+
+  <div id="root" data-composition-id="chapter-intro" data-width="1920" data-height="1080">
+    <div class="ci-grid" data-layout-ignore></div>
+
+    <div id="ci-card-clip" class="clip" data-start="0" data-duration="4" data-track-index="0">
+      <div id="ci-card" class="ci-frame">
+        <div class="ci-topbar">
+          <div id="ci-code" class="ci-code" data-var-text="caseCode">EXPEDIENTE #01 · ARCHIVO HISTÓRICO</div>
+          <div id="ci-stamp" class="ci-stamp">DESCLASIFICADO</div>
+        </div>
+
+        <div class="ci-main">
+          <div id="ci-year" class="ci-year" data-var-text="chapterYear">1971 · UNIVERSIDAD DE STANFORD</div>
+          <div class="ci-title-wrap">
+            <h1 id="ci-title" class="ci-title" data-var-text="chapterTitle">El Experimento de Stanford</h1>
+            <div id="ci-redact" class="ci-redact" data-layout-ignore></div>
+          </div>
+          <p id="ci-summary" class="ci-summary" data-var-text="chapterSummary">
+            Cómo un rol asignado redefine la conducta moral en menos de seis días.
+          </p>
+        </div>
+
+        <div class="ci-timeline">
+          <div class="ci-track">
+            <div id="ci-track-fill" class="ci-track-fill"></div>
+          </div>
+          <div class="ci-years-row">
+            <span>1927 · ZEIGARNIK</span>
+            <span>1951 · ASCH</span>
+            <span>1961 · MILGRAM</span>
+            <span class="ci-active-yr">1971 · STANFORD</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#ci-card",
+      { opacity: 0.94, y: 16 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#ci-redact",
+      { scaleX: 1 },
+      { scaleX: 0, duration: 0.65, ease: "power4.inOut" },
+      0.15
+    );
+    tl.fromTo(
+      "#ci-summary",
+      { opacity: 0, y: 12 },
+      { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" },
+      0.25
+    );
+    tl.fromTo(
+      "#ci-stamp",
+      { opacity: 0, scale: 1.14 },
+      { opacity: 1, scale: 1, duration: 0.3, ease: "power3.out" },
+      0.45
+    );
+    tl.fromTo(
+      "#ci-track-fill",
+      { scaleX: 0.15 },
+      { scaleX: 1, duration: 2.8, ease: "power2.out" },
+      0.15
+    );
+    tl.to("#ci-card", { opacity: 0.98, duration: 0.25, ease: "power2.in" }, 3.7);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["chapter-intro"] = tl;
+  </script>
+</template>

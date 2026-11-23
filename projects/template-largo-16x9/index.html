@@ -1,0 +1,66 @@
+<!doctype html>
+<html
+  lang="es"
+  data-composition-variables='[
+    {"id":"caseCode","type":"string","label":"Código de expediente","default":"EXPEDIENTE #01 · ARCHIVO HISTÓRICO"},
+    {"id":"chapterTitle","type":"string","label":"Título del capítulo","default":"El Experimento de Stanford"},
+    {"id":"chapterYear","type":"string","label":"Año / Dato clave","default":"1971 · UNIVERSIDAD DE STANFORD"},
+    {"id":"chapterSummary","type":"string","label":"Subtítulo documental","default":"Cómo un rol asignado redefine la conducta moral en menos de seis días."}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --bg-slate: #111418;
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: var(--bg-slate);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="4"
+      data-fps="30"
+      data-width="1920"
+      data-height="1080"
+    >
+      <div
+        id="chapter-intro"
+        data-composition-id="chapter-intro"
+        data-composition-src="compositions/chapter-intro.html"
+        data-start="0"
+        data-duration="4"
+        data-track-index="0"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

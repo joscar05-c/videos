@@ -1,0 +1,18 @@
+{
+  "slug": "clinical-case-documentary",
+  "name": "Clinical Case Documentary",
+  "category_en": "Psychology & Documentary",
+  "uses": [
+    "Historical psychology experiments 16:9",
+    "Case study video essays",
+    "Archival documentary Shorts 9:16"
+  ],
+  "fonts": ["EB Garamond", "IBM Plex Mono", "Inter"],
+  "palette": {
+    "bg": "#111418",
+    "paper": "#EAE4D3",
+    "text": "#F4F1EA",
+    "amber": "#E09F3E",
+    "red": "#B83A3A"
+  }
+}

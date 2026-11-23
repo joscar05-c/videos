@@ -1,0 +1,18 @@
+{
+  "slug": "dark-psychology-noir",
+  "name": "Dark Psychology Noir",
+  "category_en": "Psychology & Essays",
+  "uses": [
+    "Dark psychology 9:16 Shorts",
+    "Cognitive bias essays 16:9",
+    "Behavioral storytelling"
+  ],
+  "fonts": ["Playfair Display", "Inter", "IBM Plex Mono"],
+  "palette": {
+    "bg": "#0A0B0E",
+    "surface": "#12141B",
+    "text": "#F2EFE9",
+    "gold": "#D4A359",
+    "crimson": "#C93B3B"
+  }
+}

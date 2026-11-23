@@ -1,0 +1,27 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+vendor/
+.env
+.env.*
+!.env.example
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Rendered outputs & temporary frame/media artifacts
+renders/*.mp4
+renders/*.mov
+renders/*.webm
+projects/**/.hyperframes/
+projects/**/tmp/
+projects/**/frames/
+projects/**/*.mp4
+projects/**/*.mp3
+projects/**/*.wav
+
+# OS & editor files
+.DS_Store
+Thumbs.db

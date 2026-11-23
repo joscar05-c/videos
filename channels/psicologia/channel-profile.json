@@ -1,0 +1,57 @@
+{
+  "channel": {
+    "name": "Psicología Faceless Studio",
+    "niche": "Behavioral, Cognitive & Dark Psychology",
+    "languages": ["es", "en"],
+    "default_language": "es"
+  },
+  "hardware_profile": {
+    "gpu": "integrated",
+    "cuda_available": false,
+    "tts_primary": "edge-tts",
+    "render_engine": "hyperframes",
+    "montage_engine": "openmontage-cpu"
+  },
+  "voice_presets": {
+    "short_dark_es": "psico-es-grave",
+    "long_doc_es": "psico-es-narrador",
+    "explainer_es": "psico-es-femenina",
+    "neutral_latam_es": "psico-es-col",
+    "long_doc_en": "psico-en-doc",
+    "short_dark_en": "psico-en-deep"
+  },
+  "formats": {
+    "long": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspect": "16:9",
+      "target_duration_sec": [480, 900],
+      "loudness_lufs": -14,
+      "ambient_db": -26
+    },
+    "short": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspect": "9:16",
+      "target_duration_sec": [20, 55],
+      "loudness_lufs": -14,
+      "ambient_db": -26,
+      "safe_zone": {
+        "top_px": 288,
+        "bottom_px": 672,
+        "left_px": 120,
+        "right_px": 192,
+        "right_action_rail_below_y_840_px": 300,
+        "usable_box_x": [120, 780],
+        "usable_box_y": [288, 1248]
+      }
+    }
+  },
+  "default_styles": {
+    "short": "dark-psychology-noir",
+    "explainer": "mind-whiteboard-explainer",
+    "long_documentary": "clinical-case-documentary"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "mind-whiteboard-explainer",
+  "name": "Mind Whiteboard Explainer",
+  "category_en": "Psychology & Explainers",
+  "uses": [
+    "Cognitive bias explainers",
+    "Habit & productivity breakdowns",
+    "Educational psychology Shorts and 16:9"
+  ],
+  "fonts": ["Outfit", "Inter", "Space Mono"],
+  "palette": {
+    "bg": "#F7F4EC",
+    "ink": "#1C1E21",
+    "cobalt": "#2B59C3",
+    "terracotta": "#D95D39"
+  }
+}

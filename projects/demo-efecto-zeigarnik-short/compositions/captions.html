@@ -1,0 +1,117 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      pointer-events: none;
+    }
+    .cap-stage {
+      position: absolute;
+      left: 120px;
+      top: 1052px;
+      width: 660px;
+      height: 176px;
+    }
+    .cap-group {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      visibility: hidden;
+      opacity: 0;
+    }
+    .cap-pill {
+      background: rgba(14, 16, 22, 0.9);
+      border: 1px solid rgba(212, 163, 89, 0.42);
+      border-radius: 16px;
+      padding: 18px 26px;
+      text-align: center;
+      line-height: 1.25;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+      max-width: 660px;
+    }
+    .cap-word {
+      display: inline-block;
+      margin: 0 6px;
+      font-family: "Inter", sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      color: #f2efe9;
+      letter-spacing: -0.02em;
+    }
+  </style>
+
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-stage-clip" class="clip cap-stage" data-start="0" data-duration="26.8" data-track-index="0">
+      <div id="cap-1" class="cap-group"><div class="cap-pill"><span id="w-0" class="cap-word">¿Por</span><span id="w-1" class="cap-word">qué</span><span id="w-2" class="cap-word">tu</span><span id="w-3" class="cap-word">mente</span></div></div>
+      <div id="cap-2" class="cap-group"><div class="cap-pill"><span id="w-4" class="cap-word">repite</span><span id="w-5" class="cap-word">una</span><span id="w-6" class="cap-word">conversación</span><span id="w-7" class="cap-word">que</span></div></div>
+      <div id="cap-3" class="cap-group"><div class="cap-pill"><span id="w-8" class="cap-word">ya</span><span id="w-9" class="cap-word">terminó?</span></div></div>
+      <div id="cap-4" class="cap-group"><div class="cap-pill"><span id="w-10" class="cap-word">Se</span><span id="w-11" class="cap-word">llama</span><span id="w-12" class="cap-word">el</span><span id="w-13" class="cap-word">Efecto</span></div></div>
+      <div id="cap-5" class="cap-group"><div class="cap-pill"><span id="w-14" class="cap-word">Zeigarnik.</span></div></div>
+      <div id="cap-6" class="cap-group"><div class="cap-pill"><span id="w-15" class="cap-word">En</span><span id="w-16" class="cap-word">1927,</span></div></div>
+      <div id="cap-7" class="cap-group"><div class="cap-pill"><span id="w-17" class="cap-word">la</span><span id="w-18" class="cap-word">psicóloga</span><span id="w-19" class="cap-word">Bluma</span><span id="w-20" class="cap-word">Zeigarnik</span></div></div>
+      <div id="cap-8" class="cap-group"><div class="cap-pill"><span id="w-21" class="cap-word">descubrió</span><span id="w-22" class="cap-word">que</span><span id="w-23" class="cap-word">el</span><span id="w-24" class="cap-word">cerebro</span></div></div>
+      <div id="cap-9" class="cap-group"><div class="cap-pill"><span id="w-25" class="cap-word">recuerda</span><span id="w-26" class="cap-word">mucho</span><span id="w-27" class="cap-word">mejor</span><span id="w-28" class="cap-word">lo</span></div></div>
+      <div id="cap-10" class="cap-group"><div class="cap-pill"><span id="w-29" class="cap-word">que</span><span id="w-30" class="cap-word">queda</span><span id="w-31" class="cap-word">inconcluso.</span></div></div>
+      <div id="cap-11" class="cap-group"><div class="cap-pill"><span id="w-32" class="cap-word">Cuando</span><span id="w-33" class="cap-word">algo</span><span id="w-34" class="cap-word">no</span><span id="w-35" class="cap-word">tiene</span></div></div>
+      <div id="cap-12" class="cap-group"><div class="cap-pill"><span id="w-36" class="cap-word">cierre,</span></div></div>
+      <div id="cap-13" class="cap-group"><div class="cap-pill"><span id="w-37" class="cap-word">sigue</span><span id="w-38" class="cap-word">consumiendo</span><span id="w-39" class="cap-word">atención</span><span id="w-40" class="cap-word">en</span></div></div>
+      <div id="cap-14" class="cap-group"><div class="cap-pill"><span id="w-41" class="cap-word">segundo</span><span id="w-42" class="cap-word">plano.</span></div></div>
+      <div id="cap-15" class="cap-group"><div class="cap-pill"><span id="w-43" class="cap-word">Escribe</span><span id="w-44" class="cap-word">en</span><span id="w-45" class="cap-word">papel</span><span id="w-46" class="cap-word">tu</span></div></div>
+      <div id="cap-16" class="cap-group"><div class="cap-pill"><span id="w-47" class="cap-word">siguiente</span><span id="w-48" class="cap-word">paso.</span></div></div>
+      <div id="cap-17" class="cap-group"><div class="cap-pill"><span id="w-49" class="cap-word">Ese</span><span id="w-50" class="cap-word">simple</span><span id="w-51" class="cap-word">gesto</span><span id="w-52" class="cap-word">apaga</span></div></div>
+      <div id="cap-18" class="cap-group"><div class="cap-pill"><span id="w-53" class="cap-word">el</span><span id="w-54" class="cap-word">bucle.</span></div></div>
+    </div>
+  </div>
+
+  <script>
+    const OFFSET = 0.2;
+    const cues = [
+      { id: "#cap-1", s: 0.102, e: 0.857, w: [[0, 0.102, 0.271], [1, 0.284, 0.415], [2, 0.428, 0.532], [3, 0.545, 0.857]] },
+      { id: "#cap-2", s: 0.870, e: 2.407, w: [[4, 0.870, 1.313], [5, 1.326, 1.521], [6, 1.534, 2.277], [7, 2.290, 2.407]] },
+      { id: "#cap-3", s: 2.420, e: 3.350, w: [[8, 2.420, 2.602], [9, 2.615, 3.162]] },
+      { id: "#cap-4", s: 4.062, e: 5.117, w: [[10, 4.062, 4.297], [11, 4.310, 4.609], [12, 4.622, 4.714], [13, 4.727, 5.117]] },
+      { id: "#cap-5", s: 5.130, e: 6.100, w: [[14, 5.130, 5.872]] },
+      { id: "#cap-6", s: 6.771, e: 8.600, w: [[15, 6.771, 6.953], [16, 6.966, 8.477]] },
+      { id: "#cap-7", s: 8.815, e: 10.391, w: [[17, 8.815, 8.906], [18, 8.919, 9.492], [19, 9.505, 9.844], [20, 9.857, 10.391]] },
+      { id: "#cap-8", s: 10.404, e: 11.693, w: [[21, 10.404, 10.977], [22, 10.990, 11.133], [23, 11.146, 11.263], [24, 11.276, 11.693]] },
+      { id: "#cap-9", s: 11.706, e: 13.073, w: [[25, 11.706, 12.201], [26, 12.214, 12.591], [27, 12.604, 12.956], [28, 12.969, 13.073]] },
+      { id: "#cap-10", s: 13.086, e: 14.500, w: [[29, 13.086, 13.229], [30, 13.242, 13.516], [31, 13.529, 14.271]] },
+      { id: "#cap-11", s: 15.169, e: 16.211, w: [[32, 15.169, 15.495], [33, 15.508, 15.755], [34, 15.768, 15.938], [35, 15.951, 16.211]] },
+      { id: "#cap-12", s: 16.224, e: 16.850, w: [[36, 16.224, 16.667]] },
+      { id: "#cap-13", s: 16.979, e: 18.516, w: [[37, 16.979, 17.266], [38, 17.279, 17.891], [39, 17.904, 18.398], [40, 18.411, 18.516]] },
+      { id: "#cap-14", s: 18.529, e: 19.650, w: [[41, 18.529, 18.971], [42, 18.984, 19.401]] },
+      { id: "#cap-15", s: 20.300, e: 21.406, w: [[43, 20.300, 20.794], [44, 20.807, 20.898], [45, 20.911, 21.289], [46, 21.302, 21.406]] },
+      { id: "#cap-16", s: 21.419, e: 22.600, w: [[47, 21.419, 21.914], [48, 21.927, 22.357]] },
+      { id: "#cap-17", s: 23.255, e: 24.622, w: [[49, 23.255, 23.529], [50, 23.542, 23.932], [51, 23.945, 24.284], [52, 24.297, 24.622]] },
+      { id: "#cap-18", s: 24.635, e: 25.550, w: [[53, 24.635, 24.714], [54, 24.727, 25.130]] }
+    ];
+
+    const tl = gsap.timeline({ paused: true });
+    for (const cue of cues) {
+      const start = Math.max(0.05, cue.s + OFFSET);
+      const end = cue.e + OFFSET;
+      tl.set(cue.id, { visibility: "visible", opacity: 0 }, start - 0.04);
+      tl.fromTo(
+        cue.id,
+        { opacity: 0, y: 10 },
+        { opacity: 1, y: 0, duration: 0.1, ease: "power2.out" },
+        start
+      );
+      for (const [wIdx, ws, we] of cue.w) {
+        const wSel = `#w-${wIdx}`;
+        const wStart = ws + OFFSET;
+        const wEnd = we + OFFSET;
+        tl.set(wSel, { color: "#D4A359" }, wStart);
+        tl.set(wSel, { color: "#F2EFE9" }, wEnd);
+      }
+      tl.to(cue.id, { opacity: 0, duration: 0.09, ease: "power2.in" }, end - 0.09);
+      tl.set(cue.id, { opacity: 0, visibility: "hidden" }, end);
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

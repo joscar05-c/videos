@@ -1,0 +1,818 @@
+{
+  "engine": "edge",
+  "preset": "psico-es-grave",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "-4%",
+  "pitch": "-3Hz",
+  "duration_sec": 26.04,
+  "word_count": 55,
+  "cue_count": 18,
+  "words": [
+    {
+      "index": 0,
+      "word": "Por",
+      "start_ms": 102,
+      "end_ms": 271
+    },
+    {
+      "index": 1,
+      "word": "qué",
+      "start_ms": 284,
+      "end_ms": 415
+    },
+    {
+      "index": 2,
+      "word": "tu",
+      "start_ms": 428,
+      "end_ms": 532
+    },
+    {
+      "index": 3,
+      "word": "mente",
+      "start_ms": 545,
+      "end_ms": 857
+    },
+    {
+      "index": 4,
+      "word": "repite",
+      "start_ms": 870,
+      "end_ms": 1313
+    },
+    {
+      "index": 5,
+      "word": "una",
+      "start_ms": 1326,
+      "end_ms": 1521
+    },
+    {
+      "index": 6,
+      "word": "conversación",
+      "start_ms": 1534,
+      "end_ms": 2277
+    },
+    {
+      "index": 7,
+      "word": "que",
+      "start_ms": 2290,
+      "end_ms": 2407
+    },
+    {
+      "index": 8,
+      "word": "ya",
+      "start_ms": 2420,
+      "end_ms": 2602
+    },
+    {
+      "index": 9,
+      "word": "terminó",
+      "start_ms": 2615,
+      "end_ms": 3162
+    },
+    {
+      "index": 10,
+      "word": "Se",
+      "start_ms": 4062,
+      "end_ms": 4297
+    },
+    {
+      "index": 11,
+      "word": "llama",
+      "start_ms": 4310,
+      "end_ms": 4609
+    },
+    {
+      "index": 12,
+      "word": "el",
+      "start_ms": 4622,
+      "end_ms": 4714
+    },
+    {
+      "index": 13,
+      "word": "Efecto",
+      "start_ms": 4727,
+      "end_ms": 5117
+    },
+    {
+      "index": 14,
+      "word": "Zeigarnik",
+      "start_ms": 5130,
+      "end_ms": 5872
+    },
+    {
+      "index": 15,
+      "word": "En",
+      "start_ms": 6771,
+      "end_ms": 6953
+    },
+    {
+      "index": 16,
+      "word": "1927",
+      "start_ms": 6966,
+      "end_ms": 8477
+    },
+    {
+      "index": 17,
+      "word": "la",
+      "start_ms": 8815,
+      "end_ms": 8906
+    },
+    {
+      "index": 18,
+      "word": "psicóloga",
+      "start_ms": 8919,
+      "end_ms": 9492
+    },
+    {
+      "index": 19,
+      "word": "Bluma",
+      "start_ms": 9505,
+      "end_ms": 9844
+    },
+    {
+      "index": 20,
+      "word": "Zeigarnik",
+      "start_ms": 9857,
+      "end_ms": 10391
+    },
+    {
+      "index": 21,
+      "word": "descubrió",
+      "start_ms": 10404,
+      "end_ms": 10977
+    },
+    {
+      "index": 22,
+      "word": "que",
+      "start_ms": 10990,
+      "end_ms": 11133
+    },
+    {
+      "index": 23,
+      "word": "el",
+      "start_ms": 11146,
+      "end_ms": 11263
+    },
+    {
+      "index": 24,
+      "word": "cerebro",
+      "start_ms": 11276,
+      "end_ms": 11693
+    },
+    {
+      "index": 25,
+      "word": "recuerda",
+      "start_ms": 11706,
+      "end_ms": 12201
+    },
+    {
+      "index": 26,
+      "word": "mucho",
+      "start_ms": 12214,
+      "end_ms": 12591
+    },
+    {
+      "index": 27,
+      "word": "mejor",
+      "start_ms": 12604,
+      "end_ms": 12956
+    },
+    {
+      "index": 28,
+      "word": "lo",
+      "start_ms": 12969,
+      "end_ms": 13073
+    },
+    {
+      "index": 29,
+      "word": "que",
+      "start_ms": 13086,
+      "end_ms": 13229
+    },
+    {
+      "index": 30,
+      "word": "queda",
+      "start_ms": 13242,
+      "end_ms": 13516
+    },
+    {
+      "index": 31,
+      "word": "inconcluso",
+      "start_ms": 13529,
+      "end_ms": 14271
+    },
+    {
+      "index": 32,
+      "word": "Cuando",
+      "start_ms": 15169,
+      "end_ms": 15495
+    },
+    {
+      "index": 33,
+      "word": "algo",
+      "start_ms": 15508,
+      "end_ms": 15755
+    },
+    {
+      "index": 34,
+      "word": "no",
+      "start_ms": 15768,
+      "end_ms": 15938
+    },
+    {
+      "index": 35,
+      "word": "tiene",
+      "start_ms": 15951,
+      "end_ms": 16211
+    },
+    {
+      "index": 36,
+      "word": "cierre",
+      "start_ms": 16224,
+      "end_ms": 16667
+    },
+    {
+      "index": 37,
+      "word": "sigue",
+      "start_ms": 16979,
+      "end_ms": 17266
+    },
+    {
+      "index": 38,
+      "word": "consumiendo",
+      "start_ms": 17279,
+      "end_ms": 17891
+    },
+    {
+      "index": 39,
+      "word": "atención",
+      "start_ms": 17904,
+      "end_ms": 18398
+    },
+    {
+      "index": 40,
+      "word": "en",
+      "start_ms": 18411,
+      "end_ms": 18516
+    },
+    {
+      "index": 41,
+      "word": "segundo",
+      "start_ms": 18529,
+      "end_ms": 18971
+    },
+    {
+      "index": 42,
+      "word": "plano",
+      "start_ms": 18984,
+      "end_ms": 19401
+    },
+    {
+      "index": 43,
+      "word": "Escribe",
+      "start_ms": 20300,
+      "end_ms": 20794
+    },
+    {
+      "index": 44,
+      "word": "en",
+      "start_ms": 20807,
+      "end_ms": 20898
+    },
+    {
+      "index": 45,
+      "word": "papel",
+      "start_ms": 20911,
+      "end_ms": 21289
+    },
+    {
+      "index": 46,
+      "word": "tu",
+      "start_ms": 21302,
+      "end_ms": 21406
+    },
+    {
+      "index": 47,
+      "word": "siguiente",
+      "start_ms": 21419,
+      "end_ms": 21914
+    },
+    {
+      "index": 48,
+      "word": "paso",
+      "start_ms": 21927,
+      "end_ms": 22357
+    },
+    {
+      "index": 49,
+      "word": "Ese",
+      "start_ms": 23255,
+      "end_ms": 23529
+    },
+    {
+      "index": 50,
+      "word": "simple",
+      "start_ms": 23542,
+      "end_ms": 23932
+    },
+    {
+      "index": 51,
+      "word": "gesto",
+      "start_ms": 23945,
+      "end_ms": 24284
+    },
+    {
+      "index": 52,
+      "word": "apaga",
+      "start_ms": 24297,
+      "end_ms": 24622
+    },
+    {
+      "index": 53,
+      "word": "el",
+      "start_ms": 24635,
+      "end_ms": 24714
+    },
+    {
+      "index": 54,
+      "word": "bucle",
+      "start_ms": 24727,
+      "end_ms": 25130
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "Por qué tu mente",
+      "start_ms": 102,
+      "end_ms": 857,
+      "words": [
+        {
+          "index": 0,
+          "word": "Por",
+          "start_ms": 102,
+          "end_ms": 271
+        },
+        {
+          "index": 1,
+          "word": "qué",
+          "start_ms": 284,
+          "end_ms": 415
+        },
+        {
+          "index": 2,
+          "word": "tu",
+          "start_ms": 428,
+          "end_ms": 532
+        },
+        {
+          "index": 3,
+          "word": "mente",
+          "start_ms": 545,
+          "end_ms": 857
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "repite una conversación que",
+      "start_ms": 870,
+      "end_ms": 2407,
+      "words": [
+        {
+          "index": 4,
+          "word": "repite",
+          "start_ms": 870,
+          "end_ms": 1313
+        },
+        {
+          "index": 5,
+          "word": "una",
+          "start_ms": 1326,
+          "end_ms": 1521
+        },
+        {
+          "index": 6,
+          "word": "conversación",
+          "start_ms": 1534,
+          "end_ms": 2277
+        },
+        {
+          "index": 7,
+          "word": "que",
+          "start_ms": 2290,
+          "end_ms": 2407
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "ya terminó",
+      "start_ms": 2420,
+      "end_ms": 3162,
+      "words": [
+        {
+          "index": 8,
+          "word": "ya",
+          "start_ms": 2420,
+          "end_ms": 2602
+        },
+        {
+          "index": 9,
+          "word": "terminó",
+          "start_ms": 2615,
+          "end_ms": 3162
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Se llama el Efecto",
+      "start_ms": 4062,
+      "end_ms": 5117,
+      "words": [
+        {
+          "index": 10,
+          "word": "Se",
+          "start_ms": 4062,
+          "end_ms": 4297
+        },
+        {
+          "index": 11,
+          "word": "llama",
+          "start_ms": 4310,
+          "end_ms": 4609
+        },
+        {
+          "index": 12,
+          "word": "el",
+          "start_ms": 4622,
+          "end_ms": 4714
+        },
+        {
+          "index": 13,
+          "word": "Efecto",
+          "start_ms": 4727,
+          "end_ms": 5117
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Zeigarnik",
+      "start_ms": 5130,
+      "end_ms": 5872,
+      "words": [
+        {
+          "index": 14,
+          "word": "Zeigarnik",
+          "start_ms": 5130,
+          "end_ms": 5872
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "En 1927",
+      "start_ms": 6771,
+      "end_ms": 8477,
+      "words": [
+        {
+          "index": 15,
+          "word": "En",
+          "start_ms": 6771,
+          "end_ms": 6953
+        },
+        {
+          "index": 16,
+          "word": "1927",
+          "start_ms": 6966,
+          "end_ms": 8477
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "la psicóloga Bluma Zeigarnik",
+      "start_ms": 8815,
+      "end_ms": 10391,
+      "words": [
+        {
+          "index": 17,
+          "word": "la",
+          "start_ms": 8815,
+          "end_ms": 8906
+        },
+        {
+          "index": 18,
+          "word": "psicóloga",
+          "start_ms": 8919,
+          "end_ms": 9492
+        },
+        {
+          "index": 19,
+          "word": "Bluma",
+          "start_ms": 9505,
+          "end_ms": 9844
+        },
+        {
+          "index": 20,
+          "word": "Zeigarnik",
+          "start_ms": 9857,
+          "end_ms": 10391
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "descubrió que el cerebro",
+      "start_ms": 10404,
+      "end_ms": 11693,
+      "words": [
+        {
+          "index": 21,
+          "word": "descubrió",
+          "start_ms": 10404,
+          "end_ms": 10977
+        },
+        {
+          "index": 22,
+          "word": "que",
+          "start_ms": 10990,
+          "end_ms": 11133
+        },
+        {
+          "index": 23,
+          "word": "el",
+          "start_ms": 11146,
+          "end_ms": 11263
+        },
+        {
+          "index": 24,
+          "word": "cerebro",
+          "start_ms": 11276,
+          "end_ms": 11693
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "recuerda mucho mejor lo",
+      "start_ms": 11706,
+      "end_ms": 13073,
+      "words": [
+        {
+          "index": 25,
+          "word": "recuerda",
+          "start_ms": 11706,
+          "end_ms": 12201
+        },
+        {
+          "index": 26,
+          "word": "mucho",
+          "start_ms": 12214,
+          "end_ms": 12591
+        },
+        {
+          "index": 27,
+          "word": "mejor",
+          "start_ms": 12604,
+          "end_ms": 12956
+        },
+        {
+          "index": 28,
+          "word": "lo",
+          "start_ms": 12969,
+          "end_ms": 13073
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "que queda inconcluso",
+      "start_ms": 13086,
+      "end_ms": 14271,
+      "words": [
+        {
+          "index": 29,
+          "word": "que",
+          "start_ms": 13086,
+          "end_ms": 13229
+        },
+        {
+          "index": 30,
+          "word": "queda",
+          "start_ms": 13242,
+          "end_ms": 13516
+        },
+        {
+          "index": 31,
+          "word": "inconcluso",
+          "start_ms": 13529,
+          "end_ms": 14271
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Cuando algo no tiene",
+      "start_ms": 15169,
+      "end_ms": 16211,
+      "words": [
+        {
+          "index": 32,
+          "word": "Cuando",
+          "start_ms": 15169,
+          "end_ms": 15495
+        },
+        {
+          "index": 33,
+          "word": "algo",
+          "start_ms": 15508,
+          "end_ms": 15755
+        },
+        {
+          "index": 34,
+          "word": "no",
+          "start_ms": 15768,
+          "end_ms": 15938
+        },
+        {
+          "index": 35,
+          "word": "tiene",
+          "start_ms": 15951,
+          "end_ms": 16211
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "cierre",
+      "start_ms": 16224,
+      "end_ms": 16667,
+      "words": [
+        {
+          "index": 36,
+          "word": "cierre",
+          "start_ms": 16224,
+          "end_ms": 16667
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "sigue consumiendo atención en",
+      "start_ms": 16979,
+      "end_ms": 18516,
+      "words": [
+        {
+          "index": 37,
+          "word": "sigue",
+          "start_ms": 16979,
+          "end_ms": 17266
+        },
+        {
+          "index": 38,
+          "word": "consumiendo",
+          "start_ms": 17279,
+          "end_ms": 17891
+        },
+        {
+          "index": 39,
+          "word": "atención",
+          "start_ms": 17904,
+          "end_ms": 18398
+        },
+        {
+          "index": 40,
+          "word": "en",
+          "start_ms": 18411,
+          "end_ms": 18516
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "segundo plano",
+      "start_ms": 18529,
+      "end_ms": 19401,
+      "words": [
+        {
+          "index": 41,
+          "word": "segundo",
+          "start_ms": 18529,
+          "end_ms": 18971
+        },
+        {
+          "index": 42,
+          "word": "plano",
+          "start_ms": 18984,
+          "end_ms": 19401
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Escribe en papel tu",
+      "start_ms": 20300,
+      "end_ms": 21406,
+      "words": [
+        {
+          "index": 43,
+          "word": "Escribe",
+          "start_ms": 20300,
+          "end_ms": 20794
+        },
+        {
+          "index": 44,
+          "word": "en",
+          "start_ms": 20807,
+          "end_ms": 20898
+        },
+        {
+          "index": 45,
+          "word": "papel",
+          "start_ms": 20911,
+          "end_ms": 21289
+        },
+        {
+          "index": 46,
+          "word": "tu",
+          "start_ms": 21302,
+          "end_ms": 21406
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "siguiente paso",
+      "start_ms": 21419,
+      "end_ms": 22357,
+      "words": [
+        {
+          "index": 47,
+          "word": "siguiente",
+          "start_ms": 21419,
+          "end_ms": 21914
+        },
+        {
+          "index": 48,
+          "word": "paso",
+          "start_ms": 21927,
+          "end_ms": 22357
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Ese simple gesto apaga",
+      "start_ms": 23255,
+      "end_ms": 24622,
+      "words": [
+        {
+          "index": 49,
+          "word": "Ese",
+          "start_ms": 23255,
+          "end_ms": 23529
+        },
+        {
+          "index": 50,
+          "word": "simple",
+          "start_ms": 23542,
+          "end_ms": 23932
+        },
+        {
+          "index": 51,
+          "word": "gesto",
+          "start_ms": 23945,
+          "end_ms": 24284
+        },
+        {
+          "index": 52,
+          "word": "apaga",
+          "start_ms": 24297,
+          "end_ms": 24622
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "el bucle",
+      "start_ms": 24635,
+      "end_ms": 25130,
+      "words": [
+        {
+          "index": 53,
+          "word": "el",
+          "start_ms": 24635,
+          "end_ms": 24714
+        },
+        {
+          "index": 54,
+          "word": "bucle",
+          "start_ms": 24727,
+          "end_ms": 25130
+        }
+      ]
+    }
+  ]
+}
