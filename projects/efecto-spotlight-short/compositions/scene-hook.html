@@ -1,0 +1,159 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #1c1e21;
+      overflow: hidden;
+    }
+    .safe-box {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 660px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .eyebrow {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: "Space Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: #2b59c3;
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 4px 4px 0 #1c1e21;
+      border-radius: 8px;
+      padding: 8px 18px;
+    }
+    .headline {
+      font-family: "Outfit", sans-serif;
+      font-size: 56px;
+      font-weight: 800;
+      line-height: 1.08;
+      color: #1c1e21;
+    }
+    .headline span {
+      color: #b83b1d;
+    }
+    .board-card {
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 6px 6px 0 #1c1e21;
+      border-radius: 14px;
+      padding: 18px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+    .reveal-pill {
+      font-family: "Outfit", sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      color: #fffdf8;
+      background: #2b59c3;
+      border: 2px solid #1c1e21;
+      box-shadow: 4px 4px 0 #1c1e21;
+      border-radius: 10px;
+      padding: 10px 26px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-hook" data-width="1080" data-height="1920">
+    <div id="hk-clip" class="clip" data-start="0" data-duration="6.7" data-track-index="0">
+      <div id="hk-box" class="safe-box">
+        <div class="eyebrow">SESGO COGNITIVO · #08</div>
+
+        <h1 id="hk-title" class="headline">
+          ¿Crees que todos notaron <span>ese error</span> hoy?
+        </h1>
+
+        <div class="board-card">
+          <svg width="560" height="300" viewBox="0 0 560 300" fill="none">
+            <!-- Overhead spotlight fixture -->
+            <rect x="248" y="14" width="64" height="22" rx="6" fill="#1C1E21" />
+            <polygon
+              id="hk-cone"
+              points="260,36 300,36 440,262 120,262"
+              fill="rgba(217, 93, 57, 0.16)"
+            />
+            <line
+              id="hk-beam-l"
+              x1="260"
+              y1="36"
+              x2="120"
+              y2="262"
+              stroke="#D95D39"
+              stroke-width="4"
+              stroke-dasharray="280"
+              stroke-dashoffset="0"
+            />
+            <line
+              id="hk-beam-r"
+              x1="300"
+              y1="36"
+              x2="440"
+              y2="262"
+              stroke="#D95D39"
+              stroke-width="4"
+              stroke-dasharray="280"
+              stroke-dashoffset="0"
+            />
+            <!-- Center figure -->
+            <circle cx="280" cy="140" r="24" fill="#FFFDF8" stroke="#1C1E21" stroke-width="5" />
+            <path
+              id="hk-body"
+              d="M280 164 L280 222 M242 188 L318 188 M280 222 L252 262 M280 222 L308 262"
+              stroke="#1C1E21"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-dasharray="260"
+              stroke-dashoffset="0"
+            />
+            <!-- Bystander dots in shadow -->
+            <circle cx="72" cy="180" r="14" stroke="#4A5058" stroke-width="3" fill="#EFECE4" />
+            <path d="M72 194 L72 246" stroke="#4A5058" stroke-width="3" stroke-linecap="round" />
+            <circle cx="488" cy="180" r="14" stroke="#4A5058" stroke-width="3" fill="#EFECE4" />
+            <path d="M488 194 L488 246" stroke="#4A5058" stroke-width="3" stroke-linecap="round" />
+          </svg>
+
+          <div id="hk-pill" class="reveal-pill">Realidad: casi nadie lo vio</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 already visible with spotlight & headline
+    tl.fromTo(
+      "#hk-beam-l, #hk-beam-r",
+      { strokeDashoffset: 120 },
+      { strokeDashoffset: 0, duration: 0.7, ease: "power2.out" },
+      0
+    );
+    tl.fromTo(
+      "#hk-cone",
+      { opacity: 0.55 },
+      { opacity: 1, duration: 0.7, ease: "power2.out" },
+      0
+    );
+    tl.fromTo(
+      "#hk-pill",
+      { opacity: 0, y: 16, scale: 0.94 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" },
+      3.85
+    );
+    tl.to("#hk-box", { opacity: 0.15, duration: 0.12, ease: "power2.in" }, 6.55);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-hook"] = tl;
+  </script>
+</template>

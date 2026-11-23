@@ -1,0 +1,1218 @@
+{
+  "engine": "edge",
+  "preset": "psico-es-femenina",
+  "voice": "es-MX-DaliaNeural",
+  "rate": "-2%",
+  "pitch": "+0Hz",
+  "duration_sec": 33.12,
+  "word_count": 83,
+  "cue_count": 26,
+  "words": [
+    {
+      "index": 0,
+      "word": "Crees",
+      "start_ms": 101,
+      "end_ms": 343
+    },
+    {
+      "index": 1,
+      "word": "que",
+      "start_ms": 356,
+      "end_ms": 484
+    },
+    {
+      "index": 2,
+      "word": "todos",
+      "start_ms": 496,
+      "end_ms": 841
+    },
+    {
+      "index": 3,
+      "word": "notaron",
+      "start_ms": 854,
+      "end_ms": 1300
+    },
+    {
+      "index": 4,
+      "word": "ese",
+      "start_ms": 1313,
+      "end_ms": 1530
+    },
+    {
+      "index": 5,
+      "word": "error",
+      "start_ms": 1542,
+      "end_ms": 1810
+    },
+    {
+      "index": 6,
+      "word": "que",
+      "start_ms": 1823,
+      "end_ms": 1950
+    },
+    {
+      "index": 7,
+      "word": "cometiste",
+      "start_ms": 1963,
+      "end_ms": 2588
+    },
+    {
+      "index": 8,
+      "word": "hoy",
+      "start_ms": 2601,
+      "end_ms": 2818
+    },
+    {
+      "index": 9,
+      "word": "En",
+      "start_ms": 3712,
+      "end_ms": 3852
+    },
+    {
+      "index": 10,
+      "word": "realidad",
+      "start_ms": 3865,
+      "end_ms": 4464
+    },
+    {
+      "index": 11,
+      "word": "casi",
+      "start_ms": 4796,
+      "end_ms": 5102
+    },
+    {
+      "index": 12,
+      "word": "nadie",
+      "start_ms": 5115,
+      "end_ms": 5497
+    },
+    {
+      "index": 13,
+      "word": "lo",
+      "start_ms": 5510,
+      "end_ms": 5612
+    },
+    {
+      "index": 14,
+      "word": "vio",
+      "start_ms": 5625,
+      "end_ms": 5918
+    },
+    {
+      "index": 15,
+      "word": "En",
+      "start_ms": 6811,
+      "end_ms": 6939
+    },
+    {
+      "index": 16,
+      "word": "el",
+      "start_ms": 6952,
+      "end_ms": 7079
+    },
+    {
+      "index": 17,
+      "word": "año",
+      "start_ms": 7092,
+      "end_ms": 7296
+    },
+    {
+      "index": 18,
+      "word": "2000",
+      "start_ms": 7309,
+      "end_ms": 7679
+    },
+    {
+      "index": 19,
+      "word": "el",
+      "start_ms": 8023,
+      "end_ms": 8099
+    },
+    {
+      "index": 20,
+      "word": "psicólogo",
+      "start_ms": 8112,
+      "end_ms": 8635
+    },
+    {
+      "index": 21,
+      "word": "Thomas",
+      "start_ms": 8648,
+      "end_ms": 8992
+    },
+    {
+      "index": 22,
+      "word": "Gilovich",
+      "start_ms": 9005,
+      "end_ms": 9503
+    },
+    {
+      "index": 23,
+      "word": "hizo",
+      "start_ms": 9515,
+      "end_ms": 9758
+    },
+    {
+      "index": 24,
+      "word": "un",
+      "start_ms": 9770,
+      "end_ms": 9898
+    },
+    {
+      "index": 25,
+      "word": "experimento",
+      "start_ms": 9911,
+      "end_ms": 10599
+    },
+    {
+      "index": 26,
+      "word": "en",
+      "start_ms": 10612,
+      "end_ms": 10702
+    },
+    {
+      "index": 27,
+      "word": "Cornell",
+      "start_ms": 10714,
+      "end_ms": 11173
+    },
+    {
+      "index": 28,
+      "word": "Pidió",
+      "start_ms": 12054,
+      "end_ms": 12334
+    },
+    {
+      "index": 29,
+      "word": "a",
+      "start_ms": 12347,
+      "end_ms": 12397
+    },
+    {
+      "index": 30,
+      "word": "varios",
+      "start_ms": 12398,
+      "end_ms": 12742
+    },
+    {
+      "index": 31,
+      "word": "estudiantes",
+      "start_ms": 12755,
+      "end_ms": 13406
+    },
+    {
+      "index": 32,
+      "word": "entrar",
+      "start_ms": 13418,
+      "end_ms": 13750
+    },
+    {
+      "index": 33,
+      "word": "a",
+      "start_ms": 13763,
+      "end_ms": 13813
+    },
+    {
+      "index": 34,
+      "word": "un",
+      "start_ms": 13814,
+      "end_ms": 13967
+    },
+    {
+      "index": 35,
+      "word": "salón",
+      "start_ms": 13980,
+      "end_ms": 14349
+    },
+    {
+      "index": 36,
+      "word": "con",
+      "start_ms": 14362,
+      "end_ms": 14541
+    },
+    {
+      "index": 37,
+      "word": "una",
+      "start_ms": 14554,
+      "end_ms": 14732
+    },
+    {
+      "index": 38,
+      "word": "camiseta",
+      "start_ms": 14745,
+      "end_ms": 15319
+    },
+    {
+      "index": 39,
+      "word": "ridícula",
+      "start_ms": 15332,
+      "end_ms": 15944
+    },
+    {
+      "index": 40,
+      "word": "Ellos",
+      "start_ms": 16824,
+      "end_ms": 17156
+    },
+    {
+      "index": 41,
+      "word": "juraron",
+      "start_ms": 17168,
+      "end_ms": 17602
+    },
+    {
+      "index": 42,
+      "word": "que",
+      "start_ms": 17615,
+      "end_ms": 17730
+    },
+    {
+      "index": 43,
+      "word": "el",
+      "start_ms": 17742,
+      "end_ms": 17832
+    },
+    {
+      "index": 44,
+      "word": "cincuenta",
+      "start_ms": 17844,
+      "end_ms": 18380
+    },
+    {
+      "index": 45,
+      "word": "por",
+      "start_ms": 18393,
+      "end_ms": 18584
+    },
+    {
+      "index": 46,
+      "word": "ciento",
+      "start_ms": 18597,
+      "end_ms": 18941
+    },
+    {
+      "index": 47,
+      "word": "la",
+      "start_ms": 18954,
+      "end_ms": 19056
+    },
+    {
+      "index": 48,
+      "word": "notó",
+      "start_ms": 19069,
+      "end_ms": 19413
+    },
+    {
+      "index": 49,
+      "word": "Pero",
+      "start_ms": 20293,
+      "end_ms": 20434
+    },
+    {
+      "index": 50,
+      "word": "la",
+      "start_ms": 20446,
+      "end_ms": 20561
+    },
+    {
+      "index": 51,
+      "word": "cifra",
+      "start_ms": 20574,
+      "end_ms": 20944
+    },
+    {
+      "index": 52,
+      "word": "real",
+      "start_ms": 20957,
+      "end_ms": 21365
+    },
+    {
+      "index": 53,
+      "word": "fue",
+      "start_ms": 21378,
+      "end_ms": 21607
+    },
+    {
+      "index": 54,
+      "word": "menos",
+      "start_ms": 21620,
+      "end_ms": 22015
+    },
+    {
+      "index": 55,
+      "word": "de",
+      "start_ms": 22028,
+      "end_ms": 22105
+    },
+    {
+      "index": 56,
+      "word": "la",
+      "start_ms": 22117,
+      "end_ms": 22207
+    },
+    {
+      "index": 57,
+      "word": "mitad",
+      "start_ms": 22219,
+      "end_ms": 22666
+    },
+    {
+      "index": 58,
+      "word": "Se",
+      "start_ms": 23559,
+      "end_ms": 23724
+    },
+    {
+      "index": 59,
+      "word": "llama",
+      "start_ms": 23737,
+      "end_ms": 24107
+    },
+    {
+      "index": 60,
+      "word": "el",
+      "start_ms": 24120,
+      "end_ms": 24209
+    },
+    {
+      "index": 61,
+      "word": "Efecto",
+      "start_ms": 24222,
+      "end_ms": 24630
+    },
+    {
+      "index": 62,
+      "word": "Spotlight",
+      "start_ms": 24643,
+      "end_ms": 25166
+    },
+    {
+      "index": 63,
+      "word": "tu",
+      "start_ms": 25459,
+      "end_ms": 25561
+    },
+    {
+      "index": 64,
+      "word": "cerebro",
+      "start_ms": 25574,
+      "end_ms": 25969
+    },
+    {
+      "index": 65,
+      "word": "cree",
+      "start_ms": 25982,
+      "end_ms": 26173
+    },
+    {
+      "index": 66,
+      "word": "que",
+      "start_ms": 26186,
+      "end_ms": 26314
+    },
+    {
+      "index": 67,
+      "word": "un",
+      "start_ms": 26327,
+      "end_ms": 26467
+    },
+    {
+      "index": 68,
+      "word": "foco",
+      "start_ms": 26480,
+      "end_ms": 26837
+    },
+    {
+      "index": 69,
+      "word": "te",
+      "start_ms": 26850,
+      "end_ms": 26952
+    },
+    {
+      "index": 70,
+      "word": "apunta",
+      "start_ms": 26964,
+      "end_ms": 27372
+    },
+    {
+      "index": 71,
+      "word": "todo",
+      "start_ms": 27385,
+      "end_ms": 27704
+    },
+    {
+      "index": 72,
+      "word": "el",
+      "start_ms": 27717,
+      "end_ms": 27832
+    },
+    {
+      "index": 73,
+      "word": "día",
+      "start_ms": 27844,
+      "end_ms": 28150
+    },
+    {
+      "index": 74,
+      "word": "Pero",
+      "start_ms": 29031,
+      "end_ms": 29209
+    },
+    {
+      "index": 75,
+      "word": "todos",
+      "start_ms": 29222,
+      "end_ms": 29592
+    },
+    {
+      "index": 76,
+      "word": "están",
+      "start_ms": 29605,
+      "end_ms": 29911
+    },
+    {
+      "index": 77,
+      "word": "demasiado",
+      "start_ms": 29923,
+      "end_ms": 30497
+    },
+    {
+      "index": 78,
+      "word": "ocupados",
+      "start_ms": 30510,
+      "end_ms": 31084
+    },
+    {
+      "index": 79,
+      "word": "con",
+      "start_ms": 31097,
+      "end_ms": 31276
+    },
+    {
+      "index": 80,
+      "word": "su",
+      "start_ms": 31288,
+      "end_ms": 31416
+    },
+    {
+      "index": 81,
+      "word": "propio",
+      "start_ms": 31429,
+      "end_ms": 31786
+    },
+    {
+      "index": 82,
+      "word": "foco",
+      "start_ms": 31798,
+      "end_ms": 32232
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "Crees que todos notaron",
+      "start_ms": 101,
+      "end_ms": 1300,
+      "words": [
+        {
+          "index": 0,
+          "word": "Crees",
+          "start_ms": 101,
+          "end_ms": 343
+        },
+        {
+          "index": 1,
+          "word": "que",
+          "start_ms": 356,
+          "end_ms": 484
+        },
+        {
+          "index": 2,
+          "word": "todos",
+          "start_ms": 496,
+          "end_ms": 841
+        },
+        {
+          "index": 3,
+          "word": "notaron",
+          "start_ms": 854,
+          "end_ms": 1300
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "ese error que cometiste",
+      "start_ms": 1313,
+      "end_ms": 2588,
+      "words": [
+        {
+          "index": 4,
+          "word": "ese",
+          "start_ms": 1313,
+          "end_ms": 1530
+        },
+        {
+          "index": 5,
+          "word": "error",
+          "start_ms": 1542,
+          "end_ms": 1810
+        },
+        {
+          "index": 6,
+          "word": "que",
+          "start_ms": 1823,
+          "end_ms": 1950
+        },
+        {
+          "index": 7,
+          "word": "cometiste",
+          "start_ms": 1963,
+          "end_ms": 2588
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "hoy",
+      "start_ms": 2601,
+      "end_ms": 2818,
+      "words": [
+        {
+          "index": 8,
+          "word": "hoy",
+          "start_ms": 2601,
+          "end_ms": 2818
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "En realidad",
+      "start_ms": 3712,
+      "end_ms": 4464,
+      "words": [
+        {
+          "index": 9,
+          "word": "En",
+          "start_ms": 3712,
+          "end_ms": 3852
+        },
+        {
+          "index": 10,
+          "word": "realidad",
+          "start_ms": 3865,
+          "end_ms": 4464
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "casi nadie lo vio",
+      "start_ms": 4796,
+      "end_ms": 5918,
+      "words": [
+        {
+          "index": 11,
+          "word": "casi",
+          "start_ms": 4796,
+          "end_ms": 5102
+        },
+        {
+          "index": 12,
+          "word": "nadie",
+          "start_ms": 5115,
+          "end_ms": 5497
+        },
+        {
+          "index": 13,
+          "word": "lo",
+          "start_ms": 5510,
+          "end_ms": 5612
+        },
+        {
+          "index": 14,
+          "word": "vio",
+          "start_ms": 5625,
+          "end_ms": 5918
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "En el año 2000",
+      "start_ms": 6811,
+      "end_ms": 7679,
+      "words": [
+        {
+          "index": 15,
+          "word": "En",
+          "start_ms": 6811,
+          "end_ms": 6939
+        },
+        {
+          "index": 16,
+          "word": "el",
+          "start_ms": 6952,
+          "end_ms": 7079
+        },
+        {
+          "index": 17,
+          "word": "año",
+          "start_ms": 7092,
+          "end_ms": 7296
+        },
+        {
+          "index": 18,
+          "word": "2000",
+          "start_ms": 7309,
+          "end_ms": 7679
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "el psicólogo Thomas Gilovich",
+      "start_ms": 8023,
+      "end_ms": 9503,
+      "words": [
+        {
+          "index": 19,
+          "word": "el",
+          "start_ms": 8023,
+          "end_ms": 8099
+        },
+        {
+          "index": 20,
+          "word": "psicólogo",
+          "start_ms": 8112,
+          "end_ms": 8635
+        },
+        {
+          "index": 21,
+          "word": "Thomas",
+          "start_ms": 8648,
+          "end_ms": 8992
+        },
+        {
+          "index": 22,
+          "word": "Gilovich",
+          "start_ms": 9005,
+          "end_ms": 9503
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "hizo un experimento en",
+      "start_ms": 9515,
+      "end_ms": 10702,
+      "words": [
+        {
+          "index": 23,
+          "word": "hizo",
+          "start_ms": 9515,
+          "end_ms": 9758
+        },
+        {
+          "index": 24,
+          "word": "un",
+          "start_ms": 9770,
+          "end_ms": 9898
+        },
+        {
+          "index": 25,
+          "word": "experimento",
+          "start_ms": 9911,
+          "end_ms": 10599
+        },
+        {
+          "index": 26,
+          "word": "en",
+          "start_ms": 10612,
+          "end_ms": 10702
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Cornell",
+      "start_ms": 10714,
+      "end_ms": 11173,
+      "words": [
+        {
+          "index": 27,
+          "word": "Cornell",
+          "start_ms": 10714,
+          "end_ms": 11173
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Pidió a varios estudiantes",
+      "start_ms": 12054,
+      "end_ms": 13406,
+      "words": [
+        {
+          "index": 28,
+          "word": "Pidió",
+          "start_ms": 12054,
+          "end_ms": 12334
+        },
+        {
+          "index": 29,
+          "word": "a",
+          "start_ms": 12347,
+          "end_ms": 12397
+        },
+        {
+          "index": 30,
+          "word": "varios",
+          "start_ms": 12398,
+          "end_ms": 12742
+        },
+        {
+          "index": 31,
+          "word": "estudiantes",
+          "start_ms": 12755,
+          "end_ms": 13406
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "entrar a un salón",
+      "start_ms": 13418,
+      "end_ms": 14349,
+      "words": [
+        {
+          "index": 32,
+          "word": "entrar",
+          "start_ms": 13418,
+          "end_ms": 13750
+        },
+        {
+          "index": 33,
+          "word": "a",
+          "start_ms": 13763,
+          "end_ms": 13813
+        },
+        {
+          "index": 34,
+          "word": "un",
+          "start_ms": 13814,
+          "end_ms": 13967
+        },
+        {
+          "index": 35,
+          "word": "salón",
+          "start_ms": 13980,
+          "end_ms": 14349
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "con una camiseta ridícula",
+      "start_ms": 14362,
+      "end_ms": 15944,
+      "words": [
+        {
+          "index": 36,
+          "word": "con",
+          "start_ms": 14362,
+          "end_ms": 14541
+        },
+        {
+          "index": 37,
+          "word": "una",
+          "start_ms": 14554,
+          "end_ms": 14732
+        },
+        {
+          "index": 38,
+          "word": "camiseta",
+          "start_ms": 14745,
+          "end_ms": 15319
+        },
+        {
+          "index": 39,
+          "word": "ridícula",
+          "start_ms": 15332,
+          "end_ms": 15944
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "Ellos juraron que el",
+      "start_ms": 16824,
+      "end_ms": 17832,
+      "words": [
+        {
+          "index": 40,
+          "word": "Ellos",
+          "start_ms": 16824,
+          "end_ms": 17156
+        },
+        {
+          "index": 41,
+          "word": "juraron",
+          "start_ms": 17168,
+          "end_ms": 17602
+        },
+        {
+          "index": 42,
+          "word": "que",
+          "start_ms": 17615,
+          "end_ms": 17730
+        },
+        {
+          "index": 43,
+          "word": "el",
+          "start_ms": 17742,
+          "end_ms": 17832
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "cincuenta por ciento la",
+      "start_ms": 17844,
+      "end_ms": 19056,
+      "words": [
+        {
+          "index": 44,
+          "word": "cincuenta",
+          "start_ms": 17844,
+          "end_ms": 18380
+        },
+        {
+          "index": 45,
+          "word": "por",
+          "start_ms": 18393,
+          "end_ms": 18584
+        },
+        {
+          "index": 46,
+          "word": "ciento",
+          "start_ms": 18597,
+          "end_ms": 18941
+        },
+        {
+          "index": 47,
+          "word": "la",
+          "start_ms": 18954,
+          "end_ms": 19056
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "notó",
+      "start_ms": 19069,
+      "end_ms": 19413,
+      "words": [
+        {
+          "index": 48,
+          "word": "notó",
+          "start_ms": 19069,
+          "end_ms": 19413
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Pero la cifra real",
+      "start_ms": 20293,
+      "end_ms": 21365,
+      "words": [
+        {
+          "index": 49,
+          "word": "Pero",
+          "start_ms": 20293,
+          "end_ms": 20434
+        },
+        {
+          "index": 50,
+          "word": "la",
+          "start_ms": 20446,
+          "end_ms": 20561
+        },
+        {
+          "index": 51,
+          "word": "cifra",
+          "start_ms": 20574,
+          "end_ms": 20944
+        },
+        {
+          "index": 52,
+          "word": "real",
+          "start_ms": 20957,
+          "end_ms": 21365
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "fue menos de la",
+      "start_ms": 21378,
+      "end_ms": 22207,
+      "words": [
+        {
+          "index": 53,
+          "word": "fue",
+          "start_ms": 21378,
+          "end_ms": 21607
+        },
+        {
+          "index": 54,
+          "word": "menos",
+          "start_ms": 21620,
+          "end_ms": 22015
+        },
+        {
+          "index": 55,
+          "word": "de",
+          "start_ms": 22028,
+          "end_ms": 22105
+        },
+        {
+          "index": 56,
+          "word": "la",
+          "start_ms": 22117,
+          "end_ms": 22207
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "mitad",
+      "start_ms": 22219,
+      "end_ms": 22666,
+      "words": [
+        {
+          "index": 57,
+          "word": "mitad",
+          "start_ms": 22219,
+          "end_ms": 22666
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "Se llama el Efecto",
+      "start_ms": 23559,
+      "end_ms": 24630,
+      "words": [
+        {
+          "index": 58,
+          "word": "Se",
+          "start_ms": 23559,
+          "end_ms": 23724
+        },
+        {
+          "index": 59,
+          "word": "llama",
+          "start_ms": 23737,
+          "end_ms": 24107
+        },
+        {
+          "index": 60,
+          "word": "el",
+          "start_ms": 24120,
+          "end_ms": 24209
+        },
+        {
+          "index": 61,
+          "word": "Efecto",
+          "start_ms": 24222,
+          "end_ms": 24630
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "Spotlight",
+      "start_ms": 24643,
+      "end_ms": 25166,
+      "words": [
+        {
+          "index": 62,
+          "word": "Spotlight",
+          "start_ms": 24643,
+          "end_ms": 25166
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "tu cerebro cree que",
+      "start_ms": 25459,
+      "end_ms": 26314,
+      "words": [
+        {
+          "index": 63,
+          "word": "tu",
+          "start_ms": 25459,
+          "end_ms": 25561
+        },
+        {
+          "index": 64,
+          "word": "cerebro",
+          "start_ms": 25574,
+          "end_ms": 25969
+        },
+        {
+          "index": 65,
+          "word": "cree",
+          "start_ms": 25982,
+          "end_ms": 26173
+        },
+        {
+          "index": 66,
+          "word": "que",
+          "start_ms": 26186,
+          "end_ms": 26314
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "un foco te apunta",
+      "start_ms": 26327,
+      "end_ms": 27372,
+      "words": [
+        {
+          "index": 67,
+          "word": "un",
+          "start_ms": 26327,
+          "end_ms": 26467
+        },
+        {
+          "index": 68,
+          "word": "foco",
+          "start_ms": 26480,
+          "end_ms": 26837
+        },
+        {
+          "index": 69,
+          "word": "te",
+          "start_ms": 26850,
+          "end_ms": 26952
+        },
+        {
+          "index": 70,
+          "word": "apunta",
+          "start_ms": 26964,
+          "end_ms": 27372
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "todo el día",
+      "start_ms": 27385,
+      "end_ms": 28150,
+      "words": [
+        {
+          "index": 71,
+          "word": "todo",
+          "start_ms": 27385,
+          "end_ms": 27704
+        },
+        {
+          "index": 72,
+          "word": "el",
+          "start_ms": 27717,
+          "end_ms": 27832
+        },
+        {
+          "index": 73,
+          "word": "día",
+          "start_ms": 27844,
+          "end_ms": 28150
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "Pero todos están demasiado",
+      "start_ms": 29031,
+      "end_ms": 30497,
+      "words": [
+        {
+          "index": 74,
+          "word": "Pero",
+          "start_ms": 29031,
+          "end_ms": 29209
+        },
+        {
+          "index": 75,
+          "word": "todos",
+          "start_ms": 29222,
+          "end_ms": 29592
+        },
+        {
+          "index": 76,
+          "word": "están",
+          "start_ms": 29605,
+          "end_ms": 29911
+        },
+        {
+          "index": 77,
+          "word": "demasiado",
+          "start_ms": 29923,
+          "end_ms": 30497
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "ocupados con su propio",
+      "start_ms": 30510,
+      "end_ms": 31786,
+      "words": [
+        {
+          "index": 78,
+          "word": "ocupados",
+          "start_ms": 30510,
+          "end_ms": 31084
+        },
+        {
+          "index": 79,
+          "word": "con",
+          "start_ms": 31097,
+          "end_ms": 31276
+        },
+        {
+          "index": 80,
+          "word": "su",
+          "start_ms": 31288,
+          "end_ms": 31416
+        },
+        {
+          "index": 81,
+          "word": "propio",
+          "start_ms": 31429,
+          "end_ms": 31786
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "foco",
+      "start_ms": 31798,
+      "end_ms": 32232,
+      "words": [
+        {
+          "index": 82,
+          "word": "foco",
+          "start_ms": 31798,
+          "end_ms": 32232
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #1c1e21;
+      overflow: hidden;
+    }
+    .safe-box {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 660px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .eyebrow {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: "Space Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #ffffff;
+      background: #2b59c3;
+      border: 2px solid #1c1e21;
+      box-shadow: 4px 4px 0 #1c1e21;
+      border-radius: 8px;
+      padding: 8px 18px;
+    }
+    .headline {
+      font-family: "Outfit", sans-serif;
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.08;
+      color: #1c1e21;
+    }
+    .stage-card {
+      position: relative;
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 6px 6px 0 #1c1e21;
+      border-radius: 14px;
+      height: 360px;
+      padding: 20px;
+      overflow: hidden;
+    }
+    .stage-layer {
+      position: absolute;
+      inset: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .layer-label {
+      font-family: "Space Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      text-align: center;
+    }
+    .label-solo {
+      color: #b83b1d;
+    }
+    .label-many {
+      color: #2b59c3;
+    }
+    .takeaway {
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 4px 4px 0 #1c1e21;
+      border-radius: 12px;
+      padding: 16px 22px;
+      font-family: "Outfit", sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: #1c1e21;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-reframe" data-width="1080" data-height="1920">
+    <div id="sr-clip" class="clip" data-start="0" data-duration="10.4" data-track-index="0">
+      <div id="sr-box" class="safe-box">
+        <div class="eyebrow">EFECTO SPOTLIGHT</div>
+        <h2 class="headline">No eres el centro del foco ajeno</h2>
+
+        <div class="stage-card">
+          <!-- Stage A: 1 giant spotlight over you -->
+          <div id="sr-stage-a" class="stage-layer">
+            <svg width="560" height="250" viewBox="0 0 560 250" fill="none">
+              <rect x="250" y="8" width="60" height="18" rx="4" fill="#1C1E21" />
+              <polygon points="262,26 298,26 420,224 140,224" fill="rgba(217, 93, 57, 0.20)" />
+              <line x1="262" y1="26" x2="140" y2="224" stroke="#D95D39" stroke-width="4" />
+              <line x1="298" y1="26" x2="420" y2="224" stroke="#D95D39" stroke-width="4" />
+              <circle cx="280" cy="126" r="22" fill="#FFFDF8" stroke="#1C1E21" stroke-width="5" />
+              <path d="M280 148 L280 202 M246 170 L314 170 M280 202 L256 238 M280 202 L304 238" stroke="#1C1E21" stroke-width="5" stroke-linecap="round" />
+            </svg>
+            <div class="layer-label label-solo">Lo que sientes: 1 foco sobre ti</div>
+          </div>
+
+          <!-- Stage B: 5 individuals each with their own spotlight -->
+          <div id="sr-stage-b" class="stage-layer" style="opacity: 0">
+            <svg width="560" height="250" viewBox="0 0 560 250" fill="none">
+              <!-- Person 1 -->
+              <g id="sr-p1">
+                <polygon points="56,28 72,28 96,216 32,216" fill="rgba(43, 89, 195, 0.16)" />
+                <circle cx="64" cy="136" r="14" fill="#FFFDF8" stroke="#1C1E21" stroke-width="4" />
+                <path d="M64 150 L64 210 M46 168 L82 168" stroke="#1C1E21" stroke-width="4" stroke-linecap="round" />
+              </g>
+              <!-- Person 2 -->
+              <g id="sr-p2">
+                <polygon points="164,28 180,28 204,216 140,216" fill="rgba(43, 89, 195, 0.16)" />
+                <circle cx="172" cy="136" r="14" fill="#FFFDF8" stroke="#1C1E21" stroke-width="4" />
+                <path d="M172 150 L172 210 M154 168 L190 168" stroke="#1C1E21" stroke-width="4" stroke-linecap="round" />
+              </g>
+              <!-- Person 3 -->
+              <g id="sr-p3">
+                <polygon points="272,28 288,28 312,216 248,216" fill="rgba(217, 93, 57, 0.22)" />
+                <circle cx="280" cy="136" r="14" fill="#FFFDF8" stroke="#B83B1D" stroke-width="4" />
+                <path d="M280 150 L280 210 M262 168 L298 168" stroke="#B83B1D" stroke-width="4" stroke-linecap="round" />
+              </g>
+              <!-- Person 4 -->
+              <g id="sr-p4">
+                <polygon points="380,28 396,28 420,216 356,216" fill="rgba(43, 89, 195, 0.16)" />
+                <circle cx="388" cy="136" r="14" fill="#FFFDF8" stroke="#1C1E21" stroke-width="4" />
+                <path d="M388 150 L388 210 M370 168 L406 168" stroke="#1C1E21" stroke-width="4" stroke-linecap="round" />
+              </g>
+              <!-- Person 5 -->
+              <g id="sr-p5">
+                <polygon points="488,28 504,28 528,216 464,216" fill="rgba(43, 89, 195, 0.16)" />
+                <circle cx="496" cy="136" r="14" fill="#FFFDF8" stroke="#1C1E21" stroke-width="4" />
+                <path d="M496 150 L496 210 M478 168 L514 168" stroke="#1C1E21" stroke-width="4" stroke-linecap="round" />
+              </g>
+            </svg>
+            <div class="layer-label label-many">Realidad: cada uno con su propio foco</div>
+          </div>
+        </div>
+
+        <div id="sr-takeaway" class="takeaway">
+          Todos están ocupados en su propia mente
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#sr-box",
+      { opacity: 0.88, y: 12 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#sr-stage-a",
+      { opacity: 1 },
+      { opacity: 0, duration: 0.35, ease: "power2.in" },
+      5.15
+    );
+    tl.fromTo(
+      "#sr-stage-b",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.4, ease: "power3.out" },
+      5.4
+    );
+    tl.fromTo(
+      "#sr-p1, #sr-p2, #sr-p3, #sr-p4, #sr-p5",
+      { y: 16, opacity: 0 },
+      { y: 0, opacity: 1, duration: 0.35, stagger: 0.12, ease: "power3.out" },
+      5.45
+    );
+    tl.fromTo(
+      "#sr-takeaway",
+      { opacity: 0, y: 12 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      5.9
+    );
+    // Hold cleanly past 10.4s so the final line stays comfortably readable
+    tl.to("#sr-box", { opacity: 0.99, duration: 0.2 }, 10.15);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-reframe"] = tl;
+  </script>
+</template>

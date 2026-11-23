@@ -1,0 +1,156 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #1c1e21;
+      overflow: hidden;
+    }
+    .safe-box {
+      position: absolute;
+      left: 120px;
+      top: 296px;
+      width: 660px;
+      height: 720px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .case-card {
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 6px 6px 0 #1c1e21;
+      border-radius: 14px;
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .eyebrow {
+      font-family: "Space Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #2b59c3;
+    }
+    .title {
+      font-family: "Outfit", sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #1c1e21;
+    }
+    .desc {
+      font-family: "Inter", sans-serif;
+      font-size: 29px;
+      font-weight: 500;
+      line-height: 1.32;
+      color: #4a5058;
+    }
+    .sketch-card {
+      background: #fffdf8;
+      border: 2px solid #1c1e21;
+      box-shadow: 6px 6px 0 #1c1e21;
+      border-radius: 14px;
+      padding: 18px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    .sketch-caption {
+      font-family: "Space Mono", monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: #b83b1d;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-experiment" data-width="1080" data-height="1920">
+    <div id="se-clip" class="clip" data-start="0" data-duration="9.9" data-track-index="0">
+      <div id="se-box" class="safe-box">
+        <div id="se-case" class="case-card">
+          <div class="eyebrow">CORNELL · AÑO 2000</div>
+          <h2 class="title">Experimento de Gilovich</h2>
+          <p class="desc">
+            Voluntarios entraron tarde a un salón usando una camiseta llamativa.
+          </p>
+        </div>
+
+        <div id="se-sketch" class="sketch-card">
+          <svg width="560" height="270" viewBox="0 0 560 270" fill="none">
+            <!-- Hand-drawn T-shirt center -->
+            <path
+              id="se-shirt"
+              d="M210 56 L248 42 Q280 60 312 42 L350 56 L382 104 L344 124 L334 104 L334 224 L226 224 L226 104 L216 124 L178 104 Z"
+              fill="rgba(217, 93, 57, 0.14)"
+              stroke="#1C1E21"
+              stroke-width="5"
+              stroke-linejoin="round"
+              stroke-dasharray="920"
+              stroke-dashoffset="920"
+            />
+            <!-- Bold star/emblem on shirt -->
+            <path
+              id="se-emblem"
+              d="M280 96 L292 126 L324 128 L298 148 L308 178 L280 160 L252 178 L262 148 L236 128 L268 126 Z"
+              fill="#D95D39"
+              stroke="#1C1E21"
+              stroke-width="3"
+            />
+            <!-- Peer silhouettes in room -->
+            <circle id="se-p1" cx="76" cy="96" r="18" fill="#E8ECF4" stroke="#2B59C3" stroke-width="4" />
+            <path d="M52 152 Q76 124 100 152" stroke="#2B59C3" stroke-width="4" stroke-linecap="round" />
+            <circle id="se-p2" cx="84" cy="204" r="18" fill="#E8ECF4" stroke="#2B59C3" stroke-width="4" />
+            <path d="M60 254 Q84 228 108 254" stroke="#2B59C3" stroke-width="4" stroke-linecap="round" />
+            <circle id="se-p3" cx="484" cy="96" r="18" fill="#E8ECF4" stroke="#2B59C3" stroke-width="4" />
+            <path d="M460 152 Q484 124 508 152" stroke="#2B59C3" stroke-width="4" stroke-linecap="round" />
+            <circle id="se-p4" cx="476" cy="204" r="18" fill="#E8ECF4" stroke="#2B59C3" stroke-width="4" />
+            <path d="M452 254 Q476 228 500 254" stroke="#2B59C3" stroke-width="4" stroke-linecap="round" />
+          </svg>
+          <div id="se-caption" class="sketch-caption">¿Cuántos la recordaron?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#se-box",
+      { opacity: 0.85, y: 14 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#se-sketch",
+      { opacity: 0, y: 20 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      3.8
+    );
+    tl.fromTo(
+      "#se-shirt",
+      { strokeDashoffset: 920 },
+      { strokeDashoffset: 0, duration: 1.5, ease: "power2.out" },
+      4.3
+    );
+    tl.fromTo(
+      "#se-emblem",
+      { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" },
+      { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" },
+      5.5
+    );
+    tl.fromTo(
+      "#se-caption",
+      { opacity: 0 },
+      { opacity: 1, duration: 0.35, ease: "power2.out" },
+      7.2
+    );
+    tl.to("#se-box", { opacity: 0.15, duration: 0.12, ease: "power2.in" }, 9.75);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-experiment"] = tl;
+  </script>
+</template>
