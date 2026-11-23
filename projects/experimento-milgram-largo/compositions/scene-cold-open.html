@@ -1,0 +1,315 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f4f1ea;
+      overflow: hidden;
+    }
+    .stage {
+      position: absolute;
+      left: 120px;
+      top: 72px;
+      width: 1680px;
+      height: 798px;
+      display: grid;
+      grid-template-columns: 1000px 640px;
+      gap: 40px;
+    }
+    .console-card {
+      background: #171b21;
+      border: 1px solid rgba(234, 228, 211, 0.25);
+      border-radius: 12px;
+      padding: 36px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(234, 228, 211, 0.16);
+      padding-bottom: 20px;
+    }
+    .mono-tag {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #e09f3e;
+    }
+    .danger-badge {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      background: #9e2a2b;
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 4px;
+    }
+    .meter-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+    }
+    .volt-readout {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .volt-label {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #b7bec9;
+    }
+    .volt-range {
+      font-family: "EB Garamond", serif;
+      font-size: 72px;
+      font-weight: 700;
+      color: #eae4d3;
+      line-height: 1;
+    }
+    .wall-status {
+      background: #111418;
+      border: 1px solid rgba(240, 100, 100, 0.45);
+      border-radius: 8px;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .wall-text {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #f4f1ea;
+    }
+    .dossier-card {
+      background: #171b21;
+      border: 1px solid rgba(234, 228, 211, 0.25);
+      border-radius: 12px;
+      padding: 40px 42px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .doc-title {
+      font-family: "EB Garamond", serif;
+      font-size: 62px;
+      font-weight: 700;
+      line-height: 1.08;
+      color: #eae4d3;
+      margin-top: 16px;
+    }
+    .doc-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      border-top: 1px solid rgba(234, 228, 211, 0.16);
+      border-bottom: 1px solid rgba(234, 228, 211, 0.16);
+      padding: 24px 0;
+    }
+    .doc-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 28px;
+    }
+    .doc-k {
+      font-family: "IBM Plex Mono", monospace;
+      color: #b7bec9;
+    }
+    .doc-v {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      color: #f4f1ea;
+    }
+    .prompt-box {
+      background: #eae4d3;
+      color: #16181d;
+      border-radius: 8px;
+      padding: 24px 28px;
+      font-family: "EB Garamond", serif;
+      font-size: 50px;
+      font-weight: 700;
+      text-align: center;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-cold-open" data-width="1920" data-height="1080">
+    <div id="sco-clip" class="clip" data-start="0" data-duration="24.1" data-track-index="0">
+      <div id="sco-stage" class="stage">
+        <!-- Left 60%: Shock Generator Console -->
+        <div class="console-card">
+          <div class="card-top">
+            <span class="mono-tag">GENERADOR YALE · MODELO 1961</span>
+            <span id="sco-danger" class="danger-badge">XXX · 450V</span>
+          </div>
+
+          <div class="meter-row">
+            <div class="volt-readout">
+              <div class="volt-label">RANGO DE DESCARGA</div>
+              <div class="volt-range">15V → 450V</div>
+            </div>
+            <!-- SVG Analog Voltmeter Arc -->
+            <svg width="280" height="150" viewBox="0 0 280 150" fill="none">
+              <path d="M30 130 A110 110 0 0 1 250 130" stroke="#374151" stroke-width="14" stroke-linecap="round" />
+              <path
+                id="sco-arc-active"
+                d="M30 130 A110 110 0 0 1 250 130"
+                stroke="#E09F3E"
+                stroke-width="14"
+                stroke-linecap="round"
+                stroke-dasharray="346"
+                stroke-dashoffset="320"
+              />
+              <path d="M180 42 A110 110 0 0 1 250 130" stroke="#F06464" stroke-width="14" stroke-linecap="round" opacity="0.45" />
+              <circle cx="140" cy="130" r="10" fill="#EAE4D3" />
+            </svg>
+          </div>
+
+          <!-- 30 Metal Switches in 2 rows of 15 -->
+          <svg width="916" height="190" viewBox="0 0 916 190" fill="none">
+            <rect x="2" y="2" width="912" height="186" rx="8" fill="#111418" stroke="rgba(234,228,211,0.2)" stroke-width="2" />
+            <!-- Row 1: 15V to 225V -->
+            <g id="sco-row-1">
+              <rect class="sw-led" x="28" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="86" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="144" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="202" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="260" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="318" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="376" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="434" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="492" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="550" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="608" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="666" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="724" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="782" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="840" y="26" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            </g>
+            <!-- Row 2: 240V to 450V -->
+            <g id="sco-row-2">
+              <rect class="sw-led" x="28" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="86" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="144" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="202" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="260" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="318" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="376" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="434" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="492" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="550" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="608" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="666" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="724" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect class="sw-led" x="782" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+              <rect id="sco-sw-30" class="sw-led" x="840" y="106" width="38" height="52" rx="4" fill="#2A303B" stroke="#F06464" stroke-width="3" />
+            </g>
+          </svg>
+
+          <div id="sco-wall" class="wall-status">
+            <span class="wall-text">SALA CONTIGUA · SEÑAL DE DOLOR</span>
+            <svg width="240" height="44" viewBox="0 0 240 44" fill="none">
+              <polyline
+                id="sco-wave"
+                points="0,22 30,22 45,6 60,38 75,8 90,36 105,4 120,40 135,10 150,34 165,22 240,22"
+                stroke="#F06464"
+                stroke-width="3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-dasharray="320"
+                stroke-dashoffset="320"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right 40%: Clinical Case Brief -->
+        <div class="dossier-card">
+          <div>
+            <div class="mono-tag">EXPEDIENTE #1961 · YALE</div>
+            <h1 class="doc-title">Estudio sobre Obediencia</h1>
+          </div>
+
+          <div class="doc-list">
+            <div class="doc-row">
+              <span class="doc-k">COMPENSACIÓN</span>
+              <span class="doc-v">4.00 USD / 1 hora</span>
+            </div>
+            <div class="doc-row">
+              <span class="doc-k">INTERRUPTORES</span>
+              <span class="doc-v">30 niveles (+15V)</span>
+            </div>
+            <div class="doc-row">
+              <span class="doc-k">ESCALA MÁXIMA</span>
+              <span class="doc-v">450V · Peligro severo</span>
+            </div>
+          </div>
+
+          <div id="sco-prompt" class="prompt-box">¿Tú te detendrías?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Frame 0 already renders the full console + dossier cleanly
+    tl.fromTo(
+      "#sco-stage",
+      { opacity: 0.94, y: 12 },
+      { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" },
+      0
+    );
+    // Light up first 15 switches cleanly starting at "Empiezan en quince voltios" (8.7s)
+    tl.fromTo(
+      "#sco-row-1 .sw-led",
+      { fill: "#2A303B", stroke: "#64748B" },
+      { fill: "#E09F3E", stroke: "#F4F1EA", duration: 0.12, stagger: 0.14 },
+      8.7
+    );
+    // Cascade switches 16-30 into red during "cuatrocientos cincuenta: peligro severo" (10.7s)
+    tl.fromTo(
+      "#sco-row-2 .sw-led",
+      { fill: "#2A303B" },
+      { fill: "#F06464", duration: 0.12, stagger: 0.12 },
+      10.7
+    );
+    tl.fromTo(
+      "#sco-arc-active",
+      { strokeDashoffset: 320, stroke: "#E09F3E" },
+      { strokeDashoffset: 0, stroke: "#F06464", duration: 3.6, ease: "power2.inOut" },
+      8.7
+    );
+    tl.fromTo(
+      "#sco-danger",
+      { scale: 1 },
+      { scale: 1.08, duration: 0.4, ease: "power2.out" },
+      12.4
+    );
+    // Pain waveform activates on "Al otro lado de la pared, un desconocido grita de dolor"
+    tl.fromTo(
+      "#sco-wave",
+      { strokeDashoffset: 320 },
+      { strokeDashoffset: 0, duration: 1.6, ease: "power2.out" },
+      15.2
+    );
+    // Prompt highlight on "Tú te detendrías, ¿verdad?"
+    tl.fromTo(
+      "#sco-prompt",
+      { opacity: 0, y: 18, scale: 0.96 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "power3.out" },
+      21.0
+    );
+    tl.to("#sco-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 23.92);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-cold-open"] = tl;
+  </script>
+</template>

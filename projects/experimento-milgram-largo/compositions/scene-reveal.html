@@ -1,0 +1,245 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f4f1ea;
+      overflow: hidden;
+    }
+    .stage {
+      position: absolute;
+      left: 120px;
+      top: 72px;
+      width: 1680px;
+      height: 798px;
+      background: #171b21;
+      border: 1px solid rgba(234, 228, 211, 0.25);
+      border-radius: 12px;
+      padding: 46px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(234, 228, 211, 0.16);
+      padding-bottom: 20px;
+    }
+    .title-wrap {
+      position: relative;
+      display: inline-block;
+    }
+    .mono-tag {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #e09f3e;
+    }
+    .redact-bar {
+      position: absolute;
+      inset: 0;
+      background: #171b21;
+      border-left: 5px solid #f06464;
+      transform-origin: right center;
+      pointer-events: none;
+    }
+    .red-badge {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      background: #9e2a2b;
+      color: #ffffff;
+      padding: 8px 18px;
+      border-radius: 4px;
+    }
+    .center-grid {
+      display: grid;
+      grid-template-columns: 920px 580px;
+      gap: 48px;
+      align-items: center;
+    }
+    .stat-col {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .big-num {
+      font-family: "EB Garamond", serif;
+      font-size: 146px;
+      font-weight: 700;
+      color: #f06464;
+      line-height: 0.92;
+    }
+    .stat-title {
+      font-family: "EB Garamond", serif;
+      font-size: 52px;
+      font-weight: 700;
+      color: #eae4d3;
+      line-height: 1.1;
+    }
+    .cmp-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cmp-head {
+      display: flex;
+      justify-content: space-between;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #d1d5db;
+    }
+    .track {
+      width: 100%;
+      height: 22px;
+      background: #111418;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .bar-pred {
+      width: 3%;
+      height: 100%;
+      background: #e09f3e;
+    }
+    .bar-real {
+      width: 65%;
+      height: 100%;
+      background: #f06464;
+      transform-origin: left center;
+    }
+    .foot-note {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #b7bec9;
+      border-top: 1px solid rgba(234, 228, 211, 0.16);
+      padding-top: 18px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-reveal" data-width="1920" data-height="1080">
+    <div id="srv-clip" class="clip" data-start="0" data-duration="13.9" data-track-index="0">
+      <div id="srv-stage" class="stage">
+        <div class="top-bar">
+          <div class="title-wrap">
+            <span class="mono-tag">STANLEY MILGRAM · UNIVERSIDAD DE YALE (1961)</span>
+            <div id="srv-redact" class="redact-bar" data-layout-ignore></div>
+          </div>
+          <span class="red-badge">RESULTADO REAL</span>
+        </div>
+
+        <div class="center-grid">
+          <!-- 40 Participants: 26 (65%) light up crimson, 14 stay slate -->
+          <svg width="920" height="390" viewBox="0 0 920 390" fill="none">
+            <rect x="2" y="2" width="916" height="386" rx="10" fill="#111418" stroke="rgba(234,228,211,0.18)" stroke-width="2" />
+            <!-- 26 Obedient Dots (Rows 1, 2, and first 6 of Row 3) -->
+            <circle class="obey-dot" cx="80" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="164" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="248" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="332" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="416" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="500" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="584" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="668" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="752" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="836" cy="68" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+
+            <circle class="obey-dot" cx="80" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="164" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="248" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="332" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="416" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="500" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="584" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="668" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="752" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="836" cy="152" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+
+            <circle class="obey-dot" cx="80" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="164" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="248" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="332" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="416" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+            <circle class="obey-dot" cx="500" cy="236" r="24" fill="#2A303B" stroke="#64748B" stroke-width="2" />
+
+            <!-- 14 Refused Dots -->
+            <circle cx="584" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="836" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="80" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="164" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="248" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="332" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="416" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="500" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="584" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="836" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+          </svg>
+
+          <div class="stat-col">
+            <div id="srv-num" class="big-num">65%</div>
+            <h2 class="stat-title">26 de 40 personas normales</h2>
+
+            <div class="cmp-row">
+              <div class="cmp-head"><span>PREDICCIÓN</span><span>&lt; 1%</span></div>
+              <div class="track"><div class="bar-pred"></div></div>
+            </div>
+
+            <div class="cmp-row">
+              <div class="cmp-head"><span>HASTA 450 VOLTIOS</span><span>65%</span></div>
+              <div class="track"><div id="srv-bar-real" class="bar-real"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="foot-note">FUENTE: MILGRAM, S. (1963). BEHAVIORAL STUDY OF OBEDIENCE. YALE UNIVERSITY.</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#srv-stage",
+      { opacity: 0.88, y: 12 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      0
+    );
+    tl.fromTo(
+      "#srv-redact",
+      { scaleX: 1 },
+      { scaleX: 0, duration: 0.75, ease: "power4.inOut" },
+      0.2
+    );
+    // Light up 26 of 40 dots (65%) right when narration says "sesenta y cinco por ciento" (~8.3s local)
+    tl.fromTo(
+      ".obey-dot",
+      { fill: "#2A303B", stroke: "#64748B" },
+      { fill: "#F06464", stroke: "#EAE4D3", duration: 0.14, stagger: 0.05 },
+      8.1
+    );
+    tl.fromTo(
+      "#srv-bar-real",
+      { scaleX: 0.02 },
+      { scaleX: 1, duration: 1.4, ease: "power4.out" },
+      8.2
+    );
+    tl.fromTo(
+      "#srv-num",
+      { opacity: 0.3, scale: 0.9 },
+      { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" },
+      8.2
+    );
+    tl.to("#srv-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 13.72);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-reveal"] = tl;
+  </script>
+</template>

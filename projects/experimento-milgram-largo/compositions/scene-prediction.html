@@ -1,0 +1,181 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      font-family: "Inter", sans-serif;
+      color: #f4f1ea;
+      overflow: hidden;
+    }
+    .stage {
+      position: absolute;
+      left: 120px;
+      top: 72px;
+      width: 1680px;
+      height: 798px;
+      background: #171b21;
+      border: 1px solid rgba(234, 228, 211, 0.25);
+      border-radius: 12px;
+      padding: 46px 64px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(234, 228, 211, 0.16);
+      padding-bottom: 20px;
+    }
+    .mono-tag {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      color: #e09f3e;
+    }
+    .sub-tag {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #b7bec9;
+    }
+    .center-grid {
+      display: grid;
+      grid-template-columns: 920px 580px;
+      gap: 48px;
+      align-items: center;
+    }
+    .stat-col {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .big-num {
+      font-family: "EB Garamond", serif;
+      font-size: 138px;
+      font-weight: 700;
+      color: #e09f3e;
+      line-height: 0.95;
+    }
+    .stat-title {
+      font-family: "EB Garamond", serif;
+      font-size: 56px;
+      font-weight: 700;
+      color: #eae4d3;
+      line-height: 1.1;
+    }
+    .stat-desc {
+      font-size: 32px;
+      line-height: 1.38;
+      color: #d1d5db;
+    }
+    .foot-note {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 28px;
+      color: #b7bec9;
+      border-top: 1px solid rgba(234, 228, 211, 0.16);
+      padding-top: 18px;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-prediction" data-width="1920" data-height="1080">
+    <div id="sp-clip" class="clip" data-start="0" data-duration="9.6" data-track-index="0">
+      <div id="sp-stage" class="stage">
+        <div class="top-bar">
+          <span class="mono-tag">ENCUESTA PREVIA · 40 PSIQUIATRAS DE YALE</span>
+          <span class="sub-tag">HIPÓTESIS INICIAL</span>
+        </div>
+
+        <div class="center-grid">
+          <!-- 10x4 Grid of 40 Participants (39 dim, only 1 highlighted amber) -->
+          <svg width="920" height="390" viewBox="0 0 920 390" fill="none">
+            <rect x="2" y="2" width="916" height="386" rx="10" fill="#111418" stroke="rgba(234,228,211,0.18)" stroke-width="2" />
+            <!-- Row 1 (0..9) -->
+            <circle cx="80" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="164" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="248" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="332" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="416" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="500" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="584" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="836" cy="68" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <!-- Row 2 (10..19) -->
+            <circle cx="80" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="164" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="248" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="332" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="416" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="500" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="584" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="836" cy="152" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <!-- Row 3 (20..29) -->
+            <circle cx="80" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="164" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="248" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="332" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="416" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="500" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="584" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="836" cy="236" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <!-- Row 4 (30..39) -->
+            <circle cx="80" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="164" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="248" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="332" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="416" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="500" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="584" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="668" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle cx="752" cy="320" r="24" fill="#2A303B" stroke="#4B5563" stroke-width="2" />
+            <circle id="sp-lone" cx="836" cy="320" r="24" fill="#2A303B" stroke="#E09F3E" stroke-width="3" />
+          </svg>
+
+          <div class="stat-col">
+            <div id="sp-num" class="big-num">&lt; 1%</div>
+            <h2 class="stat-title">Predicción experta</h2>
+            <p class="stat-desc">
+              Según 40 psiquiatras, solo un caso patológico extremo llegaría hasta los 450 voltios.
+            </p>
+          </div>
+        </div>
+
+        <div class="foot-note">MUESTRA REPRESENTADA: 40 SUJETOS ADULTOS · ESTIMACIÓN PREVIA AL ESTUDIO</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      "#sp-stage",
+      { opacity: 0.88, y: 14 },
+      { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" },
+      0
+    );
+    // Highlight lone 1% outlier on "Menos del uno por ciento" (~5.8s local)
+    tl.fromTo(
+      "#sp-lone",
+      { fill: "#2A303B", scale: 1, transformOrigin: "50% 50%" },
+      { fill: "#E09F3E", scale: 1.25, duration: 0.5, ease: "power3.out" },
+      5.7
+    );
+    tl.fromTo(
+      "#sp-num",
+      { opacity: 0.4, scale: 0.94 },
+      { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" },
+      5.7
+    );
+    tl.to("#sp-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 9.42);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-prediction"] = tl;
+  </script>
+</template>
