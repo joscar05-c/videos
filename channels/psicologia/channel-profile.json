@@ -53,5 +53,28 @@
     "short": "dark-psychology-noir",
     "explainer": "mind-whiteboard-explainer",
     "long_documentary": "clinical-case-documentary"
+  },
+  "thumbnails": {
+    "youtube_16x9": {
+      "width": 1280,
+      "height": 720,
+      "max_jpg_kb": 2048,
+      "avoid_timestamp_box": {
+        "x": [1090, 1280],
+        "y": [635, 720]
+      }
+    },
+    "reel_9x16": {
+      "width": 1080,
+      "height": 1920,
+      "profile_grid_square_y": [420, 1500],
+      "safe_x": [110, 970]
+    }
+  },
+  "publishing_targets": {
+    "ctr_target_pct": 7.0,
+    "long_avd_target_pct": 48,
+    "short_avd_target_pct": 80,
+    "ab_title_variants": 3
   }
 }

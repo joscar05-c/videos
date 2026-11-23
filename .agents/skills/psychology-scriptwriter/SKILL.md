@@ -32,3 +32,14 @@ Produce spoken-first, high-retention faceless psychology scripts ready for neura
   2. `storyboard.md` — full annotated script with `[SCENE]`, `[DIAGRAM]`, `[ARCHIVE]`, `[SFX]`, and `[CAPTION]` cues plus 3 YouTube title + thumbnail curiosity-gap variants.
 - Avoid clinical misinformation: frame insights as behavioral/cognitive psychology and historical research, not medical diagnosis.
 - Match voice preset from `channels/psicologia/channel-profile.json` (`psico-es-grave`, `psico-es-narrador`, `psico-es-femenina`, or `psico-en-doc`).
+
+## 3. Packaging de Alto CTR, Descripción SEO y Estrategia de Vistas (`publishing-kit.md`)
+
+Every completed project MUST generate `projects/<slug>/publishing-kit.md` alongside its dual thumbnails (`16:9` + `9:16`):
+- **Título principal (`<= 65` chars) + 2 variantes A/B (*YouTube Test & Compare*) + título/caption corto para Reels/Shorts:** Use proven psychology title patterns (Curiosity Gap, Specific Numbers/Paradox, Second-Person Mirror).
+- **Regla de No-Duplicación Título ↔ Miniatura:** Never repeat the exact full title inside the thumbnail. The title triggers the *cognitive question*; the thumbnail (`2–4` words max) reveals the visceral contrast, shock number, or emotional tension.
+- **Descripción SEO estructurada (lista para copiar y pegar):**
+  - **2 primeras líneas (sobre el pliegue / before "Mostrar más"):** High-stakes hook reinforcing the curiosity gap + main keyword.
+  - **Cuerpo SEO y capítulos exactos:** Natural Spanish/English keyword weaving + exact timestamps (`00:00`, etc.) matching the final render + academic citations.
+  - **Cierre de conversión:** Debate question + End-Screen open-loop tease + `3–5` hashtags + `<= 500` character tags block.
+- **Palancas de Crecimiento y Retención:** Include a ready-to-paste **comentario fijado**, 0–30s click-confirmation check, mid-roll **Cards** and **End Screen** placement, **2–3 bridge Shorts/Reels** cut from key moments pointing to the long video (*Related Video*), and concrete **24–48 h CTR / AVD** pivot thresholds.

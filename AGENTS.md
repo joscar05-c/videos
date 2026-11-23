@@ -13,8 +13,10 @@ Este repositorio es un **estudio local de producción de videos faceless para el
   - `openmontage-studio` — Adaptado para usar `vendor/OpenMontage/` en modo CPU/cero costo (metraje de archivo público + FFmpeg/HyperFrames).
 - `studio/` — Utilidades Python en `.venv/` (Python 3.12):
   - `studio/tts.py` — Locución neural con `edge-tts` (`WordBoundary` real) + exportación de `.mp3`, `.srt` y `timings.json`.
+  - `studio/build_captions.py` — Generador de pistas de subtítulos palabra a palabra (`captions.html`) sincronizadas con `timings.json`.
   - `studio/style_catalog.py` — Buscador unificado de estilos propios (`styles/`) y estilos `lemo-opuscar`.
   - `studio/qa_check.py` — Auditoría automática vía `ffprobe` (resolución, FPS, códec, audio y duración).
+  - `studio/render_thumbnail.mjs` — Renderizador CPU local (Puppeteer + Sharp) de miniaturas HTML/CSS/SVG a `1280×720` (`16:9`) y `1080×1920` (`9:16`) en PNG y JPG `< 2 MB`, con guías de zona segura.
 - `styles/` — Estilos propios listos para usar (`dark-psychology-noir`, `mind-whiteboard-explainer`, `clinical-case-documentary`).
 - `channels/psicologia/` — Perfil del canal (`channel-profile.json`) y backlog de ideas (`ideas-backlog.md`).
 
@@ -28,3 +30,11 @@ Este repositorio es un **estudio local de producción de videos faceless para el
    - Usa `gsap.fromTo` (nunca `from`), sin `transform` CSS en elementos animados por GSAP y sin animar `display`/`visibility`/`autoAlpha` en `.clip`.
    - En `9:16` (`1080x1920`), todo texto y elemento clave debe quedar dentro de la zona segura (`x: 120..780`, `y: 288..1248`) y el Frame 0 nunca debe ser negro.
    - Ejecuta `npx hyperframes check <proyecto> --json` antes de renderizar y `.venv\Scripts\python.exe studio/qa_check.py <salida.mp4> --format <short|long>` al finalizar.
+4. **Empaquetado Obligatorio de Publicación, Miniaturas Duales y Estrategia de Vistas:**
+   Cada video producido (largo `16:9` o Short/Reel `9:16`) se considera incompleto hasta entregar también:
+   1. **Miniatura Horizontal YouTube (`16:9` · `1280×720`):** Archivo fuente `projects/<slug>/thumbnails/thumb-16x9.html` y exportados `renders/<slug>-thumb-16x9.png` + `.jpg` (`< 2 MB`). Máximo 2–4 palabras de alto impacto (sin repetir el título completo), visual focal inequívoco (preferir arte base sin texto vía `image-generator` compuesto bajo tipografía HTML/CSS con `studio/render_thumbnail.mjs`) y esquina inferior derecha libre para la insignia de duración de YouTube (`x: 1090..1280, y: 635..720`).
+   2. **Miniatura / Portada Vertical Reels/Shorts (`9:16` · `1080×1920`):** Archivo fuente `projects/<slug>/thumbnails/thumb-9x16.html` y exportados `renders/<slug>-thumb-9x16.png` + `.jpg`. Composición vertical dedicada (nunca un recorte ciego de `16:9`) con el titular clave y elemento focal centrados dentro del cuadrado del perfil de Instagram `1:1` (`y: 420..1500`, `x: 110..970`) y la zona segura de Reels/Shorts (`y: 288..1480`).
+   3. **Kit de Publicación y Estrategia para Conseguir Vistas (`projects/<slug>/publishing-kit.md`):**
+      - **Títulos de alto CTR y retención:** Título principal (`<= 65` caracteres) + 2 variantes A/B (*YouTube Test & Compare*) + título/caption corto para Reels/Shorts, asegurando brecha de curiosidad (*Curiosity Gap*) entre título y miniatura sin duplicar palabras.
+      - **Descripción SEO lista para copiar y pegar:** Gancho de 2 líneas visibles antes de *"Mostrar más"*, párrafo con palabras clave, capítulos exactos (`00:00`, etc.), fuentes académicas, CTA de comentario/suscripción, hashtags y bloque de etiquetas (*tags* `<= 500` caracteres).
+      - **Estrategia de Retención, Tráfico Cruzado e Iteración:** Comentario fijado (*Pinned Comment*) para activar debate, ingeniería de retención en los primeros 30 s, tarjetas (*Cards*) y pantalla final (*End Screen*), 2–3 cortes puente Short/Reel → video largo y protocolo de ajuste a las 24–48 h según CTR y retención media (AVD).

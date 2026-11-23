@@ -15,6 +15,13 @@ vendor/
 renders/*.mp4
 renders/*.mov
 renders/*.webm
+renders/*.png
+renders/*.jpg
+renders/*.jpeg
+renders/*.webp
+projects/**/thumbnails/bg-*.png
+projects/**/thumbnails/bg-*.jpg
+projects/**/thumbnails/qa-*.png
 projects/**/.hyperframes/
 projects/**/tmp/
 projects/**/frames/

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portada Reel / Short 9:16 — El Experimento de Milgram</title>
+  <style>
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("/__fonts__/EBGaramond-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("/__fonts__/EBGaramond-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("/__fonts__/Inter-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Inter";
+      src: url("/__fonts__/Inter-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("/__fonts__/JetBrainsMono-400.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("/__fonts__/JetBrainsMono-700.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #0b0e12;
+      font-family: "Inter", sans-serif;
+    }
+
+    .canvas {
+      position: relative;
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+    }
+
+    .bg-art {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+      object-position: center center;
+    }
+
+    .scrim-vertical {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(11, 14, 18, 0.92) 0%,
+        rgba(11, 14, 18, 0.84) 24%,
+        rgba(11, 14, 18, 0.56) 43%,
+        rgba(11, 14, 18, 0.08) 54%,
+        rgba(11, 14, 18, 0.14) 70%,
+        rgba(11, 14, 18, 0.82) 100%
+      );
+    }
+
+    .top-core {
+      position: absolute;
+      left: 118px;
+      top: 464px;
+      width: 840px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .archive-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 18px;
+      background: rgba(17, 20, 24, 0.9);
+      border: 1px solid rgba(224, 159, 62, 0.55);
+      border-radius: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.14em;
+      color: #e09f3e;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+    }
+
+    .hero-number {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 192px;
+      line-height: 0.84;
+      letter-spacing: -0.05em;
+      color: #ef4444;
+      text-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.95),
+        0 0 46px rgba(239, 68, 68, 0.38);
+      margin-left: -6px;
+    }
+
+    .hero-line {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 72px;
+      line-height: 1.02;
+      letter-spacing: -0.02em;
+      color: #f4f1ea;
+      text-transform: uppercase;
+      margin-top: 8px;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.96);
+    }
+
+    .bottom-dossier {
+      position: absolute;
+      left: 118px;
+      top: 1366px;
+      width: 744px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 18px 24px;
+      background: #eae4d3;
+      border-left: 11px solid #b83a3a;
+      border-radius: 4px;
+      box-shadow: 0 20px 52px rgba(0, 0, 0, 0.88);
+    }
+
+    .dossier-question {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 46px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #16181d;
+    }
+
+    .stamp-xxx {
+      flex-shrink: 0;
+      padding: 6px 12px;
+      border: 3px solid #b83a3a;
+      border-radius: 3px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.1em;
+      color: #b83a3a;
+      transform: rotate(-4deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-art" src="./bg-9x16.png" alt="" />
+    <div class="scrim-vertical"></div>
+
+    <div class="top-core">
+      <div class="archive-badge">EXPEDIENTE YALE · 1961</div>
+      <div class="hero-number">65%</div>
+      <div class="hero-line">PRESIONÓ 450V</div>
+    </div>
+
+    <div class="bottom-dossier">
+      <div class="dossier-question">¿TÚ OBEDECERÍAS?</div>
+      <div class="stamp-xxx">PELIGRO XXX</div>
+    </div>
+  </div>
+</body>
+</html>

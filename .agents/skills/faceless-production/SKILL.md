@@ -7,7 +7,7 @@ description: >-
 
 # Faceless Psychology Production Pipeline
 
-Follow this 7-stage deterministic workflow for every new video in `projects/<project-slug>/`.
+Follow this 8-stage deterministic workflow for every new video in `projects/<project-slug>/`.
 
 ## 1. Brief & Format Lock
 - Confirm **format**: `short` (`1080x1920`, 30 fps, 20–55 s) or `long` (`1920x1080`, 30 fps, 3–15 min).
@@ -55,4 +55,16 @@ npx hyperframes render projects/<slug> --quality standard -o projects/<slug>/raw
 ```powershell
 .venv\Scripts\python.exe studio/qa_check.py renders/<slug>.mp4 --format short
 ```
-(Use `--format long` for `1920x1080`.) Deliver only after `qa_check.py` prints `PASS`.
+(Use `--format long` for `1920x1080`.) Verify `qa_check.py` prints `PASS` before moving to the publishing stage.
+
+## 8. Dual Thumbnails & Publishing Growth Kit (`studio/render_thumbnail.mjs` + `publishing-kit.md`)
+Every produced video MUST include both a `16:9` YouTube thumbnail and a dedicated `9:16` Reel/Short cover, plus a complete views/retention strategy:
+1. Generate text-free cinematic base artwork via `image-generator` in both `16:9` and `9:16`, save them to `projects/<slug>/thumbnails/bg-16x9.png` and `bg-9x16.png`, and visually inspect both via `read_file` to verify zero unwanted AI text.
+2. Author HTML/CSS/SVG overlays in `projects/<slug>/thumbnails/thumb-16x9.html` (`1280x720`, crisp 2–4 word hook, bottom-right YouTube timestamp corner `x: 1090..1280, y: 635..720` kept clear) and `projects/<slug>/thumbnails/thumb-9x16.html` (`1080x1920`, key headline + focal visual inside Instagram `1:1` profile grid `y: 420..1500` and `x: 110..970`).
+3. Render both formats locally on CPU and export safe-zone QA overlays:
+```powershell
+node studio/render_thumbnail.mjs --html projects/<slug>/thumbnails/thumb-16x9.html --format youtube --out-png renders/<slug>-thumb-16x9.png --out-jpg renders/<slug>-thumb-16x9.jpg --safe-guide projects/<slug>/thumbnails/qa-safe-16x9.png; node studio/render_thumbnail.mjs --html projects/<slug>/thumbnails/thumb-9x16.html --format reel --out-png renders/<slug>-thumb-9x16.png --out-jpg renders/<slug>-thumb-9x16.jpg --safe-guide projects/<slug>/thumbnails/qa-safe-9x16.png
+```
+4. Inspect both final PNGs and `qa-safe-*.png` overlays with `read_file` and verify each `.jpg` is strictly under `2 MB`.
+5. Author `projects/<slug>/publishing-kit.md` following Section 3 of `psychology-scriptwriter` (high-retention primary title + 2 A/B variants + Reel caption, SEO description + exact chapters + tags `<= 500` chars + hashtags, pinned comment, first-30s retention/Cards/End Screen plan, 2–3 Reel/Short bridge clips, and 24–48 h CTR/AVD optimization triggers).
+6. Deliver only after `qa_check.py` prints `PASS`, both `16:9` and `9:16` thumbnails pass visual QA (`JPG < 2 MB`), and `publishing-kit.md` is complete.

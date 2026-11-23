@@ -7,7 +7,8 @@
   "scripts": {
     "doctor": "hyperframes doctor",
     "catalog": ".venv\\Scripts\\python.exe studio/style_catalog.py",
-    "qa": ".venv\\Scripts\\python.exe studio/qa_check.py"
+    "qa": ".venv\\Scripts\\python.exe studio/qa_check.py",
+    "thumb": "node studio/render_thumbnail.mjs"
   },
   "dependencies": {
     "hyperframes": "^0.9.83"
