@@ -1,135 +1,139 @@
 1
-00:00:00,100 --> 00:00:01,612
+00:00:00,000 --> 00:00:02,200
 Hoy nadie te pide presionar un
 
 2
-00:00:01,625 --> 00:00:03,375
-generador de descargas en Yale
+00:00:02,200 --> 00:00:04,000
+generador de descargas en Yale.
 
 3
-00:00:04,238 --> 00:00:06,150
+00:00:04,184 --> 00:00:06,384
 Pero los mismos cuatro resortes siguen
 
 4
-00:00:06,162 --> 00:00:07,112
-operando cada día
+00:00:06,384 --> 00:00:07,484
+operando cada día:
 
 5
-00:00:07,425 --> 00:00:09,425
+00:00:07,788 --> 00:00:10,288
 en decisiones corporativas donde así lo
 
 6
-00:00:09,438 --> 00:00:10,300
-pide dirección
+00:00:10,288 --> 00:00:11,288
+pide dirección,
 
 7
-00:00:10,625 --> 00:00:12,275
+00:00:11,472 --> 00:00:13,272
 en dinámicas de grupo donde nadie
 
 8
-00:00:12,288 --> 00:00:13,550
+00:00:13,272 --> 00:00:14,772
 quiere ser el primero en decir
 
 9
-00:00:13,562 --> 00:00:14,562
-que algo no está bien
+00:00:14,772 --> 00:00:16,272
+que algo no está bien,
 
 10
-00:00:14,862 --> 00:00:16,925
+00:00:16,356 --> 00:00:18,456
 o en peticiones escalonadas que empiezan
 
 11
-00:00:16,938 --> 00:00:18,100
-siendo inofensivas
+00:00:18,456 --> 00:00:19,456
+siendo inofensivas.
 
 12
-00:00:18,962 --> 00:00:20,538
+00:00:19,760 --> 00:00:21,360
 La vacuna práctica que dejan los
 
 13
-00:00:20,550 --> 00:00:21,962
+00:00:21,360 --> 00:00:23,060
 datos de Milgram es simple pero
 
 14
-00:00:21,975 --> 00:00:22,488
-incómoda
+00:00:23,060 --> 00:00:23,660
+incómoda:
 
 15
-00:00:22,712 --> 00:00:23,200
-primero
+00:00:23,964 --> 00:00:24,464
+primero,
 
 16
-00:00:23,500 --> 00:00:25,175
+00:00:24,664 --> 00:00:26,464
 pregunta en voz alta quién responde
 
 17
-00:00:25,188 --> 00:00:27,100
+00:00:26,464 --> 00:00:28,664
 realmente por las consecuencias si algo
 
 18
-00:00:27,112 --> 00:00:28,362
-sale mal segundo
+00:00:28,664 --> 00:00:29,164
+sale mal;
 
 19
-00:00:28,662 --> 00:00:30,400
-evalúa cada escalón como si fuera
+00:00:29,468 --> 00:00:30,068
+segundo,
 
 20
-00:00:30,412 --> 00:00:31,925
-la primera vez que aceptas y
+00:00:30,252 --> 00:00:32,052
+evalúa cada escalón como si fuera
 
 21
-00:00:31,925 --> 00:00:32,450
-tercero
+00:00:32,052 --> 00:00:33,552
+la primera vez que aceptas;
 
 22
-00:00:32,788 --> 00:00:34,388
-recuerda que basta una sola voz
+00:00:33,856 --> 00:00:34,556
+y tercero,
 
 23
-00:00:34,400 --> 00:00:36,025
-disidente para que el noventa por
+00:00:34,740 --> 00:00:36,640
+recuerda que basta una sola voz
 
 24
-00:00:36,038 --> 00:00:37,538
-ciento de una sala recupere su
+00:00:36,640 --> 00:00:38,455
+disidente para que el noventa por
 
 25
-00:00:37,550 --> 00:00:38,200
-criterio
+00:00:38,465 --> 00:00:40,240
+ciento de una sala recupere su
 
 26
-00:00:39,062 --> 00:00:40,312
-Pero qué pasa cuando no hay
+00:00:40,240 --> 00:00:40,740
+criterio.
 
 27
-00:00:40,325 --> 00:00:42,150
-un profesor con bata blanca dándote
+00:00:41,044 --> 00:00:42,844
+Pero ¿qué pasa cuando no hay
 
 28
-00:00:42,162 --> 00:00:42,662
-órdenes
+00:00:42,844 --> 00:00:44,544
+un profesor con bata blanca dándote
 
 29
-00:00:42,962 --> 00:00:45,550
-sino siete personas comunes diciendo exactamente
+00:00:44,544 --> 00:00:45,144
+órdenes,
 
 30
-00:00:45,562 --> 00:00:46,688
-lo contrario de lo que estás
+00:00:45,144 --> 00:00:48,144
+sino siete personas comunes diciendo exactamente
 
 31
-00:00:46,700 --> 00:00:48,238
-viendo con tus propios ojos
+00:00:48,144 --> 00:00:49,344
+lo contrario de lo que estás
 
 32
-00:00:49,100 --> 00:00:51,088
-En el siguiente expediente analizamos el
+00:00:49,344 --> 00:00:50,944
+viendo con tus propios ojos?
 
 33
-00:00:51,100 --> 00:00:52,800
-experimento de Solomon Asch sobre la
+00:00:51,248 --> 00:00:53,148
+En el siguiente expediente analizamos el
 
 34
-00:00:52,812 --> 00:00:54,212
-conformidad silenciosa
+00:00:53,148 --> 00:00:55,348
+experimento de Solomon Asch sobre la
+
+35
+00:00:55,348 --> 00:00:56,648
+conformidad silenciosa.

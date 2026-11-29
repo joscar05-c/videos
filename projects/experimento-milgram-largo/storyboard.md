@@ -2,7 +2,7 @@
 
 - **Formato:** `16:9` (1920×1080 @ 30 fps) · Documental largo (~10 min)
 - **Estilo:** `styles/clinical-case-documentary/STYLE.md`
-- **Voz:** `psico-es-narrador` (`es-ES-AlvaroNeural`, `+0%`, `-2Hz`)
+- **Voz:** `psico-es-narrador` (`gemini-3.8-flash-tts` · voz `Charon`)
 - **Alcance de este entregable:** Guion completo de ~10 minutos + primer minuto (`0:00–1:00`) producido y renderizado en MP4.
 
 ---
@@ -76,10 +76,10 @@
 
 ---
 
-## Marcas de Tiempo de YouTube (Render Completo `06:28` · `388.1 s`)
+## Marcas de Tiempo de YouTube (Render Completo `05:51` · `351.3 s`)
 
 - `00:00` Cold Open — El Experimento de Milgram
-- `00:59` Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa
-- `02:30` Capítulo II — La Escalada y las 4 Órdenes del Protocolo
-- `04:04` Capítulo III — 4 Mecanismos Psicológicos de la Obediencia
-- `05:32` Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)
+- `00:52` Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa
+- `02:14` Capítulo II — La Escalada y las 4 Órdenes del Protocolo
+- `03:34` Capítulo III — 4 Mecanismos Psicológicos de la Obediencia
+- `04:54` Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)

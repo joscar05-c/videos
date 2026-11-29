@@ -95,7 +95,7 @@
   </style>
 
   <div id="root" data-composition-id="scene-prod" data-width="1920" data-height="1080">
-    <div id="spr-clip" class="clip" data-start="0" data-duration="11.7" data-track-index="0">
+    <div id="spr-clip" class="clip" data-start="0" data-duration="10.3" data-track-index="0">
       <div id="spr-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">PROTOCOLO DEL EXPERIMENTADOR · ÓRDEN #02</span>
@@ -134,15 +134,15 @@
       "#spr-quote",
       { opacity: 0.25, x: -20 },
       { opacity: 1, x: 0, duration: 0.65, ease: "power3.out" },
-      2.1
+      1.85
     );
     tl.fromTo(
       "#spr-fill",
       { scaleX: 0.12 },
       { scaleX: 1, duration: 5.5, ease: "power2.out" },
-      4.5
+      3.96
     );
-    tl.to("#spr-stage", { opacity: 0.99, duration: 0.2 }, 11.45);
+    tl.to("#spr-stage", { opacity: 0.99, duration: 0.2 }, 10.05);
 
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-prod"] = tl;

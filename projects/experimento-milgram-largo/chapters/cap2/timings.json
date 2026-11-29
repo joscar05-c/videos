@@ -1,2936 +1,2957 @@
 {
-  "engine": "edge",
+  "engine": "gemini",
   "preset": "psico-es-narrador",
-  "voice": "es-ES-AlvaroNeural",
-  "rate": "+0%",
-  "pitch": "-2Hz",
-  "duration_sec": 92.712,
-  "word_count": 209,
-  "cue_count": 52,
+  "voice": "Charon",
+  "rate": "gemini-natural",
+  "pitch": "gemini-natural",
+  "trim_pauses": true,
+  "duration_sec": 78.684,
+  "word_count": 210,
+  "cue_count": 53,
   "words": [
     {
       "index": 0,
-      "word": "Por",
-      "start_ms": 100,
-      "end_ms": 338
+      "word": "¿Por",
+      "start_ms": 200,
+      "end_ms": 400
     },
     {
       "index": 1,
       "word": "qué",
-      "start_ms": 350,
-      "end_ms": 450
+      "start_ms": 400,
+      "end_ms": 800
     },
     {
       "index": 2,
       "word": "casi",
-      "start_ms": 462,
-      "end_ms": 762
+      "start_ms": 800,
+      "end_ms": 1100
     },
     {
       "index": 3,
       "word": "nadie",
-      "start_ms": 775,
-      "end_ms": 1050
+      "start_ms": 1100,
+      "end_ms": 1600
     },
     {
       "index": 4,
       "word": "se",
-      "start_ms": 1062,
-      "end_ms": 1175
+      "start_ms": 1600,
+      "end_ms": 1700
     },
     {
       "index": 5,
       "word": "levantó",
-      "start_ms": 1188,
-      "end_ms": 1550
+      "start_ms": 1700,
+      "end_ms": 2100
     },
     {
       "index": 6,
       "word": "al",
-      "start_ms": 1562,
-      "end_ms": 1638
+      "start_ms": 2100,
+      "end_ms": 2200
     },
     {
       "index": 7,
       "word": "primer",
-      "start_ms": 1650,
-      "end_ms": 1925
+      "start_ms": 2200,
+      "end_ms": 2500
     },
     {
       "index": 8,
-      "word": "grito",
-      "start_ms": 1938,
-      "end_ms": 2425
+      "word": "grito?",
+      "start_ms": 2500,
+      "end_ms": 2900
     },
     {
       "index": 9,
       "word": "Porque",
-      "start_ms": 3288,
-      "end_ms": 3612
+      "start_ms": 3204,
+      "end_ms": 3504
     },
     {
       "index": 10,
       "word": "el",
-      "start_ms": 3625,
-      "end_ms": 3675
+      "start_ms": 3504,
+      "end_ms": 3554
     },
     {
       "index": 11,
       "word": "experimento",
-      "start_ms": 3688,
-      "end_ms": 4300
+      "start_ms": 3504,
+      "end_ms": 4004
     },
     {
       "index": 12,
       "word": "estaba",
-      "start_ms": 4312,
-      "end_ms": 4600
+      "start_ms": 4004,
+      "end_ms": 4304
     },
     {
       "index": 13,
       "word": "diseñado",
-      "start_ms": 4612,
-      "end_ms": 5062
+      "start_ms": 4304,
+      "end_ms": 4904
     },
     {
       "index": 14,
       "word": "como",
-      "start_ms": 5075,
-      "end_ms": 5300
+      "start_ms": 4904,
+      "end_ms": 5304
     },
     {
       "index": 15,
       "word": "una",
-      "start_ms": 5312,
-      "end_ms": 5500
+      "start_ms": 5304,
+      "end_ms": 5404
     },
     {
       "index": 16,
       "word": "pendiente",
-      "start_ms": 5512,
-      "end_ms": 5988
+      "start_ms": 5404,
+      "end_ms": 6004
     },
     {
       "index": 17,
       "word": "suave",
-      "start_ms": 6000,
-      "end_ms": 6375
+      "start_ms": 6004,
+      "end_ms": 6604
     },
     {
       "index": 18,
-      "word": "no",
-      "start_ms": 6612,
-      "end_ms": 6725
+      "word": "y",
+      "start_ms": 6704,
+      "end_ms": 6754
     },
     {
       "index": 19,
-      "word": "como",
-      "start_ms": 6738,
-      "end_ms": 6950
+      "word": "no",
+      "start_ms": 6704,
+      "end_ms": 6804
     },
     {
       "index": 20,
-      "word": "un",
-      "start_ms": 6962,
-      "end_ms": 7075
+      "word": "como",
+      "start_ms": 6804,
+      "end_ms": 7104
     },
     {
       "index": 21,
-      "word": "precipicio",
-      "start_ms": 7088,
-      "end_ms": 7862
+      "word": "un",
+      "start_ms": 7104,
+      "end_ms": 7154
     },
     {
       "index": 22,
-      "word": "Ningún",
-      "start_ms": 8725,
-      "end_ms": 9188
+      "word": "precipicio.",
+      "start_ms": 7104,
+      "end_ms": 7804
     },
     {
       "index": 23,
-      "word": "sujeto",
-      "start_ms": 9200,
-      "end_ms": 9612
+      "word": "Ningún",
+      "start_ms": 8108,
+      "end_ms": 8508
     },
     {
       "index": 24,
-      "word": "empezó",
-      "start_ms": 9625,
-      "end_ms": 10000
+      "word": "sujeto",
+      "start_ms": 8508,
+      "end_ms": 8908
     },
     {
       "index": 25,
-      "word": "dando",
-      "start_ms": 10012,
-      "end_ms": 10275
+      "word": "empezó",
+      "start_ms": 8908,
+      "end_ms": 9308
     },
     {
       "index": 26,
-      "word": "cuatrocientos",
-      "start_ms": 10288,
-      "end_ms": 10950
+      "word": "dando",
+      "start_ms": 9308,
+      "end_ms": 9608
     },
     {
       "index": 27,
-      "word": "cincuenta",
-      "start_ms": 10962,
-      "end_ms": 11388
+      "word": "cuatrocientos",
+      "start_ms": 9608,
+      "end_ms": 10248
     },
     {
       "index": 28,
-      "word": "voltios",
-      "start_ms": 11400,
-      "end_ms": 12012
+      "word": "cincuenta",
+      "start_ms": 10258,
+      "end_ms": 10708
     },
     {
       "index": 29,
-      "word": "Empezaron",
-      "start_ms": 12875,
-      "end_ms": 13500
+      "word": "voltios.",
+      "start_ms": 10708,
+      "end_ms": 11208
     },
     {
       "index": 30,
-      "word": "con",
-      "start_ms": 13512,
-      "end_ms": 13688
+      "word": "Empezaron",
+      "start_ms": 11512,
+      "end_ms": 11912
     },
     {
       "index": 31,
-      "word": "quince",
-      "start_ms": 13700,
-      "end_ms": 14238
+      "word": "con",
+      "start_ms": 11912,
+      "end_ms": 12112
     },
     {
       "index": 32,
-      "word": "Apenas",
-      "start_ms": 15100,
-      "end_ms": 15600
+      "word": "quince,",
+      "start_ms": 12112,
+      "end_ms": 12712
     },
     {
       "index": 33,
-      "word": "un",
-      "start_ms": 15612,
-      "end_ms": 15712
+      "word": "apenas",
+      "start_ms": 12896,
+      "end_ms": 13296
     },
     {
       "index": 34,
-      "word": "cosquilleo",
-      "start_ms": 15725,
-      "end_ms": 16412
+      "word": "un",
+      "start_ms": 13296,
+      "end_ms": 13396
     },
     {
       "index": 35,
-      "word": "Luego",
-      "start_ms": 17275,
-      "end_ms": 17650
+      "word": "cosquilleo;",
+      "start_ms": 13396,
+      "end_ms": 13996
     },
     {
       "index": 36,
-      "word": "treinta",
-      "start_ms": 17662,
-      "end_ms": 18150
+      "word": "luego",
+      "start_ms": 14180,
+      "end_ms": 14380
     },
     {
       "index": 37,
-      "word": "Luego",
-      "start_ms": 19012,
-      "end_ms": 19412
+      "word": "treinta",
+      "start_ms": 14380,
+      "end_ms": 14980
     },
     {
       "index": 38,
-      "word": "cuarenta",
-      "start_ms": 19425,
-      "end_ms": 19788
+      "word": "y",
+      "start_ms": 15064,
+      "end_ms": 15164
     },
     {
       "index": 39,
-      "word": "y",
-      "start_ms": 19800,
-      "end_ms": 19850
+      "word": "después",
+      "start_ms": 15164,
+      "end_ms": 15464
     },
     {
       "index": 40,
-      "word": "cinco",
-      "start_ms": 19850,
-      "end_ms": 20388
+      "word": "cuarenta",
+      "start_ms": 15464,
+      "end_ms": 15827
     },
     {
       "index": 41,
-      "word": "Cada",
-      "start_ms": 21250,
-      "end_ms": 21550
+      "word": "y",
+      "start_ms": 15837,
+      "end_ms": 15887
     },
     {
       "index": 42,
-      "word": "paso",
-      "start_ms": 21562,
-      "end_ms": 21838
+      "word": "cinco.",
+      "start_ms": 15884,
+      "end_ms": 16164
     },
     {
       "index": 43,
-      "word": "añadía",
-      "start_ms": 21850,
-      "end_ms": 22250
+      "word": "Cada",
+      "start_ms": 16468,
+      "end_ms": 16668
     },
     {
       "index": 44,
-      "word": "solo",
-      "start_ms": 22262,
-      "end_ms": 22500
+      "word": "paso",
+      "start_ms": 16668,
+      "end_ms": 16868
     },
     {
       "index": 45,
-      "word": "quince",
-      "start_ms": 22512,
-      "end_ms": 22838
+      "word": "añadía",
+      "start_ms": 16868,
+      "end_ms": 17368
     },
     {
       "index": 46,
-      "word": "voltios",
-      "start_ms": 22850,
-      "end_ms": 23262
+      "word": "solo",
+      "start_ms": 17368,
+      "end_ms": 17868
     },
     {
       "index": 47,
-      "word": "más",
-      "start_ms": 23275,
-      "end_ms": 23475
+      "word": "quince",
+      "start_ms": 17868,
+      "end_ms": 18268
     },
     {
       "index": 48,
-      "word": "que",
-      "start_ms": 23488,
-      "end_ms": 23575
+      "word": "voltios",
+      "start_ms": 18268,
+      "end_ms": 18668
     },
     {
       "index": 49,
-      "word": "el",
-      "start_ms": 23588,
-      "end_ms": 23662
+      "word": "más",
+      "start_ms": 18668,
+      "end_ms": 18868
     },
     {
       "index": 50,
-      "word": "anterior",
-      "start_ms": 23675,
-      "end_ms": 24162
+      "word": "que",
+      "start_ms": 18868,
+      "end_ms": 18968
     },
     {
       "index": 51,
-      "word": "una",
-      "start_ms": 24488,
-      "end_ms": 24762
+      "word": "el",
+      "start_ms": 18968,
+      "end_ms": 19018
     },
     {
       "index": 52,
-      "word": "diferencia",
-      "start_ms": 24775,
-      "end_ms": 25338
+      "word": "anterior,",
+      "start_ms": 18968,
+      "end_ms": 19468
     },
     {
       "index": 53,
-      "word": "moralmente",
-      "start_ms": 25350,
-      "end_ms": 25925
+      "word": "una",
+      "start_ms": 19652,
+      "end_ms": 19752
     },
     {
       "index": 54,
-      "word": "diminuta",
-      "start_ms": 25938,
-      "end_ms": 26400
+      "word": "diferencia",
+      "start_ms": 19752,
+      "end_ms": 20252
     },
     {
       "index": 55,
-      "word": "en",
-      "start_ms": 26412,
-      "end_ms": 26512
+      "word": "moralmente",
+      "start_ms": 20252,
+      "end_ms": 20952
     },
     {
       "index": 56,
-      "word": "comparación",
-      "start_ms": 26525,
-      "end_ms": 27112
+      "word": "diminuta",
+      "start_ms": 20952,
+      "end_ms": 21652
     },
     {
       "index": 57,
-      "word": "con",
-      "start_ms": 27125,
-      "end_ms": 27262
+      "word": "en",
+      "start_ms": 21652,
+      "end_ms": 21752
     },
     {
       "index": 58,
-      "word": "el",
-      "start_ms": 27275,
-      "end_ms": 27388
+      "word": "comparación",
+      "start_ms": 21752,
+      "end_ms": 22252
     },
     {
       "index": 59,
-      "word": "salto",
-      "start_ms": 27400,
-      "end_ms": 27700
+      "word": "con",
+      "start_ms": 22252,
+      "end_ms": 22452
     },
     {
       "index": 60,
-      "word": "previo",
-      "start_ms": 27712,
-      "end_ms": 28238
+      "word": "el",
+      "start_ms": 22452,
+      "end_ms": 22552
     },
     {
       "index": 61,
-      "word": "Cuando",
-      "start_ms": 29100,
-      "end_ms": 29438
+      "word": "salto",
+      "start_ms": 22552,
+      "end_ms": 22852
     },
     {
       "index": 62,
-      "word": "el",
-      "start_ms": 29450,
-      "end_ms": 29512
+      "word": "previo.",
+      "start_ms": 22852,
+      "end_ms": 23152
     },
     {
       "index": 63,
-      "word": "maestro",
-      "start_ms": 29525,
-      "end_ms": 29862
+      "word": "Cuando",
+      "start_ms": 23456,
+      "end_ms": 23656
     },
     {
       "index": 64,
-      "word": "dudaba",
-      "start_ms": 29875,
-      "end_ms": 30275
+      "word": "el",
+      "start_ms": 23656,
+      "end_ms": 23706
     },
     {
       "index": 65,
-      "word": "el",
-      "start_ms": 30538,
-      "end_ms": 30638
+      "word": "maestro",
+      "start_ms": 23656,
+      "end_ms": 24056
     },
     {
       "index": 66,
-      "word": "investigador",
-      "start_ms": 30650,
-      "end_ms": 31288
+      "word": "dudaba,",
+      "start_ms": 24056,
+      "end_ms": 24556
     },
     {
       "index": 67,
-      "word": "un",
-      "start_ms": 31488,
-      "end_ms": 31575
+      "word": "el",
+      "start_ms": 24740,
+      "end_ms": 24940
     },
     {
       "index": 68,
-      "word": "profesor",
-      "start_ms": 31588,
-      "end_ms": 32025
+      "word": "investigador,",
+      "start_ms": 24940,
+      "end_ms": 25740
     },
     {
       "index": 69,
-      "word": "de",
-      "start_ms": 32038,
-      "end_ms": 32112
+      "word": "un",
+      "start_ms": 25740,
+      "end_ms": 25940
     },
     {
       "index": 70,
-      "word": "biología",
-      "start_ms": 32125,
-      "end_ms": 32600
+      "word": "profesor",
+      "start_ms": 25940,
+      "end_ms": 26340
     },
     {
       "index": 71,
-      "word": "llamado",
-      "start_ms": 32612,
-      "end_ms": 32975
+      "word": "de",
+      "start_ms": 26340,
+      "end_ms": 26540
     },
     {
       "index": 72,
-      "word": "John",
-      "start_ms": 32988,
-      "end_ms": 33212
+      "word": "biología",
+      "start_ms": 26540,
+      "end_ms": 27040
     },
     {
       "index": 73,
-      "word": "Williams",
-      "start_ms": 33225,
-      "end_ms": 33712
+      "word": "llamado",
+      "start_ms": 27040,
+      "end_ms": 27340
     },
     {
       "index": 74,
-      "word": "vestido",
-      "start_ms": 34012,
-      "end_ms": 34512
+      "word": "John",
+      "start_ms": 27340,
+      "end_ms": 27640
     },
     {
       "index": 75,
-      "word": "con",
-      "start_ms": 34525,
-      "end_ms": 34700
+      "word": "Williams",
+      "start_ms": 27640,
+      "end_ms": 28240
     },
     {
       "index": 76,
-      "word": "bata",
-      "start_ms": 34712,
-      "end_ms": 34950
+      "word": "con",
+      "start_ms": 28340,
+      "end_ms": 28540
     },
     {
       "index": 77,
-      "word": "gris",
-      "start_ms": 34962,
-      "end_ms": 35162
+      "word": "bata",
+      "start_ms": 28540,
+      "end_ms": 28840
     },
     {
       "index": 78,
-      "word": "de",
-      "start_ms": 35175,
-      "end_ms": 35250
+      "word": "gris",
+      "start_ms": 28840,
+      "end_ms": 29140
     },
     {
       "index": 79,
-      "word": "laboratorio",
-      "start_ms": 35262,
-      "end_ms": 35850
+      "word": "de",
+      "start_ms": 29140,
+      "end_ms": 29240
     },
     {
       "index": 80,
-      "word": "y",
-      "start_ms": 35862,
-      "end_ms": 35925
+      "word": "laboratorio",
+      "start_ms": 29240,
+      "end_ms": 29940
     },
     {
       "index": 81,
-      "word": "tono",
-      "start_ms": 35938,
-      "end_ms": 36150
+      "word": "y",
+      "start_ms": 29940,
+      "end_ms": 30040
     },
     {
       "index": 82,
-      "word": "imperturbable",
-      "start_ms": 36162,
-      "end_ms": 36925
+      "word": "tono",
+      "start_ms": 30040,
+      "end_ms": 30240
     },
     {
       "index": 83,
-      "word": "no",
-      "start_ms": 37238,
-      "end_ms": 37338
+      "word": "imperturbable,",
+      "start_ms": 30240,
+      "end_ms": 31040
     },
     {
       "index": 84,
-      "word": "lo",
-      "start_ms": 37350,
-      "end_ms": 37438
+      "word": "no",
+      "start_ms": 31240,
+      "end_ms": 31440
     },
     {
       "index": 85,
-      "word": "amenazaba",
-      "start_ms": 37450,
-      "end_ms": 37925
+      "word": "lo",
+      "start_ms": 31440,
+      "end_ms": 31490
     },
     {
       "index": 86,
-      "word": "con",
-      "start_ms": 37938,
-      "end_ms": 38100
+      "word": "amenazaba",
+      "start_ms": 31440,
+      "end_ms": 31940
     },
     {
       "index": 87,
-      "word": "armas",
-      "start_ms": 38112,
-      "end_ms": 38438
+      "word": "con",
+      "start_ms": 31940,
+      "end_ms": 32240
     },
     {
       "index": 88,
-      "word": "ni",
-      "start_ms": 38450,
-      "end_ms": 38562
+      "word": "armas",
+      "start_ms": 32240,
+      "end_ms": 32740
     },
     {
       "index": 89,
-      "word": "con",
-      "start_ms": 38575,
-      "end_ms": 38762
+      "word": "ni",
+      "start_ms": 32840,
+      "end_ms": 32940
     },
     {
       "index": 90,
-      "word": "cárcel",
-      "start_ms": 38775,
-      "end_ms": 39338
+      "word": "con",
+      "start_ms": 32940,
+      "end_ms": 33140
     },
     {
       "index": 91,
-      "word": "Tenía",
-      "start_ms": 40200,
-      "end_ms": 40550
+      "word": "cárcel.",
+      "start_ms": 33140,
+      "end_ms": 33540
     },
     {
       "index": 92,
-      "word": "exactamente",
-      "start_ms": 40562,
-      "end_ms": 41262
+      "word": "Tenía",
+      "start_ms": 33844,
+      "end_ms": 34044
     },
     {
       "index": 93,
-      "word": "cuatro",
-      "start_ms": 41275,
-      "end_ms": 41600
+      "word": "exactamente",
+      "start_ms": 34044,
+      "end_ms": 34644
     },
     {
       "index": 94,
-      "word": "frases",
-      "start_ms": 41612,
-      "end_ms": 41975
+      "word": "cuatro",
+      "start_ms": 34644,
+      "end_ms": 35044
     },
     {
       "index": 95,
-      "word": "progresivas",
-      "start_ms": 41988,
-      "end_ms": 42588
+      "word": "frases",
+      "start_ms": 35044,
+      "end_ms": 35444
     },
     {
       "index": 96,
-      "word": "escritas",
-      "start_ms": 42600,
-      "end_ms": 43088
+      "word": "progresivas",
+      "start_ms": 35444,
+      "end_ms": 36144
     },
     {
       "index": 97,
-      "word": "en",
-      "start_ms": 43100,
-      "end_ms": 43200
+      "word": "escritas",
+      "start_ms": 36144,
+      "end_ms": 36644
     },
     {
       "index": 98,
-      "word": "protocolo",
-      "start_ms": 43212,
-      "end_ms": 43738
+      "word": "en",
+      "start_ms": 36644,
+      "end_ms": 36694
     },
     {
       "index": 99,
-      "word": "Uno",
-      "start_ms": 44000,
-      "end_ms": 44275
+      "word": "protocolo.",
+      "start_ms": 36644,
+      "end_ms": 37244
     },
     {
       "index": 100,
-      "word": "Por",
-      "start_ms": 44512,
-      "end_ms": 44675
+      "word": "Uno:",
+      "start_ms": 37548,
+      "end_ms": 37848
     },
     {
       "index": 101,
-      "word": "favor",
-      "start_ms": 44688,
-      "end_ms": 45012
+      "word": "por",
+      "start_ms": 38152,
+      "end_ms": 38252
     },
     {
       "index": 102,
-      "word": "continúe",
-      "start_ms": 45188,
-      "end_ms": 45850
+      "word": "favor,",
+      "start_ms": 38252,
+      "end_ms": 38652
     },
     {
       "index": 103,
-      "word": "Dos",
-      "start_ms": 46712,
-      "end_ms": 47150
+      "word": "continúe.",
+      "start_ms": 38652,
+      "end_ms": 39152
     },
     {
       "index": 104,
-      "word": "El",
-      "start_ms": 47400,
-      "end_ms": 47512
+      "word": "Dos:",
+      "start_ms": 39456,
+      "end_ms": 39956
     },
     {
       "index": 105,
-      "word": "experimento",
-      "start_ms": 47525,
-      "end_ms": 48175
+      "word": "el",
+      "start_ms": 40260,
+      "end_ms": 40360
     },
     {
       "index": 106,
-      "word": "requiere",
-      "start_ms": 48188,
-      "end_ms": 48600
+      "word": "experimento",
+      "start_ms": 40360,
+      "end_ms": 40960
     },
     {
       "index": 107,
-      "word": "que",
-      "start_ms": 48612,
-      "end_ms": 48725
+      "word": "requiere",
+      "start_ms": 40960,
+      "end_ms": 41460
     },
     {
       "index": 108,
-      "word": "usted",
-      "start_ms": 48738,
-      "end_ms": 49012
+      "word": "que",
+      "start_ms": 41460,
+      "end_ms": 41560
     },
     {
       "index": 109,
-      "word": "continúe",
-      "start_ms": 49025,
-      "end_ms": 49700
+      "word": "usted",
+      "start_ms": 41560,
+      "end_ms": 41860
     },
     {
       "index": 110,
-      "word": "Tres",
-      "start_ms": 50562,
-      "end_ms": 51012
+      "word": "continúe.",
+      "start_ms": 41860,
+      "end_ms": 42360
     },
     {
       "index": 111,
-      "word": "Es",
-      "start_ms": 51300,
-      "end_ms": 51412
+      "word": "Tres:",
+      "start_ms": 42664,
+      "end_ms": 43064
     },
     {
       "index": 112,
-      "word": "absolutamente",
-      "start_ms": 51425,
-      "end_ms": 52150
+      "word": "es",
+      "start_ms": 43368,
+      "end_ms": 43568
     },
     {
       "index": 113,
-      "word": "esencial",
-      "start_ms": 52162,
-      "end_ms": 52650
+      "word": "absolutamente",
+      "start_ms": 43568,
+      "end_ms": 44368
     },
     {
       "index": 114,
-      "word": "que",
-      "start_ms": 52662,
-      "end_ms": 52762
+      "word": "esencial",
+      "start_ms": 44368,
+      "end_ms": 44968
     },
     {
       "index": 115,
-      "word": "usted",
-      "start_ms": 52775,
-      "end_ms": 53038
+      "word": "que",
+      "start_ms": 44968,
+      "end_ms": 45068
     },
     {
       "index": 116,
-      "word": "continúe",
-      "start_ms": 53050,
-      "end_ms": 53712
+      "word": "usted",
+      "start_ms": 45068,
+      "end_ms": 45368
     },
     {
       "index": 117,
-      "word": "Cuatro",
-      "start_ms": 54575,
-      "end_ms": 55075
+      "word": "continúe.",
+      "start_ms": 45368,
+      "end_ms": 45868
     },
     {
       "index": 118,
-      "word": "No",
-      "start_ms": 55388,
-      "end_ms": 55512
+      "word": "Cuatro:",
+      "start_ms": 46172,
+      "end_ms": 46572
     },
     {
       "index": 119,
-      "word": "tiene",
-      "start_ms": 55525,
-      "end_ms": 55762
+      "word": "no",
+      "start_ms": 46876,
+      "end_ms": 47076
     },
     {
       "index": 120,
-      "word": "otra",
-      "start_ms": 55775,
-      "end_ms": 55962
+      "word": "tiene",
+      "start_ms": 47076,
+      "end_ms": 47376
     },
     {
       "index": 121,
-      "word": "opción",
-      "start_ms": 55975,
-      "end_ms": 56400
+      "word": "otra",
+      "start_ms": 47376,
+      "end_ms": 47576
     },
     {
       "index": 122,
-      "word": "debe",
-      "start_ms": 56738,
-      "end_ms": 56975
+      "word": "opción,",
+      "start_ms": 47576,
+      "end_ms": 48076
     },
     {
       "index": 123,
-      "word": "continuar",
-      "start_ms": 56988,
-      "end_ms": 57700
+      "word": "debe",
+      "start_ms": 48276,
+      "end_ms": 48576
     },
     {
       "index": 124,
-      "word": "Si",
-      "start_ms": 58562,
-      "end_ms": 58812
+      "word": "continuar.",
+      "start_ms": 48576,
+      "end_ms": 49176
     },
     {
       "index": 125,
-      "word": "el",
-      "start_ms": 58825,
-      "end_ms": 58900
+      "word": "Si",
+      "start_ms": 49480,
+      "end_ms": 49680
     },
     {
       "index": 126,
-      "word": "voluntario",
-      "start_ms": 58912,
-      "end_ms": 59462
+      "word": "el",
+      "start_ms": 49680,
+      "end_ms": 49730
     },
     {
       "index": 127,
-      "word": "seguía",
-      "start_ms": 59475,
-      "end_ms": 59812
+      "word": "voluntario",
+      "start_ms": 49680,
+      "end_ms": 50180
     },
     {
       "index": 128,
-      "word": "negándose",
-      "start_ms": 59825,
-      "end_ms": 60350
+      "word": "seguía",
+      "start_ms": 50180,
+      "end_ms": 50480
     },
     {
       "index": 129,
-      "word": "tras",
-      "start_ms": 60362,
-      "end_ms": 60550
+      "word": "negándose",
+      "start_ms": 50480,
+      "end_ms": 50980
     },
     {
       "index": 130,
-      "word": "la",
-      "start_ms": 60562,
-      "end_ms": 60650
+      "word": "tras",
+      "start_ms": 50980,
+      "end_ms": 51180
     },
     {
       "index": 131,
-      "word": "cuarta",
-      "start_ms": 60662,
-      "end_ms": 60975
+      "word": "la",
+      "start_ms": 51180,
+      "end_ms": 51380
     },
     {
       "index": 132,
-      "word": "frase",
-      "start_ms": 60988,
-      "end_ms": 61412
+      "word": "cuarta",
+      "start_ms": 51380,
+      "end_ms": 51680
     },
     {
       "index": 133,
-      "word": "el",
-      "start_ms": 61638,
-      "end_ms": 61725
+      "word": "frase,",
+      "start_ms": 51680,
+      "end_ms": 52080
     },
     {
       "index": 134,
-      "word": "estudio",
-      "start_ms": 61738,
-      "end_ms": 62125
+      "word": "el",
+      "start_ms": 52280,
+      "end_ms": 52380
     },
     {
       "index": 135,
-      "word": "terminaba",
-      "start_ms": 62138,
-      "end_ms": 62612
+      "word": "estudio",
+      "start_ms": 52380,
+      "end_ms": 52680
     },
     {
       "index": 136,
-      "word": "al",
-      "start_ms": 62625,
-      "end_ms": 62700
+      "word": "terminaba",
+      "start_ms": 52680,
+      "end_ms": 53180
     },
     {
       "index": 137,
-      "word": "instante",
-      "start_ms": 62712,
-      "end_ms": 63375
+      "word": "al",
+      "start_ms": 53180,
+      "end_ms": 53280
     },
     {
       "index": 138,
-      "word": "Podían",
-      "start_ms": 64238,
-      "end_ms": 64650
+      "word": "instante.",
+      "start_ms": 53280,
+      "end_ms": 53780
     },
     {
       "index": 139,
-      "word": "irse",
-      "start_ms": 64662,
-      "end_ms": 64900
+      "word": "Podían",
+      "start_ms": 54084,
+      "end_ms": 54384
     },
     {
       "index": 140,
-      "word": "en",
-      "start_ms": 64912,
-      "end_ms": 64988
+      "word": "irse",
+      "start_ms": 54384,
+      "end_ms": 54584
     },
     {
       "index": 141,
-      "word": "cualquier",
-      "start_ms": 65000,
-      "end_ms": 65362
+      "word": "en",
+      "start_ms": 54584,
+      "end_ms": 54634
     },
     {
       "index": 142,
-      "word": "momento",
-      "start_ms": 65375,
-      "end_ms": 65750
+      "word": "cualquier",
+      "start_ms": 54584,
+      "end_ms": 55084
     },
     {
       "index": 143,
-      "word": "y",
-      "start_ms": 65762,
-      "end_ms": 65812
+      "word": "momento",
+      "start_ms": 55084,
+      "end_ms": 55384
     },
     {
       "index": 144,
-      "word": "quedarse",
-      "start_ms": 65812,
-      "end_ms": 66188
+      "word": "y",
+      "start_ms": 55384,
+      "end_ms": 55484
     },
     {
       "index": 145,
-      "word": "con",
-      "start_ms": 66200,
-      "end_ms": 66362
+      "word": "quedarse",
+      "start_ms": 55484,
+      "end_ms": 55884
     },
     {
       "index": 146,
-      "word": "el",
-      "start_ms": 66375,
-      "end_ms": 66462
+      "word": "con",
+      "start_ms": 55884,
+      "end_ms": 55984
     },
     {
       "index": 147,
-      "word": "dinero",
-      "start_ms": 66475,
-      "end_ms": 67012
+      "word": "el",
+      "start_ms": 55984,
+      "end_ms": 56084
     },
     {
       "index": 148,
-      "word": "Y",
-      "start_ms": 67875,
-      "end_ms": 68062
+      "word": "dinero.",
+      "start_ms": 56084,
+      "end_ms": 56484
     },
     {
       "index": 149,
-      "word": "aun",
-      "start_ms": 68075,
-      "end_ms": 68262
+      "word": "Y",
+      "start_ms": 56788,
+      "end_ms": 56888
     },
     {
       "index": 150,
-      "word": "así",
-      "start_ms": 68275,
-      "end_ms": 68588
+      "word": "aun",
+      "start_ms": 56888,
+      "end_ms": 57088
     },
     {
       "index": 151,
-      "word": "el",
-      "start_ms": 68912,
-      "end_ms": 69000
+      "word": "así,",
+      "start_ms": 57088,
+      "end_ms": 57388
     },
     {
       "index": 152,
-      "word": "ochenta",
-      "start_ms": 69012,
-      "end_ms": 69362
+      "word": "el",
+      "start_ms": 57572,
+      "end_ms": 57672
     },
     {
       "index": 153,
-      "word": "y",
-      "start_ms": 69375,
-      "end_ms": 69425
+      "word": "ochenta",
+      "start_ms": 57672,
+      "end_ms": 58047
     },
     {
       "index": 154,
-      "word": "dos",
-      "start_ms": 69425,
-      "end_ms": 69638
+      "word": "y",
+      "start_ms": 58057,
+      "end_ms": 58107
     },
     {
       "index": 155,
-      "word": "por",
-      "start_ms": 69650,
-      "end_ms": 69838
+      "word": "dos",
+      "start_ms": 58112,
+      "end_ms": 58267
     },
     {
       "index": 156,
-      "word": "ciento",
-      "start_ms": 69850,
-      "end_ms": 70175
+      "word": "por",
+      "start_ms": 58277,
+      "end_ms": 58432
     },
     {
       "index": 157,
-      "word": "cruzó",
-      "start_ms": 70188,
-      "end_ms": 70488
+      "word": "ciento",
+      "start_ms": 58442,
+      "end_ms": 58772
     },
     {
       "index": 158,
-      "word": "los",
-      "start_ms": 70500,
-      "end_ms": 70688
+      "word": "cruzó",
+      "start_ms": 58772,
+      "end_ms": 59172
     },
     {
       "index": 159,
-      "word": "ciento",
-      "start_ms": 70700,
-      "end_ms": 71012
+      "word": "los",
+      "start_ms": 59272,
+      "end_ms": 59472
     },
     {
       "index": 160,
-      "word": "cincuenta",
-      "start_ms": 71025,
-      "end_ms": 71500
+      "word": "ciento",
+      "start_ms": 59472,
+      "end_ms": 59742
     },
     {
       "index": 161,
-      "word": "voltios",
-      "start_ms": 71512,
-      "end_ms": 72012
+      "word": "cincuenta",
+      "start_ms": 59752,
+      "end_ms": 60172
     },
     {
       "index": 162,
-      "word": "cuando",
-      "start_ms": 72350,
-      "end_ms": 72700
+      "word": "voltios",
+      "start_ms": 60172,
+      "end_ms": 60572
     },
     {
       "index": 163,
-      "word": "Wallace",
-      "start_ms": 72712,
-      "end_ms": 73088
+      "word": "cuando",
+      "start_ms": 60572,
+      "end_ms": 60872
     },
     {
       "index": 164,
-      "word": "exigía",
-      "start_ms": 73100,
-      "end_ms": 73562
+      "word": "Wallace",
+      "start_ms": 60872,
+      "end_ms": 61272
     },
     {
       "index": 165,
-      "word": "que",
-      "start_ms": 73575,
-      "end_ms": 73688
+      "word": "exigía",
+      "start_ms": 61272,
+      "end_ms": 61772
     },
     {
       "index": 166,
-      "word": "lo",
-      "start_ms": 73700,
-      "end_ms": 73788
+      "word": "que",
+      "start_ms": 61772,
+      "end_ms": 61872
     },
     {
       "index": 167,
-      "word": "liberaran",
-      "start_ms": 73800,
-      "end_ms": 74512
+      "word": "lo",
+      "start_ms": 61872,
+      "end_ms": 61972
     },
     {
       "index": 168,
-      "word": "Una",
-      "start_ms": 75375,
-      "end_ms": 75662
+      "word": "liberaran.",
+      "start_ms": 61972,
+      "end_ms": 62572
     },
     {
       "index": 169,
-      "word": "vez",
-      "start_ms": 75675,
-      "end_ms": 75862
+      "word": "Una",
+      "start_ms": 62876,
+      "end_ms": 63076
     },
     {
       "index": 170,
-      "word": "pasado",
-      "start_ms": 75875,
-      "end_ms": 76288
+      "word": "vez",
+      "start_ms": 63076,
+      "end_ms": 63176
     },
     {
       "index": 171,
-      "word": "ese",
-      "start_ms": 76300,
-      "end_ms": 76488
+      "word": "pasado",
+      "start_ms": 63176,
+      "end_ms": 63476
     },
     {
       "index": 172,
-      "word": "umbral",
-      "start_ms": 76500,
-      "end_ms": 76888
+      "word": "ese",
+      "start_ms": 63476,
+      "end_ms": 63676
     },
     {
       "index": 173,
-      "word": "casi",
-      "start_ms": 77188,
-      "end_ms": 77550
+      "word": "umbral,",
+      "start_ms": 63676,
+      "end_ms": 64076
     },
     {
       "index": 174,
-      "word": "todos",
-      "start_ms": 77562,
-      "end_ms": 77838
+      "word": "casi",
+      "start_ms": 64260,
+      "end_ms": 64560
     },
     {
       "index": 175,
-      "word": "siguieron",
-      "start_ms": 77850,
-      "end_ms": 78225
+      "word": "todos",
+      "start_ms": 64560,
+      "end_ms": 64960
     },
     {
       "index": 176,
-      "word": "hasta",
-      "start_ms": 78238,
-      "end_ms": 78425
+      "word": "siguieron",
+      "start_ms": 64960,
+      "end_ms": 65360
     },
     {
       "index": 177,
-      "word": "el",
-      "start_ms": 78438,
-      "end_ms": 78500
+      "word": "hasta",
+      "start_ms": 65360,
+      "end_ms": 65460
     },
     {
       "index": 178,
-      "word": "interruptor",
-      "start_ms": 78512,
-      "end_ms": 79050
+      "word": "el",
+      "start_ms": 65460,
+      "end_ms": 65560
     },
     {
       "index": 179,
-      "word": "final",
-      "start_ms": 79062,
-      "end_ms": 79350
+      "word": "interruptor",
+      "start_ms": 65560,
+      "end_ms": 66060
     },
     {
       "index": 180,
-      "word": "de",
-      "start_ms": 79362,
-      "end_ms": 79450
+      "word": "final",
+      "start_ms": 66060,
+      "end_ms": 66360
     },
     {
       "index": 181,
-      "word": "cuatrocientos",
-      "start_ms": 79462,
-      "end_ms": 80112
+      "word": "de",
+      "start_ms": 66360,
+      "end_ms": 66460
     },
     {
       "index": 182,
-      "word": "cincuenta",
-      "start_ms": 80125,
-      "end_ms": 80562
+      "word": "cuatrocientos",
+      "start_ms": 66460,
+      "end_ms": 67100
     },
     {
       "index": 183,
-      "word": "voltios",
-      "start_ms": 80575,
-      "end_ms": 80938
+      "word": "cincuenta",
+      "start_ms": 67110,
+      "end_ms": 67560
     },
     {
       "index": 184,
-      "word": "marcado",
-      "start_ms": 80950,
-      "end_ms": 81400
+      "word": "voltios",
+      "start_ms": 67560,
+      "end_ms": 68160
     },
     {
       "index": 185,
-      "word": "con",
-      "start_ms": 81412,
-      "end_ms": 81625
+      "word": "marcado",
+      "start_ms": 68260,
+      "end_ms": 68560
     },
     {
       "index": 186,
-      "word": "tres",
-      "start_ms": 81638,
-      "end_ms": 81900
+      "word": "con",
+      "start_ms": 68560,
+      "end_ms": 68860
     },
     {
       "index": 187,
-      "word": "equis",
-      "start_ms": 81912,
-      "end_ms": 82188
+      "word": "tres",
+      "start_ms": 68860,
+      "end_ms": 69060
     },
     {
       "index": 188,
-      "word": "rojas",
-      "start_ms": 82200,
-      "end_ms": 82800
+      "word": "equis",
+      "start_ms": 69060,
+      "end_ms": 69260
     },
     {
       "index": 189,
-      "word": "Sudaban",
-      "start_ms": 83662,
-      "end_ms": 84325
+      "word": "rojas.",
+      "start_ms": 69260,
+      "end_ms": 69760
     },
     {
       "index": 190,
-      "word": "temblaban",
-      "start_ms": 84562,
-      "end_ms": 85112
+      "word": "Sudaban,",
+      "start_ms": 70064,
+      "end_ms": 70764
     },
     {
       "index": 191,
-      "word": "reían",
-      "start_ms": 85350,
-      "end_ms": 85675
+      "word": "temblaban,",
+      "start_ms": 70948,
+      "end_ms": 71648
     },
     {
       "index": 192,
-      "word": "nerviosos",
-      "start_ms": 85688,
-      "end_ms": 86225
+      "word": "reían",
+      "start_ms": 71848,
+      "end_ms": 72248
     },
     {
       "index": 193,
-      "word": "o",
-      "start_ms": 86238,
-      "end_ms": 86300
+      "word": "nerviosos",
+      "start_ms": 72248,
+      "end_ms": 73048
     },
     {
       "index": 194,
-      "word": "suplicaban",
-      "start_ms": 86312,
-      "end_ms": 86838
+      "word": "o",
+      "start_ms": 73148,
+      "end_ms": 73248
     },
     {
       "index": 195,
-      "word": "al",
-      "start_ms": 86850,
-      "end_ms": 86950
+      "word": "suplicaban",
+      "start_ms": 73248,
+      "end_ms": 73748
     },
     {
       "index": 196,
-      "word": "profesor",
-      "start_ms": 86962,
-      "end_ms": 87425
+      "word": "al",
+      "start_ms": 73748,
+      "end_ms": 73848
     },
     {
       "index": 197,
-      "word": "que",
-      "start_ms": 87438,
-      "end_ms": 87538
+      "word": "profesor",
+      "start_ms": 73848,
+      "end_ms": 74348
     },
     {
       "index": 198,
-      "word": "revisara",
-      "start_ms": 87550,
-      "end_ms": 88012
+      "word": "que",
+      "start_ms": 74348,
+      "end_ms": 74448
     },
     {
       "index": 199,
-      "word": "la",
-      "start_ms": 88025,
-      "end_ms": 88112
+      "word": "revisara",
+      "start_ms": 74448,
+      "end_ms": 74948
     },
     {
       "index": 200,
-      "word": "habitación",
-      "start_ms": 88125,
-      "end_ms": 88575
+      "word": "la",
+      "start_ms": 74948,
+      "end_ms": 74998
     },
     {
       "index": 201,
-      "word": "contigua",
-      "start_ms": 88588,
-      "end_ms": 89125
+      "word": "habitación",
+      "start_ms": 74948,
+      "end_ms": 75348
     },
     {
       "index": 202,
-      "word": "pero",
-      "start_ms": 89425,
-      "end_ms": 89688
+      "word": "contigua,",
+      "start_ms": 75348,
+      "end_ms": 75948
     },
     {
       "index": 203,
-      "word": "sus",
-      "start_ms": 89700,
-      "end_ms": 89888
+      "word": "pero",
+      "start_ms": 76132,
+      "end_ms": 76332
     },
     {
       "index": 204,
-      "word": "dedos",
-      "start_ms": 89900,
-      "end_ms": 90150
+      "word": "sus",
+      "start_ms": 76332,
+      "end_ms": 76532
     },
     {
       "index": 205,
-      "word": "seguían",
-      "start_ms": 90162,
-      "end_ms": 90538
+      "word": "dedos",
+      "start_ms": 76532,
+      "end_ms": 76932
     },
     {
       "index": 206,
-      "word": "bajando",
-      "start_ms": 90550,
-      "end_ms": 90950
+      "word": "seguían",
+      "start_ms": 76932,
+      "end_ms": 77332
     },
     {
       "index": 207,
-      "word": "las",
-      "start_ms": 90962,
-      "end_ms": 91112
+      "word": "bajando",
+      "start_ms": 77332,
+      "end_ms": 77732
     },
     {
       "index": 208,
-      "word": "palancas",
-      "start_ms": 91125,
-      "end_ms": 91888
+      "word": "las",
+      "start_ms": 77732,
+      "end_ms": 77832
+    },
+    {
+      "index": 209,
+      "word": "palancas.",
+      "start_ms": 77832,
+      "end_ms": 78432
     }
   ],
   "cues": [
     {
       "index": 1,
-      "text": "Por qué casi nadie se levantó",
-      "start_ms": 100,
-      "end_ms": 1550,
+      "text": "¿Por qué casi nadie se levantó",
+      "start_ms": 200,
+      "end_ms": 2100,
       "words": [
         {
           "index": 0,
-          "word": "Por",
-          "start_ms": 100,
-          "end_ms": 338
+          "word": "¿Por",
+          "start_ms": 200,
+          "end_ms": 400
         },
         {
           "index": 1,
           "word": "qué",
-          "start_ms": 350,
-          "end_ms": 450
+          "start_ms": 400,
+          "end_ms": 800
         },
         {
           "index": 2,
           "word": "casi",
-          "start_ms": 462,
-          "end_ms": 762
+          "start_ms": 800,
+          "end_ms": 1100
         },
         {
           "index": 3,
           "word": "nadie",
-          "start_ms": 775,
-          "end_ms": 1050
+          "start_ms": 1100,
+          "end_ms": 1600
         },
         {
           "index": 4,
           "word": "se",
-          "start_ms": 1062,
-          "end_ms": 1175
+          "start_ms": 1600,
+          "end_ms": 1700
         },
         {
           "index": 5,
           "word": "levantó",
-          "start_ms": 1188,
-          "end_ms": 1550
+          "start_ms": 1700,
+          "end_ms": 2100
         }
       ]
     },
     {
       "index": 2,
-      "text": "al primer grito",
-      "start_ms": 1562,
-      "end_ms": 2425,
+      "text": "al primer grito?",
+      "start_ms": 2100,
+      "end_ms": 2900,
       "words": [
         {
           "index": 6,
           "word": "al",
-          "start_ms": 1562,
-          "end_ms": 1638
+          "start_ms": 2100,
+          "end_ms": 2200
         },
         {
           "index": 7,
           "word": "primer",
-          "start_ms": 1650,
-          "end_ms": 1925
+          "start_ms": 2200,
+          "end_ms": 2500
         },
         {
           "index": 8,
-          "word": "grito",
-          "start_ms": 1938,
-          "end_ms": 2425
+          "word": "grito?",
+          "start_ms": 2500,
+          "end_ms": 2900
         }
       ]
     },
     {
       "index": 3,
       "text": "Porque el experimento estaba diseñado como",
-      "start_ms": 3288,
-      "end_ms": 5300,
+      "start_ms": 3204,
+      "end_ms": 5304,
       "words": [
         {
           "index": 9,
           "word": "Porque",
-          "start_ms": 3288,
-          "end_ms": 3612
+          "start_ms": 3204,
+          "end_ms": 3504
         },
         {
           "index": 10,
           "word": "el",
-          "start_ms": 3625,
-          "end_ms": 3675
+          "start_ms": 3504,
+          "end_ms": 3554
         },
         {
           "index": 11,
           "word": "experimento",
-          "start_ms": 3688,
-          "end_ms": 4300
+          "start_ms": 3504,
+          "end_ms": 4004
         },
         {
           "index": 12,
           "word": "estaba",
-          "start_ms": 4312,
-          "end_ms": 4600
+          "start_ms": 4004,
+          "end_ms": 4304
         },
         {
           "index": 13,
           "word": "diseñado",
-          "start_ms": 4612,
-          "end_ms": 5062
+          "start_ms": 4304,
+          "end_ms": 4904
         },
         {
           "index": 14,
           "word": "como",
-          "start_ms": 5075,
-          "end_ms": 5300
+          "start_ms": 4904,
+          "end_ms": 5304
         }
       ]
     },
     {
       "index": 4,
-      "text": "una pendiente suave",
-      "start_ms": 5312,
-      "end_ms": 6375,
+      "text": "una pendiente suave y no como",
+      "start_ms": 5304,
+      "end_ms": 7104,
       "words": [
         {
           "index": 15,
           "word": "una",
-          "start_ms": 5312,
-          "end_ms": 5500
+          "start_ms": 5304,
+          "end_ms": 5404
         },
         {
           "index": 16,
           "word": "pendiente",
-          "start_ms": 5512,
-          "end_ms": 5988
+          "start_ms": 5404,
+          "end_ms": 6004
         },
         {
           "index": 17,
           "word": "suave",
-          "start_ms": 6000,
-          "end_ms": 6375
+          "start_ms": 6004,
+          "end_ms": 6604
+        },
+        {
+          "index": 18,
+          "word": "y",
+          "start_ms": 6704,
+          "end_ms": 6754
+        },
+        {
+          "index": 19,
+          "word": "no",
+          "start_ms": 6704,
+          "end_ms": 6804
+        },
+        {
+          "index": 20,
+          "word": "como",
+          "start_ms": 6804,
+          "end_ms": 7104
         }
       ]
     },
     {
       "index": 5,
-      "text": "no como un precipicio",
-      "start_ms": 6612,
-      "end_ms": 7862,
+      "text": "un precipicio.",
+      "start_ms": 7104,
+      "end_ms": 7804,
       "words": [
         {
-          "index": 18,
-          "word": "no",
-          "start_ms": 6612,
-          "end_ms": 6725
-        },
-        {
-          "index": 19,
-          "word": "como",
-          "start_ms": 6738,
-          "end_ms": 6950
-        },
-        {
-          "index": 20,
-          "word": "un",
-          "start_ms": 6962,
-          "end_ms": 7075
-        },
-        {
           "index": 21,
-          "word": "precipicio",
-          "start_ms": 7088,
-          "end_ms": 7862
+          "word": "un",
+          "start_ms": 7104,
+          "end_ms": 7154
+        },
+        {
+          "index": 22,
+          "word": "precipicio.",
+          "start_ms": 7104,
+          "end_ms": 7804
         }
       ]
     },
     {
       "index": 6,
       "text": "Ningún sujeto empezó dando cuatrocientos cincuenta",
-      "start_ms": 8725,
-      "end_ms": 11388,
+      "start_ms": 8108,
+      "end_ms": 10708,
       "words": [
         {
-          "index": 22,
-          "word": "Ningún",
-          "start_ms": 8725,
-          "end_ms": 9188
-        },
-        {
           "index": 23,
-          "word": "sujeto",
-          "start_ms": 9200,
-          "end_ms": 9612
+          "word": "Ningún",
+          "start_ms": 8108,
+          "end_ms": 8508
         },
         {
           "index": 24,
-          "word": "empezó",
-          "start_ms": 9625,
-          "end_ms": 10000
+          "word": "sujeto",
+          "start_ms": 8508,
+          "end_ms": 8908
         },
         {
           "index": 25,
-          "word": "dando",
-          "start_ms": 10012,
-          "end_ms": 10275
+          "word": "empezó",
+          "start_ms": 8908,
+          "end_ms": 9308
         },
         {
           "index": 26,
-          "word": "cuatrocientos",
-          "start_ms": 10288,
-          "end_ms": 10950
+          "word": "dando",
+          "start_ms": 9308,
+          "end_ms": 9608
         },
         {
           "index": 27,
+          "word": "cuatrocientos",
+          "start_ms": 9608,
+          "end_ms": 10248
+        },
+        {
+          "index": 28,
           "word": "cincuenta",
-          "start_ms": 10962,
-          "end_ms": 11388
+          "start_ms": 10258,
+          "end_ms": 10708
         }
       ]
     },
     {
       "index": 7,
-      "text": "voltios",
-      "start_ms": 11400,
-      "end_ms": 12012,
+      "text": "voltios.",
+      "start_ms": 10708,
+      "end_ms": 11208,
       "words": [
         {
-          "index": 28,
-          "word": "voltios",
-          "start_ms": 11400,
-          "end_ms": 12012
+          "index": 29,
+          "word": "voltios.",
+          "start_ms": 10708,
+          "end_ms": 11208
         }
       ]
     },
     {
       "index": 8,
-      "text": "Empezaron con quince",
-      "start_ms": 12875,
-      "end_ms": 14238,
+      "text": "Empezaron con quince,",
+      "start_ms": 11512,
+      "end_ms": 12712,
       "words": [
         {
-          "index": 29,
-          "word": "Empezaron",
-          "start_ms": 12875,
-          "end_ms": 13500
-        },
-        {
           "index": 30,
-          "word": "con",
-          "start_ms": 13512,
-          "end_ms": 13688
+          "word": "Empezaron",
+          "start_ms": 11512,
+          "end_ms": 11912
         },
         {
           "index": 31,
-          "word": "quince",
-          "start_ms": 13700,
-          "end_ms": 14238
+          "word": "con",
+          "start_ms": 11912,
+          "end_ms": 12112
+        },
+        {
+          "index": 32,
+          "word": "quince,",
+          "start_ms": 12112,
+          "end_ms": 12712
         }
       ]
     },
     {
       "index": 9,
-      "text": "Apenas un cosquilleo",
-      "start_ms": 15100,
-      "end_ms": 16412,
+      "text": "apenas un cosquilleo;",
+      "start_ms": 12896,
+      "end_ms": 13996,
       "words": [
         {
-          "index": 32,
-          "word": "Apenas",
-          "start_ms": 15100,
-          "end_ms": 15600
-        },
-        {
           "index": 33,
-          "word": "un",
-          "start_ms": 15612,
-          "end_ms": 15712
+          "word": "apenas",
+          "start_ms": 12896,
+          "end_ms": 13296
         },
         {
           "index": 34,
-          "word": "cosquilleo",
-          "start_ms": 15725,
-          "end_ms": 16412
+          "word": "un",
+          "start_ms": 13296,
+          "end_ms": 13396
+        },
+        {
+          "index": 35,
+          "word": "cosquilleo;",
+          "start_ms": 13396,
+          "end_ms": 13996
         }
       ]
     },
     {
       "index": 10,
-      "text": "Luego treinta",
-      "start_ms": 17275,
-      "end_ms": 18150,
+      "text": "luego treinta y después cuarenta y",
+      "start_ms": 14180,
+      "end_ms": 15887,
       "words": [
         {
-          "index": 35,
-          "word": "Luego",
-          "start_ms": 17275,
-          "end_ms": 17650
+          "index": 36,
+          "word": "luego",
+          "start_ms": 14180,
+          "end_ms": 14380
         },
         {
-          "index": 36,
+          "index": 37,
           "word": "treinta",
-          "start_ms": 17662,
-          "end_ms": 18150
+          "start_ms": 14380,
+          "end_ms": 14980
+        },
+        {
+          "index": 38,
+          "word": "y",
+          "start_ms": 15064,
+          "end_ms": 15164
+        },
+        {
+          "index": 39,
+          "word": "después",
+          "start_ms": 15164,
+          "end_ms": 15464
+        },
+        {
+          "index": 40,
+          "word": "cuarenta",
+          "start_ms": 15464,
+          "end_ms": 15827
+        },
+        {
+          "index": 41,
+          "word": "y",
+          "start_ms": 15837,
+          "end_ms": 15887
         }
       ]
     },
     {
       "index": 11,
-      "text": "Luego cuarenta y cinco",
-      "start_ms": 19012,
-      "end_ms": 20388,
+      "text": "cinco.",
+      "start_ms": 15884,
+      "end_ms": 16164,
       "words": [
         {
-          "index": 37,
-          "word": "Luego",
-          "start_ms": 19012,
-          "end_ms": 19412
-        },
-        {
-          "index": 38,
-          "word": "cuarenta",
-          "start_ms": 19425,
-          "end_ms": 19788
-        },
-        {
-          "index": 39,
-          "word": "y",
-          "start_ms": 19800,
-          "end_ms": 19850
-        },
-        {
-          "index": 40,
-          "word": "cinco",
-          "start_ms": 19850,
-          "end_ms": 20388
+          "index": 42,
+          "word": "cinco.",
+          "start_ms": 15884,
+          "end_ms": 16164
         }
       ]
     },
     {
       "index": 12,
       "text": "Cada paso añadía solo quince voltios",
-      "start_ms": 21250,
-      "end_ms": 23262,
+      "start_ms": 16468,
+      "end_ms": 18668,
       "words": [
         {
-          "index": 41,
-          "word": "Cada",
-          "start_ms": 21250,
-          "end_ms": 21550
-        },
-        {
-          "index": 42,
-          "word": "paso",
-          "start_ms": 21562,
-          "end_ms": 21838
-        },
-        {
           "index": 43,
-          "word": "añadía",
-          "start_ms": 21850,
-          "end_ms": 22250
+          "word": "Cada",
+          "start_ms": 16468,
+          "end_ms": 16668
         },
         {
           "index": 44,
-          "word": "solo",
-          "start_ms": 22262,
-          "end_ms": 22500
+          "word": "paso",
+          "start_ms": 16668,
+          "end_ms": 16868
         },
         {
           "index": 45,
-          "word": "quince",
-          "start_ms": 22512,
-          "end_ms": 22838
+          "word": "añadía",
+          "start_ms": 16868,
+          "end_ms": 17368
         },
         {
           "index": 46,
+          "word": "solo",
+          "start_ms": 17368,
+          "end_ms": 17868
+        },
+        {
+          "index": 47,
+          "word": "quince",
+          "start_ms": 17868,
+          "end_ms": 18268
+        },
+        {
+          "index": 48,
           "word": "voltios",
-          "start_ms": 22850,
-          "end_ms": 23262
+          "start_ms": 18268,
+          "end_ms": 18668
         }
       ]
     },
     {
       "index": 13,
-      "text": "más que el anterior",
-      "start_ms": 23275,
-      "end_ms": 24162,
+      "text": "más que el anterior,",
+      "start_ms": 18668,
+      "end_ms": 19468,
       "words": [
         {
-          "index": 47,
-          "word": "más",
-          "start_ms": 23275,
-          "end_ms": 23475
-        },
-        {
-          "index": 48,
-          "word": "que",
-          "start_ms": 23488,
-          "end_ms": 23575
-        },
-        {
           "index": 49,
-          "word": "el",
-          "start_ms": 23588,
-          "end_ms": 23662
+          "word": "más",
+          "start_ms": 18668,
+          "end_ms": 18868
         },
         {
           "index": 50,
-          "word": "anterior",
-          "start_ms": 23675,
-          "end_ms": 24162
+          "word": "que",
+          "start_ms": 18868,
+          "end_ms": 18968
+        },
+        {
+          "index": 51,
+          "word": "el",
+          "start_ms": 18968,
+          "end_ms": 19018
+        },
+        {
+          "index": 52,
+          "word": "anterior,",
+          "start_ms": 18968,
+          "end_ms": 19468
         }
       ]
     },
     {
       "index": 14,
       "text": "una diferencia moralmente diminuta en comparación",
-      "start_ms": 24488,
-      "end_ms": 27112,
+      "start_ms": 19652,
+      "end_ms": 22252,
       "words": [
         {
-          "index": 51,
-          "word": "una",
-          "start_ms": 24488,
-          "end_ms": 24762
-        },
-        {
-          "index": 52,
-          "word": "diferencia",
-          "start_ms": 24775,
-          "end_ms": 25338
-        },
-        {
           "index": 53,
-          "word": "moralmente",
-          "start_ms": 25350,
-          "end_ms": 25925
+          "word": "una",
+          "start_ms": 19652,
+          "end_ms": 19752
         },
         {
           "index": 54,
-          "word": "diminuta",
-          "start_ms": 25938,
-          "end_ms": 26400
+          "word": "diferencia",
+          "start_ms": 19752,
+          "end_ms": 20252
         },
         {
           "index": 55,
-          "word": "en",
-          "start_ms": 26412,
-          "end_ms": 26512
+          "word": "moralmente",
+          "start_ms": 20252,
+          "end_ms": 20952
         },
         {
           "index": 56,
+          "word": "diminuta",
+          "start_ms": 20952,
+          "end_ms": 21652
+        },
+        {
+          "index": 57,
+          "word": "en",
+          "start_ms": 21652,
+          "end_ms": 21752
+        },
+        {
+          "index": 58,
           "word": "comparación",
-          "start_ms": 26525,
-          "end_ms": 27112
+          "start_ms": 21752,
+          "end_ms": 22252
         }
       ]
     },
     {
       "index": 15,
-      "text": "con el salto previo",
-      "start_ms": 27125,
-      "end_ms": 28238,
+      "text": "con el salto previo.",
+      "start_ms": 22252,
+      "end_ms": 23152,
       "words": [
         {
-          "index": 57,
-          "word": "con",
-          "start_ms": 27125,
-          "end_ms": 27262
-        },
-        {
-          "index": 58,
-          "word": "el",
-          "start_ms": 27275,
-          "end_ms": 27388
-        },
-        {
           "index": 59,
-          "word": "salto",
-          "start_ms": 27400,
-          "end_ms": 27700
+          "word": "con",
+          "start_ms": 22252,
+          "end_ms": 22452
         },
         {
           "index": 60,
-          "word": "previo",
-          "start_ms": 27712,
-          "end_ms": 28238
+          "word": "el",
+          "start_ms": 22452,
+          "end_ms": 22552
+        },
+        {
+          "index": 61,
+          "word": "salto",
+          "start_ms": 22552,
+          "end_ms": 22852
+        },
+        {
+          "index": 62,
+          "word": "previo.",
+          "start_ms": 22852,
+          "end_ms": 23152
         }
       ]
     },
     {
       "index": 16,
-      "text": "Cuando el maestro dudaba",
-      "start_ms": 29100,
-      "end_ms": 30275,
+      "text": "Cuando el maestro dudaba,",
+      "start_ms": 23456,
+      "end_ms": 24556,
       "words": [
         {
-          "index": 61,
-          "word": "Cuando",
-          "start_ms": 29100,
-          "end_ms": 29438
-        },
-        {
-          "index": 62,
-          "word": "el",
-          "start_ms": 29450,
-          "end_ms": 29512
-        },
-        {
           "index": 63,
-          "word": "maestro",
-          "start_ms": 29525,
-          "end_ms": 29862
+          "word": "Cuando",
+          "start_ms": 23456,
+          "end_ms": 23656
         },
         {
           "index": 64,
-          "word": "dudaba",
-          "start_ms": 29875,
-          "end_ms": 30275
+          "word": "el",
+          "start_ms": 23656,
+          "end_ms": 23706
+        },
+        {
+          "index": 65,
+          "word": "maestro",
+          "start_ms": 23656,
+          "end_ms": 24056
+        },
+        {
+          "index": 66,
+          "word": "dudaba,",
+          "start_ms": 24056,
+          "end_ms": 24556
         }
       ]
     },
     {
       "index": 17,
-      "text": "el investigador un profesor de biología",
-      "start_ms": 30538,
-      "end_ms": 32600,
+      "text": "el investigador,",
+      "start_ms": 24740,
+      "end_ms": 25740,
       "words": [
         {
-          "index": 65,
-          "word": "el",
-          "start_ms": 30538,
-          "end_ms": 30638
-        },
-        {
-          "index": 66,
-          "word": "investigador",
-          "start_ms": 30650,
-          "end_ms": 31288
-        },
-        {
           "index": 67,
-          "word": "un",
-          "start_ms": 31488,
-          "end_ms": 31575
+          "word": "el",
+          "start_ms": 24740,
+          "end_ms": 24940
         },
         {
           "index": 68,
-          "word": "profesor",
-          "start_ms": 31588,
-          "end_ms": 32025
-        },
-        {
-          "index": 69,
-          "word": "de",
-          "start_ms": 32038,
-          "end_ms": 32112
-        },
-        {
-          "index": 70,
-          "word": "biología",
-          "start_ms": 32125,
-          "end_ms": 32600
+          "word": "investigador,",
+          "start_ms": 24940,
+          "end_ms": 25740
         }
       ]
     },
     {
       "index": 18,
-      "text": "llamado John Williams",
-      "start_ms": 32612,
-      "end_ms": 33712,
+      "text": "un profesor de biología llamado John",
+      "start_ms": 25740,
+      "end_ms": 27640,
       "words": [
         {
+          "index": 69,
+          "word": "un",
+          "start_ms": 25740,
+          "end_ms": 25940
+        },
+        {
+          "index": 70,
+          "word": "profesor",
+          "start_ms": 25940,
+          "end_ms": 26340
+        },
+        {
           "index": 71,
-          "word": "llamado",
-          "start_ms": 32612,
-          "end_ms": 32975
+          "word": "de",
+          "start_ms": 26340,
+          "end_ms": 26540
         },
         {
           "index": 72,
-          "word": "John",
-          "start_ms": 32988,
-          "end_ms": 33212
+          "word": "biología",
+          "start_ms": 26540,
+          "end_ms": 27040
         },
         {
           "index": 73,
-          "word": "Williams",
-          "start_ms": 33225,
-          "end_ms": 33712
+          "word": "llamado",
+          "start_ms": 27040,
+          "end_ms": 27340
+        },
+        {
+          "index": 74,
+          "word": "John",
+          "start_ms": 27340,
+          "end_ms": 27640
         }
       ]
     },
     {
       "index": 19,
-      "text": "vestido con bata gris de laboratorio",
-      "start_ms": 34012,
-      "end_ms": 35850,
+      "text": "Williams con bata gris de laboratorio",
+      "start_ms": 27640,
+      "end_ms": 29940,
       "words": [
         {
-          "index": 74,
-          "word": "vestido",
-          "start_ms": 34012,
-          "end_ms": 34512
-        },
-        {
           "index": 75,
-          "word": "con",
-          "start_ms": 34525,
-          "end_ms": 34700
+          "word": "Williams",
+          "start_ms": 27640,
+          "end_ms": 28240
         },
         {
           "index": 76,
-          "word": "bata",
-          "start_ms": 34712,
-          "end_ms": 34950
+          "word": "con",
+          "start_ms": 28340,
+          "end_ms": 28540
         },
         {
           "index": 77,
-          "word": "gris",
-          "start_ms": 34962,
-          "end_ms": 35162
+          "word": "bata",
+          "start_ms": 28540,
+          "end_ms": 28840
         },
         {
           "index": 78,
-          "word": "de",
-          "start_ms": 35175,
-          "end_ms": 35250
+          "word": "gris",
+          "start_ms": 28840,
+          "end_ms": 29140
         },
         {
           "index": 79,
+          "word": "de",
+          "start_ms": 29140,
+          "end_ms": 29240
+        },
+        {
+          "index": 80,
           "word": "laboratorio",
-          "start_ms": 35262,
-          "end_ms": 35850
+          "start_ms": 29240,
+          "end_ms": 29940
         }
       ]
     },
     {
       "index": 20,
-      "text": "y tono imperturbable",
-      "start_ms": 35862,
-      "end_ms": 36925,
+      "text": "y tono imperturbable,",
+      "start_ms": 29940,
+      "end_ms": 31040,
       "words": [
         {
-          "index": 80,
-          "word": "y",
-          "start_ms": 35862,
-          "end_ms": 35925
-        },
-        {
           "index": 81,
-          "word": "tono",
-          "start_ms": 35938,
-          "end_ms": 36150
+          "word": "y",
+          "start_ms": 29940,
+          "end_ms": 30040
         },
         {
           "index": 82,
-          "word": "imperturbable",
-          "start_ms": 36162,
-          "end_ms": 36925
+          "word": "tono",
+          "start_ms": 30040,
+          "end_ms": 30240
+        },
+        {
+          "index": 83,
+          "word": "imperturbable,",
+          "start_ms": 30240,
+          "end_ms": 31040
         }
       ]
     },
     {
       "index": 21,
       "text": "no lo amenazaba con armas ni",
-      "start_ms": 37238,
-      "end_ms": 38562,
+      "start_ms": 31240,
+      "end_ms": 32940,
       "words": [
         {
-          "index": 83,
-          "word": "no",
-          "start_ms": 37238,
-          "end_ms": 37338
-        },
-        {
           "index": 84,
-          "word": "lo",
-          "start_ms": 37350,
-          "end_ms": 37438
+          "word": "no",
+          "start_ms": 31240,
+          "end_ms": 31440
         },
         {
           "index": 85,
-          "word": "amenazaba",
-          "start_ms": 37450,
-          "end_ms": 37925
+          "word": "lo",
+          "start_ms": 31440,
+          "end_ms": 31490
         },
         {
           "index": 86,
-          "word": "con",
-          "start_ms": 37938,
-          "end_ms": 38100
+          "word": "amenazaba",
+          "start_ms": 31440,
+          "end_ms": 31940
         },
         {
           "index": 87,
-          "word": "armas",
-          "start_ms": 38112,
-          "end_ms": 38438
+          "word": "con",
+          "start_ms": 31940,
+          "end_ms": 32240
         },
         {
           "index": 88,
+          "word": "armas",
+          "start_ms": 32240,
+          "end_ms": 32740
+        },
+        {
+          "index": 89,
           "word": "ni",
-          "start_ms": 38450,
-          "end_ms": 38562
+          "start_ms": 32840,
+          "end_ms": 32940
         }
       ]
     },
     {
       "index": 22,
-      "text": "con cárcel",
-      "start_ms": 38575,
-      "end_ms": 39338,
+      "text": "con cárcel.",
+      "start_ms": 32940,
+      "end_ms": 33540,
       "words": [
         {
-          "index": 89,
+          "index": 90,
           "word": "con",
-          "start_ms": 38575,
-          "end_ms": 38762
+          "start_ms": 32940,
+          "end_ms": 33140
         },
         {
-          "index": 90,
-          "word": "cárcel",
-          "start_ms": 38775,
-          "end_ms": 39338
+          "index": 91,
+          "word": "cárcel.",
+          "start_ms": 33140,
+          "end_ms": 33540
         }
       ]
     },
     {
       "index": 23,
       "text": "Tenía exactamente cuatro frases progresivas escritas",
-      "start_ms": 40200,
-      "end_ms": 43088,
+      "start_ms": 33844,
+      "end_ms": 36644,
       "words": [
         {
-          "index": 91,
-          "word": "Tenía",
-          "start_ms": 40200,
-          "end_ms": 40550
-        },
-        {
           "index": 92,
-          "word": "exactamente",
-          "start_ms": 40562,
-          "end_ms": 41262
+          "word": "Tenía",
+          "start_ms": 33844,
+          "end_ms": 34044
         },
         {
           "index": 93,
-          "word": "cuatro",
-          "start_ms": 41275,
-          "end_ms": 41600
+          "word": "exactamente",
+          "start_ms": 34044,
+          "end_ms": 34644
         },
         {
           "index": 94,
-          "word": "frases",
-          "start_ms": 41612,
-          "end_ms": 41975
+          "word": "cuatro",
+          "start_ms": 34644,
+          "end_ms": 35044
         },
         {
           "index": 95,
-          "word": "progresivas",
-          "start_ms": 41988,
-          "end_ms": 42588
+          "word": "frases",
+          "start_ms": 35044,
+          "end_ms": 35444
         },
         {
           "index": 96,
+          "word": "progresivas",
+          "start_ms": 35444,
+          "end_ms": 36144
+        },
+        {
+          "index": 97,
           "word": "escritas",
-          "start_ms": 42600,
-          "end_ms": 43088
+          "start_ms": 36144,
+          "end_ms": 36644
         }
       ]
     },
     {
       "index": 24,
-      "text": "en protocolo",
-      "start_ms": 43100,
-      "end_ms": 43738,
+      "text": "en protocolo.",
+      "start_ms": 36644,
+      "end_ms": 37244,
       "words": [
         {
-          "index": 97,
+          "index": 98,
           "word": "en",
-          "start_ms": 43100,
-          "end_ms": 43200
+          "start_ms": 36644,
+          "end_ms": 36694
         },
         {
-          "index": 98,
-          "word": "protocolo",
-          "start_ms": 43212,
-          "end_ms": 43738
+          "index": 99,
+          "word": "protocolo.",
+          "start_ms": 36644,
+          "end_ms": 37244
         }
       ]
     },
     {
       "index": 25,
-      "text": "Uno",
-      "start_ms": 44000,
-      "end_ms": 44275,
+      "text": "Uno:",
+      "start_ms": 37548,
+      "end_ms": 37848,
       "words": [
         {
-          "index": 99,
-          "word": "Uno",
-          "start_ms": 44000,
-          "end_ms": 44275
+          "index": 100,
+          "word": "Uno:",
+          "start_ms": 37548,
+          "end_ms": 37848
         }
       ]
     },
     {
       "index": 26,
-      "text": "Por favor continúe",
-      "start_ms": 44512,
-      "end_ms": 45850,
+      "text": "por favor,",
+      "start_ms": 38152,
+      "end_ms": 38652,
       "words": [
         {
-          "index": 100,
-          "word": "Por",
-          "start_ms": 44512,
-          "end_ms": 44675
-        },
-        {
           "index": 101,
-          "word": "favor",
-          "start_ms": 44688,
-          "end_ms": 45012
+          "word": "por",
+          "start_ms": 38152,
+          "end_ms": 38252
         },
         {
           "index": 102,
-          "word": "continúe",
-          "start_ms": 45188,
-          "end_ms": 45850
+          "word": "favor,",
+          "start_ms": 38252,
+          "end_ms": 38652
         }
       ]
     },
     {
       "index": 27,
-      "text": "Dos",
-      "start_ms": 46712,
-      "end_ms": 47150,
+      "text": "continúe.",
+      "start_ms": 38652,
+      "end_ms": 39152,
       "words": [
         {
           "index": 103,
-          "word": "Dos",
-          "start_ms": 46712,
-          "end_ms": 47150
+          "word": "continúe.",
+          "start_ms": 38652,
+          "end_ms": 39152
         }
       ]
     },
     {
       "index": 28,
-      "text": "El experimento requiere que usted continúe",
-      "start_ms": 47400,
-      "end_ms": 49700,
+      "text": "Dos:",
+      "start_ms": 39456,
+      "end_ms": 39956,
       "words": [
         {
           "index": 104,
-          "word": "El",
-          "start_ms": 47400,
-          "end_ms": 47512
-        },
-        {
-          "index": 105,
-          "word": "experimento",
-          "start_ms": 47525,
-          "end_ms": 48175
-        },
-        {
-          "index": 106,
-          "word": "requiere",
-          "start_ms": 48188,
-          "end_ms": 48600
-        },
-        {
-          "index": 107,
-          "word": "que",
-          "start_ms": 48612,
-          "end_ms": 48725
-        },
-        {
-          "index": 108,
-          "word": "usted",
-          "start_ms": 48738,
-          "end_ms": 49012
-        },
-        {
-          "index": 109,
-          "word": "continúe",
-          "start_ms": 49025,
-          "end_ms": 49700
+          "word": "Dos:",
+          "start_ms": 39456,
+          "end_ms": 39956
         }
       ]
     },
     {
       "index": 29,
-      "text": "Tres",
-      "start_ms": 50562,
-      "end_ms": 51012,
+      "text": "el experimento requiere que usted continúe.",
+      "start_ms": 40260,
+      "end_ms": 42360,
       "words": [
         {
+          "index": 105,
+          "word": "el",
+          "start_ms": 40260,
+          "end_ms": 40360
+        },
+        {
+          "index": 106,
+          "word": "experimento",
+          "start_ms": 40360,
+          "end_ms": 40960
+        },
+        {
+          "index": 107,
+          "word": "requiere",
+          "start_ms": 40960,
+          "end_ms": 41460
+        },
+        {
+          "index": 108,
+          "word": "que",
+          "start_ms": 41460,
+          "end_ms": 41560
+        },
+        {
+          "index": 109,
+          "word": "usted",
+          "start_ms": 41560,
+          "end_ms": 41860
+        },
+        {
           "index": 110,
-          "word": "Tres",
-          "start_ms": 50562,
-          "end_ms": 51012
+          "word": "continúe.",
+          "start_ms": 41860,
+          "end_ms": 42360
         }
       ]
     },
     {
       "index": 30,
-      "text": "Es absolutamente esencial que usted continúe",
-      "start_ms": 51300,
-      "end_ms": 53712,
+      "text": "Tres:",
+      "start_ms": 42664,
+      "end_ms": 43064,
       "words": [
         {
           "index": 111,
-          "word": "Es",
-          "start_ms": 51300,
-          "end_ms": 51412
-        },
-        {
-          "index": 112,
-          "word": "absolutamente",
-          "start_ms": 51425,
-          "end_ms": 52150
-        },
-        {
-          "index": 113,
-          "word": "esencial",
-          "start_ms": 52162,
-          "end_ms": 52650
-        },
-        {
-          "index": 114,
-          "word": "que",
-          "start_ms": 52662,
-          "end_ms": 52762
-        },
-        {
-          "index": 115,
-          "word": "usted",
-          "start_ms": 52775,
-          "end_ms": 53038
-        },
-        {
-          "index": 116,
-          "word": "continúe",
-          "start_ms": 53050,
-          "end_ms": 53712
+          "word": "Tres:",
+          "start_ms": 42664,
+          "end_ms": 43064
         }
       ]
     },
     {
       "index": 31,
-      "text": "Cuatro",
-      "start_ms": 54575,
-      "end_ms": 55075,
+      "text": "es absolutamente esencial que usted continúe.",
+      "start_ms": 43368,
+      "end_ms": 45868,
       "words": [
         {
+          "index": 112,
+          "word": "es",
+          "start_ms": 43368,
+          "end_ms": 43568
+        },
+        {
+          "index": 113,
+          "word": "absolutamente",
+          "start_ms": 43568,
+          "end_ms": 44368
+        },
+        {
+          "index": 114,
+          "word": "esencial",
+          "start_ms": 44368,
+          "end_ms": 44968
+        },
+        {
+          "index": 115,
+          "word": "que",
+          "start_ms": 44968,
+          "end_ms": 45068
+        },
+        {
+          "index": 116,
+          "word": "usted",
+          "start_ms": 45068,
+          "end_ms": 45368
+        },
+        {
           "index": 117,
-          "word": "Cuatro",
-          "start_ms": 54575,
-          "end_ms": 55075
+          "word": "continúe.",
+          "start_ms": 45368,
+          "end_ms": 45868
         }
       ]
     },
     {
       "index": 32,
-      "text": "No tiene otra opción",
-      "start_ms": 55388,
-      "end_ms": 56400,
+      "text": "Cuatro:",
+      "start_ms": 46172,
+      "end_ms": 46572,
       "words": [
         {
           "index": 118,
-          "word": "No",
-          "start_ms": 55388,
-          "end_ms": 55512
-        },
-        {
-          "index": 119,
-          "word": "tiene",
-          "start_ms": 55525,
-          "end_ms": 55762
-        },
-        {
-          "index": 120,
-          "word": "otra",
-          "start_ms": 55775,
-          "end_ms": 55962
-        },
-        {
-          "index": 121,
-          "word": "opción",
-          "start_ms": 55975,
-          "end_ms": 56400
+          "word": "Cuatro:",
+          "start_ms": 46172,
+          "end_ms": 46572
         }
       ]
     },
     {
       "index": 33,
-      "text": "debe continuar",
-      "start_ms": 56738,
-      "end_ms": 57700,
+      "text": "no tiene otra opción,",
+      "start_ms": 46876,
+      "end_ms": 48076,
       "words": [
         {
-          "index": 122,
-          "word": "debe",
-          "start_ms": 56738,
-          "end_ms": 56975
+          "index": 119,
+          "word": "no",
+          "start_ms": 46876,
+          "end_ms": 47076
         },
         {
-          "index": 123,
-          "word": "continuar",
-          "start_ms": 56988,
-          "end_ms": 57700
+          "index": 120,
+          "word": "tiene",
+          "start_ms": 47076,
+          "end_ms": 47376
+        },
+        {
+          "index": 121,
+          "word": "otra",
+          "start_ms": 47376,
+          "end_ms": 47576
+        },
+        {
+          "index": 122,
+          "word": "opción,",
+          "start_ms": 47576,
+          "end_ms": 48076
         }
       ]
     },
     {
       "index": 34,
-      "text": "Si el voluntario seguía negándose tras",
-      "start_ms": 58562,
-      "end_ms": 60550,
+      "text": "debe continuar.",
+      "start_ms": 48276,
+      "end_ms": 49176,
       "words": [
         {
+          "index": 123,
+          "word": "debe",
+          "start_ms": 48276,
+          "end_ms": 48576
+        },
+        {
           "index": 124,
-          "word": "Si",
-          "start_ms": 58562,
-          "end_ms": 58812
-        },
-        {
-          "index": 125,
-          "word": "el",
-          "start_ms": 58825,
-          "end_ms": 58900
-        },
-        {
-          "index": 126,
-          "word": "voluntario",
-          "start_ms": 58912,
-          "end_ms": 59462
-        },
-        {
-          "index": 127,
-          "word": "seguía",
-          "start_ms": 59475,
-          "end_ms": 59812
-        },
-        {
-          "index": 128,
-          "word": "negándose",
-          "start_ms": 59825,
-          "end_ms": 60350
-        },
-        {
-          "index": 129,
-          "word": "tras",
-          "start_ms": 60362,
-          "end_ms": 60550
+          "word": "continuar.",
+          "start_ms": 48576,
+          "end_ms": 49176
         }
       ]
     },
     {
       "index": 35,
-      "text": "la cuarta frase",
-      "start_ms": 60562,
-      "end_ms": 61412,
+      "text": "Si el voluntario seguía negándose tras",
+      "start_ms": 49480,
+      "end_ms": 51180,
       "words": [
         {
+          "index": 125,
+          "word": "Si",
+          "start_ms": 49480,
+          "end_ms": 49680
+        },
+        {
+          "index": 126,
+          "word": "el",
+          "start_ms": 49680,
+          "end_ms": 49730
+        },
+        {
+          "index": 127,
+          "word": "voluntario",
+          "start_ms": 49680,
+          "end_ms": 50180
+        },
+        {
+          "index": 128,
+          "word": "seguía",
+          "start_ms": 50180,
+          "end_ms": 50480
+        },
+        {
+          "index": 129,
+          "word": "negándose",
+          "start_ms": 50480,
+          "end_ms": 50980
+        },
+        {
           "index": 130,
-          "word": "la",
-          "start_ms": 60562,
-          "end_ms": 60650
-        },
-        {
-          "index": 131,
-          "word": "cuarta",
-          "start_ms": 60662,
-          "end_ms": 60975
-        },
-        {
-          "index": 132,
-          "word": "frase",
-          "start_ms": 60988,
-          "end_ms": 61412
+          "word": "tras",
+          "start_ms": 50980,
+          "end_ms": 51180
         }
       ]
     },
     {
       "index": 36,
-      "text": "el estudio terminaba al instante",
-      "start_ms": 61638,
-      "end_ms": 63375,
+      "text": "la cuarta frase,",
+      "start_ms": 51180,
+      "end_ms": 52080,
       "words": [
         {
+          "index": 131,
+          "word": "la",
+          "start_ms": 51180,
+          "end_ms": 51380
+        },
+        {
+          "index": 132,
+          "word": "cuarta",
+          "start_ms": 51380,
+          "end_ms": 51680
+        },
+        {
           "index": 133,
-          "word": "el",
-          "start_ms": 61638,
-          "end_ms": 61725
-        },
-        {
-          "index": 134,
-          "word": "estudio",
-          "start_ms": 61738,
-          "end_ms": 62125
-        },
-        {
-          "index": 135,
-          "word": "terminaba",
-          "start_ms": 62138,
-          "end_ms": 62612
-        },
-        {
-          "index": 136,
-          "word": "al",
-          "start_ms": 62625,
-          "end_ms": 62700
-        },
-        {
-          "index": 137,
-          "word": "instante",
-          "start_ms": 62712,
-          "end_ms": 63375
+          "word": "frase,",
+          "start_ms": 51680,
+          "end_ms": 52080
         }
       ]
     },
     {
       "index": 37,
-      "text": "Podían irse en cualquier momento y",
-      "start_ms": 64238,
-      "end_ms": 65812,
+      "text": "el estudio terminaba al instante.",
+      "start_ms": 52280,
+      "end_ms": 53780,
       "words": [
         {
+          "index": 134,
+          "word": "el",
+          "start_ms": 52280,
+          "end_ms": 52380
+        },
+        {
+          "index": 135,
+          "word": "estudio",
+          "start_ms": 52380,
+          "end_ms": 52680
+        },
+        {
+          "index": 136,
+          "word": "terminaba",
+          "start_ms": 52680,
+          "end_ms": 53180
+        },
+        {
+          "index": 137,
+          "word": "al",
+          "start_ms": 53180,
+          "end_ms": 53280
+        },
+        {
           "index": 138,
-          "word": "Podían",
-          "start_ms": 64238,
-          "end_ms": 64650
-        },
-        {
-          "index": 139,
-          "word": "irse",
-          "start_ms": 64662,
-          "end_ms": 64900
-        },
-        {
-          "index": 140,
-          "word": "en",
-          "start_ms": 64912,
-          "end_ms": 64988
-        },
-        {
-          "index": 141,
-          "word": "cualquier",
-          "start_ms": 65000,
-          "end_ms": 65362
-        },
-        {
-          "index": 142,
-          "word": "momento",
-          "start_ms": 65375,
-          "end_ms": 65750
-        },
-        {
-          "index": 143,
-          "word": "y",
-          "start_ms": 65762,
-          "end_ms": 65812
+          "word": "instante.",
+          "start_ms": 53280,
+          "end_ms": 53780
         }
       ]
     },
     {
       "index": 38,
-      "text": "quedarse con el dinero",
-      "start_ms": 65812,
-      "end_ms": 67012,
+      "text": "Podían irse en cualquier momento y",
+      "start_ms": 54084,
+      "end_ms": 55484,
       "words": [
         {
+          "index": 139,
+          "word": "Podían",
+          "start_ms": 54084,
+          "end_ms": 54384
+        },
+        {
+          "index": 140,
+          "word": "irse",
+          "start_ms": 54384,
+          "end_ms": 54584
+        },
+        {
+          "index": 141,
+          "word": "en",
+          "start_ms": 54584,
+          "end_ms": 54634
+        },
+        {
+          "index": 142,
+          "word": "cualquier",
+          "start_ms": 54584,
+          "end_ms": 55084
+        },
+        {
+          "index": 143,
+          "word": "momento",
+          "start_ms": 55084,
+          "end_ms": 55384
+        },
+        {
           "index": 144,
-          "word": "quedarse",
-          "start_ms": 65812,
-          "end_ms": 66188
-        },
-        {
-          "index": 145,
-          "word": "con",
-          "start_ms": 66200,
-          "end_ms": 66362
-        },
-        {
-          "index": 146,
-          "word": "el",
-          "start_ms": 66375,
-          "end_ms": 66462
-        },
-        {
-          "index": 147,
-          "word": "dinero",
-          "start_ms": 66475,
-          "end_ms": 67012
+          "word": "y",
+          "start_ms": 55384,
+          "end_ms": 55484
         }
       ]
     },
     {
       "index": 39,
-      "text": "Y aun así",
-      "start_ms": 67875,
-      "end_ms": 68588,
+      "text": "quedarse con el dinero.",
+      "start_ms": 55484,
+      "end_ms": 56484,
       "words": [
         {
+          "index": 145,
+          "word": "quedarse",
+          "start_ms": 55484,
+          "end_ms": 55884
+        },
+        {
+          "index": 146,
+          "word": "con",
+          "start_ms": 55884,
+          "end_ms": 55984
+        },
+        {
+          "index": 147,
+          "word": "el",
+          "start_ms": 55984,
+          "end_ms": 56084
+        },
+        {
           "index": 148,
-          "word": "Y",
-          "start_ms": 67875,
-          "end_ms": 68062
-        },
-        {
-          "index": 149,
-          "word": "aun",
-          "start_ms": 68075,
-          "end_ms": 68262
-        },
-        {
-          "index": 150,
-          "word": "así",
-          "start_ms": 68275,
-          "end_ms": 68588
+          "word": "dinero.",
+          "start_ms": 56084,
+          "end_ms": 56484
         }
       ]
     },
     {
       "index": 40,
-      "text": "el ochenta y dos por ciento",
-      "start_ms": 68912,
-      "end_ms": 70175,
+      "text": "Y aun así,",
+      "start_ms": 56788,
+      "end_ms": 57388,
       "words": [
         {
+          "index": 149,
+          "word": "Y",
+          "start_ms": 56788,
+          "end_ms": 56888
+        },
+        {
+          "index": 150,
+          "word": "aun",
+          "start_ms": 56888,
+          "end_ms": 57088
+        },
+        {
           "index": 151,
-          "word": "el",
-          "start_ms": 68912,
-          "end_ms": 69000
-        },
-        {
-          "index": 152,
-          "word": "ochenta",
-          "start_ms": 69012,
-          "end_ms": 69362
-        },
-        {
-          "index": 153,
-          "word": "y",
-          "start_ms": 69375,
-          "end_ms": 69425
-        },
-        {
-          "index": 154,
-          "word": "dos",
-          "start_ms": 69425,
-          "end_ms": 69638
-        },
-        {
-          "index": 155,
-          "word": "por",
-          "start_ms": 69650,
-          "end_ms": 69838
-        },
-        {
-          "index": 156,
-          "word": "ciento",
-          "start_ms": 69850,
-          "end_ms": 70175
+          "word": "así,",
+          "start_ms": 57088,
+          "end_ms": 57388
         }
       ]
     },
     {
       "index": 41,
-      "text": "cruzó los ciento cincuenta voltios",
-      "start_ms": 70188,
-      "end_ms": 72012,
+      "text": "el ochenta y dos por ciento",
+      "start_ms": 57572,
+      "end_ms": 58772,
       "words": [
         {
+          "index": 152,
+          "word": "el",
+          "start_ms": 57572,
+          "end_ms": 57672
+        },
+        {
+          "index": 153,
+          "word": "ochenta",
+          "start_ms": 57672,
+          "end_ms": 58047
+        },
+        {
+          "index": 154,
+          "word": "y",
+          "start_ms": 58057,
+          "end_ms": 58107
+        },
+        {
+          "index": 155,
+          "word": "dos",
+          "start_ms": 58112,
+          "end_ms": 58267
+        },
+        {
+          "index": 156,
+          "word": "por",
+          "start_ms": 58277,
+          "end_ms": 58432
+        },
+        {
           "index": 157,
-          "word": "cruzó",
-          "start_ms": 70188,
-          "end_ms": 70488
-        },
-        {
-          "index": 158,
-          "word": "los",
-          "start_ms": 70500,
-          "end_ms": 70688
-        },
-        {
-          "index": 159,
           "word": "ciento",
-          "start_ms": 70700,
-          "end_ms": 71012
-        },
-        {
-          "index": 160,
-          "word": "cincuenta",
-          "start_ms": 71025,
-          "end_ms": 71500
-        },
-        {
-          "index": 161,
-          "word": "voltios",
-          "start_ms": 71512,
-          "end_ms": 72012
+          "start_ms": 58442,
+          "end_ms": 58772
         }
       ]
     },
     {
       "index": 42,
-      "text": "cuando Wallace exigía que lo liberaran",
-      "start_ms": 72350,
-      "end_ms": 74512,
+      "text": "cruzó los ciento cincuenta voltios cuando",
+      "start_ms": 58772,
+      "end_ms": 60872,
       "words": [
         {
+          "index": 158,
+          "word": "cruzó",
+          "start_ms": 58772,
+          "end_ms": 59172
+        },
+        {
+          "index": 159,
+          "word": "los",
+          "start_ms": 59272,
+          "end_ms": 59472
+        },
+        {
+          "index": 160,
+          "word": "ciento",
+          "start_ms": 59472,
+          "end_ms": 59742
+        },
+        {
+          "index": 161,
+          "word": "cincuenta",
+          "start_ms": 59752,
+          "end_ms": 60172
+        },
+        {
           "index": 162,
-          "word": "cuando",
-          "start_ms": 72350,
-          "end_ms": 72700
+          "word": "voltios",
+          "start_ms": 60172,
+          "end_ms": 60572
         },
         {
           "index": 163,
-          "word": "Wallace",
-          "start_ms": 72712,
-          "end_ms": 73088
-        },
-        {
-          "index": 164,
-          "word": "exigía",
-          "start_ms": 73100,
-          "end_ms": 73562
-        },
-        {
-          "index": 165,
-          "word": "que",
-          "start_ms": 73575,
-          "end_ms": 73688
-        },
-        {
-          "index": 166,
-          "word": "lo",
-          "start_ms": 73700,
-          "end_ms": 73788
-        },
-        {
-          "index": 167,
-          "word": "liberaran",
-          "start_ms": 73800,
-          "end_ms": 74512
+          "word": "cuando",
+          "start_ms": 60572,
+          "end_ms": 60872
         }
       ]
     },
     {
       "index": 43,
-      "text": "Una vez pasado ese umbral",
-      "start_ms": 75375,
-      "end_ms": 76888,
+      "text": "Wallace exigía que lo liberaran.",
+      "start_ms": 60872,
+      "end_ms": 62572,
       "words": [
         {
+          "index": 164,
+          "word": "Wallace",
+          "start_ms": 60872,
+          "end_ms": 61272
+        },
+        {
+          "index": 165,
+          "word": "exigía",
+          "start_ms": 61272,
+          "end_ms": 61772
+        },
+        {
+          "index": 166,
+          "word": "que",
+          "start_ms": 61772,
+          "end_ms": 61872
+        },
+        {
+          "index": 167,
+          "word": "lo",
+          "start_ms": 61872,
+          "end_ms": 61972
+        },
+        {
           "index": 168,
-          "word": "Una",
-          "start_ms": 75375,
-          "end_ms": 75662
-        },
-        {
-          "index": 169,
-          "word": "vez",
-          "start_ms": 75675,
-          "end_ms": 75862
-        },
-        {
-          "index": 170,
-          "word": "pasado",
-          "start_ms": 75875,
-          "end_ms": 76288
-        },
-        {
-          "index": 171,
-          "word": "ese",
-          "start_ms": 76300,
-          "end_ms": 76488
-        },
-        {
-          "index": 172,
-          "word": "umbral",
-          "start_ms": 76500,
-          "end_ms": 76888
+          "word": "liberaran.",
+          "start_ms": 61972,
+          "end_ms": 62572
         }
       ]
     },
     {
       "index": 44,
-      "text": "casi todos siguieron hasta el interruptor",
-      "start_ms": 77188,
-      "end_ms": 79050,
+      "text": "Una vez pasado ese umbral,",
+      "start_ms": 62876,
+      "end_ms": 64076,
       "words": [
         {
+          "index": 169,
+          "word": "Una",
+          "start_ms": 62876,
+          "end_ms": 63076
+        },
+        {
+          "index": 170,
+          "word": "vez",
+          "start_ms": 63076,
+          "end_ms": 63176
+        },
+        {
+          "index": 171,
+          "word": "pasado",
+          "start_ms": 63176,
+          "end_ms": 63476
+        },
+        {
+          "index": 172,
+          "word": "ese",
+          "start_ms": 63476,
+          "end_ms": 63676
+        },
+        {
           "index": 173,
-          "word": "casi",
-          "start_ms": 77188,
-          "end_ms": 77550
-        },
-        {
-          "index": 174,
-          "word": "todos",
-          "start_ms": 77562,
-          "end_ms": 77838
-        },
-        {
-          "index": 175,
-          "word": "siguieron",
-          "start_ms": 77850,
-          "end_ms": 78225
-        },
-        {
-          "index": 176,
-          "word": "hasta",
-          "start_ms": 78238,
-          "end_ms": 78425
-        },
-        {
-          "index": 177,
-          "word": "el",
-          "start_ms": 78438,
-          "end_ms": 78500
-        },
-        {
-          "index": 178,
-          "word": "interruptor",
-          "start_ms": 78512,
-          "end_ms": 79050
+          "word": "umbral,",
+          "start_ms": 63676,
+          "end_ms": 64076
         }
       ]
     },
     {
       "index": 45,
-      "text": "final de cuatrocientos cincuenta voltios marcado",
-      "start_ms": 79062,
-      "end_ms": 81400,
+      "text": "casi todos siguieron hasta el interruptor",
+      "start_ms": 64260,
+      "end_ms": 66060,
       "words": [
         {
+          "index": 174,
+          "word": "casi",
+          "start_ms": 64260,
+          "end_ms": 64560
+        },
+        {
+          "index": 175,
+          "word": "todos",
+          "start_ms": 64560,
+          "end_ms": 64960
+        },
+        {
+          "index": 176,
+          "word": "siguieron",
+          "start_ms": 64960,
+          "end_ms": 65360
+        },
+        {
+          "index": 177,
+          "word": "hasta",
+          "start_ms": 65360,
+          "end_ms": 65460
+        },
+        {
+          "index": 178,
+          "word": "el",
+          "start_ms": 65460,
+          "end_ms": 65560
+        },
+        {
           "index": 179,
-          "word": "final",
-          "start_ms": 79062,
-          "end_ms": 79350
-        },
-        {
-          "index": 180,
-          "word": "de",
-          "start_ms": 79362,
-          "end_ms": 79450
-        },
-        {
-          "index": 181,
-          "word": "cuatrocientos",
-          "start_ms": 79462,
-          "end_ms": 80112
-        },
-        {
-          "index": 182,
-          "word": "cincuenta",
-          "start_ms": 80125,
-          "end_ms": 80562
-        },
-        {
-          "index": 183,
-          "word": "voltios",
-          "start_ms": 80575,
-          "end_ms": 80938
-        },
-        {
-          "index": 184,
-          "word": "marcado",
-          "start_ms": 80950,
-          "end_ms": 81400
+          "word": "interruptor",
+          "start_ms": 65560,
+          "end_ms": 66060
         }
       ]
     },
     {
       "index": 46,
-      "text": "con tres equis rojas",
-      "start_ms": 81412,
-      "end_ms": 82800,
+      "text": "final de cuatrocientos cincuenta voltios marcado",
+      "start_ms": 66060,
+      "end_ms": 68560,
       "words": [
         {
+          "index": 180,
+          "word": "final",
+          "start_ms": 66060,
+          "end_ms": 66360
+        },
+        {
+          "index": 181,
+          "word": "de",
+          "start_ms": 66360,
+          "end_ms": 66460
+        },
+        {
+          "index": 182,
+          "word": "cuatrocientos",
+          "start_ms": 66460,
+          "end_ms": 67100
+        },
+        {
+          "index": 183,
+          "word": "cincuenta",
+          "start_ms": 67110,
+          "end_ms": 67560
+        },
+        {
+          "index": 184,
+          "word": "voltios",
+          "start_ms": 67560,
+          "end_ms": 68160
+        },
+        {
           "index": 185,
-          "word": "con",
-          "start_ms": 81412,
-          "end_ms": 81625
-        },
-        {
-          "index": 186,
-          "word": "tres",
-          "start_ms": 81638,
-          "end_ms": 81900
-        },
-        {
-          "index": 187,
-          "word": "equis",
-          "start_ms": 81912,
-          "end_ms": 82188
-        },
-        {
-          "index": 188,
-          "word": "rojas",
-          "start_ms": 82200,
-          "end_ms": 82800
+          "word": "marcado",
+          "start_ms": 68260,
+          "end_ms": 68560
         }
       ]
     },
     {
       "index": 47,
-      "text": "Sudaban",
-      "start_ms": 83662,
-      "end_ms": 84325,
+      "text": "con tres equis rojas.",
+      "start_ms": 68560,
+      "end_ms": 69760,
       "words": [
         {
+          "index": 186,
+          "word": "con",
+          "start_ms": 68560,
+          "end_ms": 68860
+        },
+        {
+          "index": 187,
+          "word": "tres",
+          "start_ms": 68860,
+          "end_ms": 69060
+        },
+        {
+          "index": 188,
+          "word": "equis",
+          "start_ms": 69060,
+          "end_ms": 69260
+        },
+        {
           "index": 189,
-          "word": "Sudaban",
-          "start_ms": 83662,
-          "end_ms": 84325
+          "word": "rojas.",
+          "start_ms": 69260,
+          "end_ms": 69760
         }
       ]
     },
     {
       "index": 48,
-      "text": "temblaban",
-      "start_ms": 84562,
-      "end_ms": 85112,
+      "text": "Sudaban,",
+      "start_ms": 70064,
+      "end_ms": 70764,
       "words": [
         {
           "index": 190,
-          "word": "temblaban",
-          "start_ms": 84562,
-          "end_ms": 85112
+          "word": "Sudaban,",
+          "start_ms": 70064,
+          "end_ms": 70764
         }
       ]
     },
     {
       "index": 49,
-      "text": "reían nerviosos o suplicaban al profesor",
-      "start_ms": 85350,
-      "end_ms": 87425,
+      "text": "temblaban,",
+      "start_ms": 70948,
+      "end_ms": 71648,
       "words": [
         {
           "index": 191,
-          "word": "reían",
-          "start_ms": 85350,
-          "end_ms": 85675
-        },
-        {
-          "index": 192,
-          "word": "nerviosos",
-          "start_ms": 85688,
-          "end_ms": 86225
-        },
-        {
-          "index": 193,
-          "word": "o",
-          "start_ms": 86238,
-          "end_ms": 86300
-        },
-        {
-          "index": 194,
-          "word": "suplicaban",
-          "start_ms": 86312,
-          "end_ms": 86838
-        },
-        {
-          "index": 195,
-          "word": "al",
-          "start_ms": 86850,
-          "end_ms": 86950
-        },
-        {
-          "index": 196,
-          "word": "profesor",
-          "start_ms": 86962,
-          "end_ms": 87425
+          "word": "temblaban,",
+          "start_ms": 70948,
+          "end_ms": 71648
         }
       ]
     },
     {
       "index": 50,
-      "text": "que revisara la habitación contigua",
-      "start_ms": 87438,
-      "end_ms": 89125,
+      "text": "reían nerviosos o suplicaban al profesor",
+      "start_ms": 71848,
+      "end_ms": 74348,
       "words": [
         {
+          "index": 192,
+          "word": "reían",
+          "start_ms": 71848,
+          "end_ms": 72248
+        },
+        {
+          "index": 193,
+          "word": "nerviosos",
+          "start_ms": 72248,
+          "end_ms": 73048
+        },
+        {
+          "index": 194,
+          "word": "o",
+          "start_ms": 73148,
+          "end_ms": 73248
+        },
+        {
+          "index": 195,
+          "word": "suplicaban",
+          "start_ms": 73248,
+          "end_ms": 73748
+        },
+        {
+          "index": 196,
+          "word": "al",
+          "start_ms": 73748,
+          "end_ms": 73848
+        },
+        {
           "index": 197,
-          "word": "que",
-          "start_ms": 87438,
-          "end_ms": 87538
-        },
-        {
-          "index": 198,
-          "word": "revisara",
-          "start_ms": 87550,
-          "end_ms": 88012
-        },
-        {
-          "index": 199,
-          "word": "la",
-          "start_ms": 88025,
-          "end_ms": 88112
-        },
-        {
-          "index": 200,
-          "word": "habitación",
-          "start_ms": 88125,
-          "end_ms": 88575
-        },
-        {
-          "index": 201,
-          "word": "contigua",
-          "start_ms": 88588,
-          "end_ms": 89125
+          "word": "profesor",
+          "start_ms": 73848,
+          "end_ms": 74348
         }
       ]
     },
     {
       "index": 51,
-      "text": "pero sus dedos seguían bajando las",
-      "start_ms": 89425,
-      "end_ms": 91112,
+      "text": "que revisara la habitación contigua,",
+      "start_ms": 74348,
+      "end_ms": 75948,
       "words": [
         {
+          "index": 198,
+          "word": "que",
+          "start_ms": 74348,
+          "end_ms": 74448
+        },
+        {
+          "index": 199,
+          "word": "revisara",
+          "start_ms": 74448,
+          "end_ms": 74948
+        },
+        {
+          "index": 200,
+          "word": "la",
+          "start_ms": 74948,
+          "end_ms": 74998
+        },
+        {
+          "index": 201,
+          "word": "habitación",
+          "start_ms": 74948,
+          "end_ms": 75348
+        },
+        {
           "index": 202,
-          "word": "pero",
-          "start_ms": 89425,
-          "end_ms": 89688
-        },
-        {
-          "index": 203,
-          "word": "sus",
-          "start_ms": 89700,
-          "end_ms": 89888
-        },
-        {
-          "index": 204,
-          "word": "dedos",
-          "start_ms": 89900,
-          "end_ms": 90150
-        },
-        {
-          "index": 205,
-          "word": "seguían",
-          "start_ms": 90162,
-          "end_ms": 90538
-        },
-        {
-          "index": 206,
-          "word": "bajando",
-          "start_ms": 90550,
-          "end_ms": 90950
-        },
-        {
-          "index": 207,
-          "word": "las",
-          "start_ms": 90962,
-          "end_ms": 91112
+          "word": "contigua,",
+          "start_ms": 75348,
+          "end_ms": 75948
         }
       ]
     },
     {
       "index": 52,
-      "text": "palancas",
-      "start_ms": 91125,
-      "end_ms": 91888,
+      "text": "pero sus dedos seguían bajando las",
+      "start_ms": 76132,
+      "end_ms": 77832,
       "words": [
         {
+          "index": 203,
+          "word": "pero",
+          "start_ms": 76132,
+          "end_ms": 76332
+        },
+        {
+          "index": 204,
+          "word": "sus",
+          "start_ms": 76332,
+          "end_ms": 76532
+        },
+        {
+          "index": 205,
+          "word": "dedos",
+          "start_ms": 76532,
+          "end_ms": 76932
+        },
+        {
+          "index": 206,
+          "word": "seguían",
+          "start_ms": 76932,
+          "end_ms": 77332
+        },
+        {
+          "index": 207,
+          "word": "bajando",
+          "start_ms": 77332,
+          "end_ms": 77732
+        },
+        {
           "index": 208,
-          "word": "palancas",
-          "start_ms": 91125,
-          "end_ms": 91888
+          "word": "las",
+          "start_ms": 77732,
+          "end_ms": 77832
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "text": "palancas.",
+      "start_ms": 77832,
+      "end_ms": 78432,
+      "words": [
+        {
+          "index": 209,
+          "word": "palancas.",
+          "start_ms": 77832,
+          "end_ms": 78432
         }
       ]
     }

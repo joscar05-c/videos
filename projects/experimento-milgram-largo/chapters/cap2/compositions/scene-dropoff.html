@@ -20,7 +20,7 @@
     .stress-chip { flex: 1; background: #111418; border: 1px solid rgba(240, 100, 100, 0.45); border-radius: 8px; padding: 16px; text-align: center; font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #f4f1ea; }
   </style>
   <div id="root" data-composition-id="scene-dropoff" data-width="1920" data-height="1080">
-    <div id="c2d-clip" class="clip" data-start="0" data-duration="25.9" data-track-index="0">
+    <div id="c2d-clip" class="clip" data-start="0" data-duration="22.5" data-track-index="0">
       <div id="c2d-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">CURVA DE OBEDIENCIA Y TENSIÓN</span>
@@ -50,10 +50,10 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#c2d-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
-    tl.fromTo("#c2d-b1", { opacity: 0.3, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 1.2);
-    tl.fromTo("#c2d-b2", { opacity: 0.2, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 9.2);
-    tl.fromTo("#c2d-stress .stress-chip", { opacity: 0.15, y: 12 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.45 }, 16.0);
-    tl.to("#c2d-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 25.72);
+    tl.fromTo("#c2d-b1", { opacity: 0.3, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 1.04);
+    tl.fromTo("#c2d-b2", { opacity: 0.2, scale: 0.96 }, { opacity: 1, scale: 1, duration: 0.5 }, 7.99);
+    tl.fromTo("#c2d-stress .stress-chip", { opacity: 0.15, y: 12 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.45 }, 13.90);
+    tl.to("#c2d-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 22.25);
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-dropoff"] = tl;
   </script>

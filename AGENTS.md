@@ -12,7 +12,7 @@ Este repositorio es un **estudio local de producción de videos faceless para el
   - `lemo-opuscar` — Adaptado para usar la biblioteca local en `vendor/lemo-opuscar/styles/*/STYLE.md` (100 estilos).
   - `openmontage-studio` — Adaptado para usar `vendor/OpenMontage/` en modo CPU/cero costo (metraje de archivo público + FFmpeg/HyperFrames).
 - `studio/` — Utilidades Python en `.venv/` (Python 3.12):
-  - `studio/tts.py` — Locución neural con `edge-tts` (`WordBoundary` real) + exportación de `.mp3`, `.srt` y `timings.json`.
+  - `studio/tts.py` — Locución de estudio (`gemini-3.8-flash-tts` + alineación palabra a palabra con `gemini-3.5-transcribe` cuando existe `GEMINI_API_KEY` en `.env`, con respaldo `edge-tts` + léxico fonético `studio/pronunciation.json` y recorte automático de pausas muertas) + exportación de `.mp3`, `.srt` y `timings.json`.
   - `studio/build_captions.py` — Generador de pistas de subtítulos palabra a palabra (`captions.html`) sincronizadas con `timings.json`.
   - `studio/style_catalog.py` — Buscador unificado de estilos propios (`styles/`) y estilos `lemo-opuscar`.
   - `studio/qa_check.py` — Auditoría automática vía `ffprobe` (resolución, FPS, códec, audio y duración).

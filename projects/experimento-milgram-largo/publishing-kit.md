@@ -1,7 +1,7 @@
 # Kit de Publicación, Miniaturas Duales y Estrategia de Vistas — El Experimento de Milgram (`1961`)
 
-- **Video maestro (`16:9`):** [experimento-milgram-completo-16x9.mp4](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-completo-16x9.mp4) (`1920×1080`, `30.0 fps`, `06:28` · `388.121 s`, `24.43 MB`)
-- **Subtítulos cerrados (`SRT`):** [subtitles-completo.srt](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram-largo/subtitles-completo.srt) (`215` cues)
+- **Video maestro (`16:9`):** [experimento-milgram-completo-16x9.mp4](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-completo-16x9.mp4) (`1920×1080`, `30.0 fps`, `05:51` · `351.321 s`, `23.25 MB`, voz `gemini-3.8-flash-tts` / `Charon`)
+- **Subtítulos cerrados (`SRT`):** [subtitles-completo.srt](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram-largo/subtitles-completo.srt) (`218` cues)
 - **Canal / Idioma:** Psicología Conductual, Cognitiva y Social (`ES`)
 
 ---
@@ -46,10 +46,10 @@ Descubre paso a paso cómo funcionó el famoso Experimento de Milgram en la Univ
 
 ⏱️ Capítulos del documental:
 00:00 Cold Open — El Experimento de Milgram
-00:59 Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa
-02:30 Capítulo II — La Escalada y las 4 Órdenes del Protocolo
-04:04 Capítulo III — 4 Mecanismos Psicológicos de la Obediencia
-05:32 Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)
+00:52 Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa
+02:14 Capítulo II — La Escalada y las 4 Órdenes del Protocolo
+03:34 Capítulo III — 4 Mecanismos Psicológicos de la Obediencia
+04:54 Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)
 
 📚 Referencias citadas:
 - Stanley Milgram (1963), "Behavioral Study of Obedience", Journal of Abnormal and Social Psychology.
@@ -74,7 +74,7 @@ Cuarenta expertos predijeron que menos del 1% llegaría al final… pero el 65% 
 La clave no fue la crueldad, sino la pendiente gradual de +15V y un detalle que cambia todo: cuando ves a una sola persona desobedecer, el 90% también se rebela.
 
 📌 Guarda este caso para recordar las 3 preguntas que rompen el piloto automático.
-▶️ Documental completo (06:28) en el video relacionado / enlace del perfil.
+▶️ Documental completo (05:51) en el video relacionado / enlace del perfil.
 
 #psicologia #experimentodemilgram #psicologiasocial #datospsicologicos #mente
 ```
@@ -107,8 +107,8 @@ Si hubieras entrado ese día en Yale por $4, sin saber el truco y con alguien en
 
 1. **Primeros 30 segundos (`00:00–00:30`):** Confirma el clic de la miniatura en la primera oración (*4 dólares*, *30 interruptores*, *450V*, *tú te detendrías*) y retiene con la brecha `<1%` vs. `65%` antes de revelar los mecanismos.
 2. **Saltos de patrón visuales (`Pattern Interrupts`):** El montaje ya alterna escena cada 20–35 s (recorte de prensa → sorteo amañado → escalera de voltaje `+15V` → caída `82% -> 65%` → expedientes 1–4 → líneas de Asch) para evitar mesetas de caída.
-3. **Tarjeta sugerida (*Info Card*):** Colocar en `04:04` (al mencionar los experimentos comparados) apuntando a un Short o lista de reproducción de *Sesgos y Experimentos Psicológicos*.
-4. **Pantalla final (*End Screen*, `06:08–06:28`):** Justo cuando aparece el adelanto visual de **Solomon Asch (1951)** en pantalla:
+3. **Tarjeta sugerida (*Info Card*):** Colocar en `03:34` (al iniciar los 4 mecanismos comparados) apuntando a un Short o lista de reproducción de *Sesgos y Experimentos Psicológicos*.
+4. **Pantalla final (*End Screen*, `05:31–05:51`):** Justo cuando aparece el adelanto visual de **Solomon Asch (1951)** en pantalla:
    - Elemento 1: Botón de **Suscripción**.
    - Elemento 2: Tarjeta de **"Mejor video para el espectador"** (o lista *Expedientes de Psicología*) colocada en la parte superior izquierda/derecha sin tapar la tarjeta central de Asch.
 
@@ -116,13 +116,13 @@ Si hubieras entrado ese día en Yale por $4, sin saber el truco y con alguien en
 
 Extraer 3 piezas verticales (`9:16`) directamente del guion/datos para alimentar algoritmo de descubrimiento y dirigir tráfico hacia `experimento-milgram-completo-16x9.mp4` usando la función **"Video relacionado"** de YouTube Shorts y portadas derivadas de [experimento-milgram-thumb-9x16.jpg](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-thumb-9x16.jpg):
 
-1. **Clip Puente #1 (`00:00–00:59` · Hook de Paradoja):**
+1. **Clip Puente #1 (`00:00–00:52` · Hook de Paradoja):**
    - *Gancho:* *"40 psiquiatras dijeron menos del 1%. El 65% llegó hasta 450 voltios."*
    - *CTA:* *"El engaño completo detrás de la pared está en el video relacionado."*
-2. **Clip Puente #2 (`02:30–03:35` · Pendiente Gradual + 4 Órdenes):**
+2. **Clip Puente #2 (`02:14–03:11` · Pendiente Gradual + 4 Órdenes):**
    - *Gancho:* *"Nadie empieza dando 450 voltios. El truco fueron saltos de solo 15V."*
    - *CTA:* *"Mira las 4 frases exactas que quebraron la resistencia moral en el documental."*
-3. **Clip Puente #3 (`04:04–05:32` · El Dato del 90% de Rebeldía):**
+3. **Clip Puente #3 (`03:34–04:54` · El Dato del 90% de Rebeldía):**
    - *Gancho:* *"Solo hace falta UNA persona desobedeciendo para liberar al 90% de una sala."*
    - *CTA:* *"Explicamos las 19 variaciones y el experimento de Solomon Asch completo aquí abajo."*
 

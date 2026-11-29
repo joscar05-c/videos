@@ -1,859 +1,871 @@
 1
-00:00:00,300 --> 00:00:02,688
+00:00:00,200 --> 00:00:02,500
 Imagina entrar a un laboratorio universitario
 
 2
-00:00:02,700 --> 00:00:03,850
-por cuatro dólares
+00:00:02,500 --> 00:00:03,500
+por cuatro dólares.
 
 3
-00:00:04,712 --> 00:00:06,000
+00:00:03,804 --> 00:00:05,404
 Frente a ti hay una máquina
 
 4
-00:00:06,012 --> 00:00:07,962
-con treinta interruptores metálicos
+00:00:05,404 --> 00:00:07,304
+con treinta interruptores metálicos.
 
 5
-00:00:08,825 --> 00:00:10,375
-Empiezan en quince voltios
+00:00:07,608 --> 00:00:09,708
+Empiezan en quince voltios y terminan
 
 6
-00:00:10,612 --> 00:00:12,400
-y terminan en cuatrocientos cincuenta
+00:00:09,708 --> 00:00:11,208
+en cuatrocientos cincuenta:
 
 7
-00:00:12,638 --> 00:00:13,625
-peligro severo
+00:00:11,408 --> 00:00:12,208
+peligro severo.
 
 8
-00:00:14,488 --> 00:00:15,700
-Al otro lado de la pared
+00:00:12,512 --> 00:00:13,812
+Al otro lado de la pared,
 
 9
-00:00:16,025 --> 00:00:17,888
+00:00:13,912 --> 00:00:15,812
 un desconocido grita de dolor cada
 
 10
-00:00:17,900 --> 00:00:19,425
+00:00:15,812 --> 00:00:17,512
 vez que se equivoca de respuesta
 
 11
-00:00:19,438 --> 00:00:20,938
+00:00:17,596 --> 00:00:19,296
 y te ordenan presionar el siguiente
 
 12
-00:00:20,950 --> 00:00:22,875
-interruptor Tú te detendrías
+00:00:19,296 --> 00:00:19,796
+interruptor.
 
 13
-00:00:23,112 --> 00:00:23,562
-verdad
+00:00:20,100 --> 00:00:21,000
+Tú te detendrías,
 
 14
-00:00:24,450 --> 00:00:25,888
-Antes de iniciar el estudio
+00:00:21,000 --> 00:00:21,300
+¿verdad?
 
 15
-00:00:26,150 --> 00:00:28,300
-cuarenta psiquiatras predijeron que casi nadie
+00:00:21,604 --> 00:00:23,004
+Antes de iniciar el estudio,
 
 16
-00:00:28,312 --> 00:00:29,375
-llegaría al final
+00:00:23,004 --> 00:00:25,304
+cuarenta psiquiatras predijeron que casi nadie
 
 17
-00:00:30,238 --> 00:00:31,588
-Menos del uno por ciento
+00:00:25,304 --> 00:00:26,304
+llegaría al final;
 
 18
-00:00:31,812 --> 00:00:33,125
-solo casos extremos
+00:00:26,504 --> 00:00:27,604
+menos del uno por ciento,
 
 19
-00:00:33,988 --> 00:00:35,862
-Pero se equivocaron por completo
+00:00:27,704 --> 00:00:28,804
+solo casos extremos.
 
 20
-00:00:36,725 --> 00:00:38,425
-En 1961
+00:00:29,108 --> 00:00:30,308
+Pero se equivocaron por completo.
 
 21
-00:00:38,650 --> 00:00:39,900
-en la Universidad de Yale
+00:00:30,612 --> 00:00:32,112
+En 1961,
 
 22
-00:00:40,200 --> 00:00:42,225
-el psicólogo Stanley Milgram demostró que
+00:00:32,112 --> 00:00:33,412
+en la Universidad de Yale,
 
 23
-00:00:42,238 --> 00:00:43,625
-el sesenta y cinco por ciento
+00:00:33,612 --> 00:00:35,912
+el psicólogo Stanley Milgram demostró que
 
 24
-00:00:43,638 --> 00:00:46,475
-de personas completamente normales presionó hasta
+00:00:35,912 --> 00:00:37,312
+el sesenta y cinco por ciento
 
 25
-00:00:46,488 --> 00:00:47,550
-la descarga máxima
+00:00:37,312 --> 00:00:40,456
+de personas completamente normales presionó hasta
 
 26
-00:00:47,838 --> 00:00:49,150
-solo porque un hombre con bata
+00:00:40,456 --> 00:00:42,356
+la descarga máxima solo porque un
 
 27
-00:00:49,162 --> 00:00:50,112
-blanca les repitió
+00:00:42,356 --> 00:00:44,156
+hombre con bata blanca les repitió:
 
 28
-00:00:50,375 --> 00:00:52,412
-el experimento requiere que continúe
+00:00:44,340 --> 00:00:46,040
+el experimento requiere que continúe.
 
 29
-00:00:53,275 --> 00:00:55,175
+00:00:46,344 --> 00:00:48,144
 Lo que descubrió aquel verano todavía
 
 30
-00:00:55,188 --> 00:00:57,262
+00:00:48,144 --> 00:00:50,628
 explica cómo obedecemos hoy sin darnos
 
 31
-00:00:57,275 --> 00:00:57,812
-cuenta
+00:00:50,628 --> 00:00:50,928
+cuenta.
 
 32
-00:00:59,600 --> 00:01:01,688
-En julio de 1961
+00:00:52,000 --> 00:00:54,400
+En julio de 1961,
 
 33
-00:01:01,950 --> 00:01:03,562
-en New Haven Connecticut
+00:00:54,400 --> 00:00:55,200
+en New Haven,
 
 34
-00:01:03,812 --> 00:01:05,438
-apareció un pequeño anuncio en el
+00:00:55,200 --> 00:00:56,100
+Connecticut,
 
 35
-00:01:05,450 --> 00:01:06,475
-periódico local
+00:00:56,200 --> 00:00:57,800
+apareció un pequeño anuncio en el
 
 36
-00:01:07,338 --> 00:01:09,825
-Ofrecían cuatro dólares más cincuenta centavos
+00:00:57,800 --> 00:00:58,600
+periódico local.
 
 37
-00:01:09,838 --> 00:01:11,575
-de transporte por participar una hora
+00:00:58,904 --> 00:01:01,504
+Ofrecían cuatro dólares más cincuenta centavos
 
 38
-00:01:11,588 --> 00:01:13,462
-en un estudio sobre la memoria
+00:01:01,504 --> 00:01:03,904
+de transporte por participar una hora
 
 39
-00:01:13,475 --> 00:01:15,038
-y el aprendizaje en la Universidad
+00:01:03,904 --> 00:01:05,504
+en un estudio sobre la memoria
 
 40
-00:01:15,050 --> 00:01:15,675
-de Yale
+00:01:05,504 --> 00:01:07,204
+y el aprendizaje en la Universidad
 
 41
-00:01:16,538 --> 00:01:19,488
-No buscaban estudiantes impresionables ni criminales
+00:01:07,204 --> 00:01:07,604
+de Yale.
 
 42
-00:01:20,350 --> 00:01:22,512
-Respondieron obreros oficinistas
+00:01:07,908 --> 00:01:10,708
+No buscaban estudiantes impresionables ni criminales.
 
 43
-00:01:22,750 --> 00:01:25,312
-maestros ingenieros y vendedores entre veinte
+00:01:11,012 --> 00:01:12,412
+Respondieron obreros,
 
 44
-00:01:25,325 --> 00:01:26,412
-y cincuenta años
+00:01:12,412 --> 00:01:13,512
+oficinistas,
 
 45
-00:01:27,275 --> 00:01:29,438
-Al llegar el participante conocía al
+00:01:13,512 --> 00:01:14,412
+maestros,
 
 46
-00:01:29,450 --> 00:01:30,312
-otro voluntario
+00:01:14,612 --> 00:01:16,512
+ingenieros y vendedores entre veinte y
 
 47
-00:01:30,575 --> 00:01:31,950
-un hombre amable de cuarenta y
+00:01:16,512 --> 00:01:17,412
+cincuenta años.
 
 48
-00:01:31,962 --> 00:01:33,438
-siete años llamado Wallace
+00:01:17,716 --> 00:01:18,216
+Al llegar,
 
 49
-00:01:33,688 --> 00:01:34,262
-contable
+00:01:18,400 --> 00:01:20,500
+el participante conocía al otro voluntario:
 
 50
-00:01:34,538 --> 00:01:36,288
-con aspecto tranquilo y un historial
+00:01:20,744 --> 00:01:22,351
+un contable amable de cuarenta y
 
 51
-00:01:36,300 --> 00:01:38,638
-médico que mencionaría más tarde problemas
+00:01:22,358 --> 00:01:23,844
+siete años llamado Wallace,
 
 52
-00:01:38,650 --> 00:01:39,700
-leves del corazón
+00:01:24,028 --> 00:01:25,528
+de aspecto tranquilo y con un
 
 53
-00:01:40,562 --> 00:01:42,388
-El sorteo para decidir quién sería
+00:01:25,528 --> 00:01:27,828
+historial médico que mencionaría más tarde:
 
 54
-00:01:42,400 --> 00:01:44,500
-maestro y quién alumno parecía limpio
+00:01:28,012 --> 00:01:29,412
+problemas leves del corazón.
 
 55
-00:01:45,362 --> 00:01:46,925
-En realidad estaba amañado
+00:01:29,716 --> 00:01:31,416
+El sorteo para decidir quién sería
 
 56
-00:01:47,225 --> 00:01:48,900
-ambos papeles decían maestro
+00:01:31,416 --> 00:01:33,716
+maestro y quién alumno parecía limpio.
 
 57
-00:01:49,762 --> 00:01:52,175
-El participante siempre terminaba sentado frente
+00:01:34,020 --> 00:01:35,620
+En realidad estaba amañado:
 
 58
-00:01:52,188 --> 00:01:53,075
-a los interruptores
+00:01:35,920 --> 00:01:37,620
+ambos papeles decían maestro.
 
 59
-00:01:53,362 --> 00:01:55,088
-el contable era un actor entrenado
+00:01:37,924 --> 00:01:40,324
+El participante siempre terminaba sentado frente
 
 60
-00:01:55,100 --> 00:01:55,850
-por Milgram
+00:01:40,324 --> 00:01:42,308
+a los interruptores y el contable
 
 61
-00:01:56,712 --> 00:01:57,950
-A Wallace lo ataban a una
+00:01:42,308 --> 00:01:44,108
+era un actor entrenado por Milgram.
 
 62
-00:01:57,962 --> 00:01:59,425
-silla en otra habitación con un
+00:01:44,412 --> 00:01:45,612
+A Wallace lo ataban a una
 
 63
-00:01:59,438 --> 00:02:00,688
-electrodo en la muñeca
+00:01:45,612 --> 00:01:47,112
+silla en otra habitación con un
 
 64
-00:02:01,550 --> 00:02:02,662
-Para darle realismo
+00:01:47,112 --> 00:01:48,212
+electrodo en la muñeca.
 
 65
-00:02:02,925 --> 00:02:05,150
-el participante recibía una descarga real
+00:01:48,516 --> 00:01:49,616
+Para darle realismo,
 
 66
-00:02:05,162 --> 00:02:06,588
-de cuarenta y cinco voltios en
+00:01:49,816 --> 00:01:51,816
+el participante recibía una descarga real
 
 67
-00:02:06,600 --> 00:02:07,512
-su propia mano
+00:01:51,816 --> 00:01:53,116
+de cuarenta y cinco voltios en
 
 68
-00:02:08,375 --> 00:02:10,425
-Era suficiente para doler y convencerle
+00:01:53,116 --> 00:01:53,916
+su propia mano.
 
 69
-00:02:10,438 --> 00:02:11,938
-de que el aparato funcionaba
+00:01:54,220 --> 00:01:56,620
+Era suficiente para doler y convencerle
 
 70
-00:02:12,800 --> 00:02:13,812
-Pero al otro lado de la
+00:01:56,620 --> 00:01:57,820
+de que el aparato funcionaba.
 
 71
-00:02:13,825 --> 00:02:15,462
-pared no había cables conectados a
+00:01:58,124 --> 00:01:59,124
+Pero al otro lado de la
 
 72
-00:02:15,462 --> 00:02:16,512
-ninguna corriente
+00:01:59,124 --> 00:02:00,874
+pared no había cables conectados a
 
 73
-00:02:17,375 --> 00:02:19,462
-Solo había un magnetófono con respuestas
+00:02:00,824 --> 00:02:01,824
+ninguna corriente.
 
 74
-00:02:19,475 --> 00:02:21,062
-grabadas que iban desde un quejido
+00:02:02,128 --> 00:02:03,928
+Solo había un magnetófono con respuestas
 
 75
-00:02:21,075 --> 00:02:22,162
-leve a los setenta y cinco
+00:02:03,928 --> 00:02:05,828
+grabadas que iban desde un quejido
 
 76
-00:02:22,175 --> 00:02:22,662
-voltios
+00:02:05,828 --> 00:02:07,028
+leve a los setenta y cinco
 
 77
-00:02:22,950 --> 00:02:24,625
-golpes desesperados en el muro a
+00:02:07,028 --> 00:02:09,228
+voltios y golpes desesperados en el
 
 78
-00:02:24,612 --> 00:02:25,462
-los trescientos
+00:02:09,228 --> 00:02:10,328
+muro a los trescientos,
 
 79
-00:02:25,725 --> 00:02:27,412
+00:02:10,512 --> 00:02:12,212
 hasta un silencio absoluto a partir
 
 80
-00:02:27,425 --> 00:02:28,725
-de los trescientos treinta
+00:02:12,212 --> 00:02:13,412
+de los trescientos treinta.
 
 81
-00:02:30,400 --> 00:02:31,850
-Por qué casi nadie se levantó
+00:02:14,600 --> 00:02:16,500
+¿Por qué casi nadie se levantó
 
 82
-00:02:31,862 --> 00:02:32,725
-al primer grito
+00:02:16,500 --> 00:02:17,300
+al primer grito?
 
 83
-00:02:33,588 --> 00:02:35,600
+00:02:17,604 --> 00:02:19,704
 Porque el experimento estaba diseñado como
 
 84
-00:02:35,612 --> 00:02:36,675
-una pendiente suave
+00:02:19,704 --> 00:02:21,504
+una pendiente suave y no como
 
 85
-00:02:36,912 --> 00:02:38,162
-no como un precipicio
+00:02:21,504 --> 00:02:22,204
+un precipicio.
 
 86
-00:02:39,025 --> 00:02:41,688
+00:02:22,508 --> 00:02:25,108
 Ningún sujeto empezó dando cuatrocientos cincuenta
 
 87
-00:02:41,700 --> 00:02:42,312
-voltios
+00:02:25,108 --> 00:02:25,608
+voltios.
 
 88
-00:02:43,175 --> 00:02:44,538
-Empezaron con quince
+00:02:25,912 --> 00:02:27,112
+Empezaron con quince,
 
 89
-00:02:45,400 --> 00:02:46,712
-Apenas un cosquilleo
+00:02:27,296 --> 00:02:28,396
+apenas un cosquilleo;
 
 90
-00:02:47,575 --> 00:02:48,450
-Luego treinta
+00:02:28,580 --> 00:02:30,287
+luego treinta y después cuarenta y
 
 91
-00:02:49,312 --> 00:02:50,688
-Luego cuarenta y cinco
+00:02:30,284 --> 00:02:30,564
+cinco.
 
 92
-00:02:51,550 --> 00:02:53,562
+00:02:30,868 --> 00:02:33,068
 Cada paso añadía solo quince voltios
 
 93
-00:02:53,575 --> 00:02:54,462
-más que el anterior
+00:02:33,068 --> 00:02:33,868
+más que el anterior,
 
 94
-00:02:54,788 --> 00:02:57,412
+00:02:34,052 --> 00:02:36,652
 una diferencia moralmente diminuta en comparación
 
 95
-00:02:57,425 --> 00:02:58,538
-con el salto previo
+00:02:36,652 --> 00:02:37,552
+con el salto previo.
 
 96
-00:02:59,400 --> 00:03:00,575
-Cuando el maestro dudaba
+00:02:37,856 --> 00:02:38,956
+Cuando el maestro dudaba,
 
 97
-00:03:00,838 --> 00:03:02,900
-el investigador un profesor de biología
+00:02:39,140 --> 00:02:40,140
+el investigador,
 
 98
-00:03:02,912 --> 00:03:04,012
-llamado John Williams
+00:02:40,140 --> 00:02:42,040
+un profesor de biología llamado John
 
 99
-00:03:04,312 --> 00:03:06,150
-vestido con bata gris de laboratorio
+00:02:42,040 --> 00:02:44,340
+Williams con bata gris de laboratorio
 
 100
-00:03:06,162 --> 00:03:07,225
-y tono imperturbable
+00:02:44,340 --> 00:02:45,440
+y tono imperturbable,
 
 101
-00:03:07,538 --> 00:03:08,862
+00:02:45,640 --> 00:02:47,340
 no lo amenazaba con armas ni
 
 102
-00:03:08,875 --> 00:03:09,638
-con cárcel
+00:02:47,340 --> 00:02:47,940
+con cárcel.
 
 103
-00:03:10,500 --> 00:03:13,388
+00:02:48,244 --> 00:02:51,044
 Tenía exactamente cuatro frases progresivas escritas
 
 104
-00:03:13,400 --> 00:03:14,038
-en protocolo
+00:02:51,044 --> 00:02:51,644
+en protocolo.
 
 105
-00:03:14,300 --> 00:03:14,575
-Uno
+00:02:51,948 --> 00:02:52,248
+Uno:
 
 106
-00:03:14,812 --> 00:03:16,150
-Por favor continúe
+00:02:52,552 --> 00:02:53,052
+por favor,
 
 107
-00:03:17,012 --> 00:03:17,450
-Dos
+00:02:53,052 --> 00:02:53,552
+continúe.
 
 108
-00:03:17,700 --> 00:03:20,000
-El experimento requiere que usted continúe
+00:02:53,856 --> 00:02:54,356
+Dos:
 
 109
-00:03:20,862 --> 00:03:21,312
-Tres
+00:02:54,660 --> 00:02:56,760
+el experimento requiere que usted continúe.
 
 110
-00:03:21,600 --> 00:03:24,012
-Es absolutamente esencial que usted continúe
+00:02:57,064 --> 00:02:57,464
+Tres:
 
 111
-00:03:24,875 --> 00:03:25,375
-Cuatro
+00:02:57,768 --> 00:03:00,268
+es absolutamente esencial que usted continúe.
 
 112
-00:03:25,688 --> 00:03:26,700
-No tiene otra opción
+00:03:00,572 --> 00:03:00,972
+Cuatro:
 
 113
-00:03:27,038 --> 00:03:28,000
-debe continuar
+00:03:01,276 --> 00:03:02,476
+no tiene otra opción,
 
 114
-00:03:28,862 --> 00:03:30,850
-Si el voluntario seguía negándose tras
+00:03:02,676 --> 00:03:03,576
+debe continuar.
 
 115
-00:03:30,862 --> 00:03:31,712
-la cuarta frase
+00:03:03,880 --> 00:03:05,580
+Si el voluntario seguía negándose tras
 
 116
-00:03:31,938 --> 00:03:33,675
-el estudio terminaba al instante
+00:03:05,580 --> 00:03:06,480
+la cuarta frase,
 
 117
-00:03:34,538 --> 00:03:36,112
-Podían irse en cualquier momento y
+00:03:06,680 --> 00:03:08,180
+el estudio terminaba al instante.
 
 118
-00:03:36,112 --> 00:03:37,312
-quedarse con el dinero
+00:03:08,484 --> 00:03:09,884
+Podían irse en cualquier momento y
 
 119
-00:03:38,175 --> 00:03:38,888
-Y aun así
+00:03:09,884 --> 00:03:10,884
+quedarse con el dinero.
 
 120
-00:03:39,212 --> 00:03:40,475
-el ochenta y dos por ciento
+00:03:11,188 --> 00:03:11,788
+Y aun así,
 
 121
-00:03:40,488 --> 00:03:42,312
-cruzó los ciento cincuenta voltios
+00:03:11,972 --> 00:03:13,172
+el ochenta y dos por ciento
 
 122
-00:03:42,650 --> 00:03:44,812
-cuando Wallace exigía que lo liberaran
+00:03:13,172 --> 00:03:15,272
+cruzó los ciento cincuenta voltios cuando
 
 123
-00:03:45,675 --> 00:03:47,188
-Una vez pasado ese umbral
+00:03:15,272 --> 00:03:16,972
+Wallace exigía que lo liberaran.
 
 124
-00:03:47,488 --> 00:03:49,350
-casi todos siguieron hasta el interruptor
+00:03:17,276 --> 00:03:18,476
+Una vez pasado ese umbral,
 
 125
-00:03:49,362 --> 00:03:51,700
-final de cuatrocientos cincuenta voltios marcado
+00:03:18,660 --> 00:03:20,460
+casi todos siguieron hasta el interruptor
 
 126
-00:03:51,712 --> 00:03:53,100
-con tres equis rojas
+00:03:20,460 --> 00:03:22,960
+final de cuatrocientos cincuenta voltios marcado
 
 127
-00:03:53,962 --> 00:03:54,625
-Sudaban
+00:03:22,960 --> 00:03:24,160
+con tres equis rojas.
 
 128
-00:03:54,862 --> 00:03:55,412
-temblaban
+00:03:24,464 --> 00:03:25,164
+Sudaban,
 
 129
-00:03:55,650 --> 00:03:57,725
-reían nerviosos o suplicaban al profesor
+00:03:25,348 --> 00:03:26,048
+temblaban,
 
 130
-00:03:57,738 --> 00:03:59,425
-que revisara la habitación contigua
+00:03:26,248 --> 00:03:28,748
+reían nerviosos o suplicaban al profesor
 
 131
-00:03:59,725 --> 00:04:01,412
-pero sus dedos seguían bajando las
+00:03:28,748 --> 00:03:30,348
+que revisara la habitación contigua,
 
 132
-00:04:01,425 --> 00:04:02,188
-palancas
+00:03:30,532 --> 00:03:32,232
+pero sus dedos seguían bajando las
 
 133
-00:04:03,900 --> 00:04:06,175
-Milgram repitió el experimento en diecinueve
+00:03:32,232 --> 00:03:32,832
+palancas.
 
 134
-00:04:06,188 --> 00:04:08,612
-variaciones con más de setecientas personas
+00:03:33,800 --> 00:03:36,500
+Milgram repitió el experimento en diecinueve
 
 135
-00:04:09,475 --> 00:04:10,912
-Y lo que encontró desmonta la
+00:03:36,500 --> 00:03:39,200
+variaciones con más de setecientas personas.
 
 136
-00:04:10,925 --> 00:04:12,550
-idea cómoda de que solo obedecen
+00:03:39,504 --> 00:03:41,004
+Y lo que encontró desmonta la
 
 137
-00:04:12,562 --> 00:04:13,825
-las personas crueles
+00:03:41,004 --> 00:03:42,904
+idea cómoda de que solo obedecen
 
 138
-00:04:14,688 --> 00:04:16,862
-Cuatro mecanismos explican lo ocurrido
+00:03:42,904 --> 00:03:44,004
+las personas crueles.
 
 139
-00:04:17,138 --> 00:04:18,912
-Primero el Estado Agéntico
+00:03:44,308 --> 00:03:46,408
+Cuatro mecanismos explican lo ocurrido:
 
 140
-00:04:19,162 --> 00:04:20,838
-en lugar de sentirse autor moral
+00:03:46,712 --> 00:03:47,112
+Primero,
 
 141
-00:04:20,850 --> 00:04:21,600
-de sus actos
+00:03:47,212 --> 00:03:48,612
+el Estado Agéntico:
 
 142
-00:04:21,888 --> 00:04:24,200
-el sujeto transfiere la responsabilidad hacia
+00:03:48,916 --> 00:03:50,716
+en lugar de sentirse autor moral
 
 143
-00:04:24,212 --> 00:04:25,400
-quien dirige el cuarto
+00:03:50,716 --> 00:03:51,616
+de sus actos,
 
 144
-00:04:26,262 --> 00:04:27,838
-Yo solo cumplo con mi parte
+00:03:51,716 --> 00:03:54,016
+el sujeto transfiere la responsabilidad hacia
 
 145
-00:04:28,075 --> 00:04:30,062
-pensaban cuando el investigador aseguraba
+00:03:54,016 --> 00:03:55,216
+quien dirige el cuarto.
 
 146
-00:04:30,325 --> 00:04:32,025
-yo asumo toda la responsabilidad
+00:03:55,520 --> 00:03:56,820
+Yo solo cumplo con mi parte,
 
 147
-00:04:32,888 --> 00:04:33,550
-Segundo
+00:03:57,004 --> 00:03:59,104
+pensaban cuando el investigador aseguraba:
 
 148
-00:04:33,775 --> 00:04:35,438
-el Compromiso Escalonado o pie en
+00:03:59,204 --> 00:04:01,204
+yo asumo toda la responsabilidad.
 
 149
-00:04:35,450 --> 00:04:35,975
-la puerta
+00:04:01,508 --> 00:04:02,008
+Segundo,
 
 150
-00:04:36,238 --> 00:04:37,875
-si ya aceptaste dar ciento veinte
+00:04:02,108 --> 00:04:03,858
+el Compromiso Escalonado o pie en
 
 151
-00:04:37,888 --> 00:04:39,250
-voltios hace dos minutos
+00:04:03,808 --> 00:04:04,308
+la puerta:
 
 152
-00:04:39,575 --> 00:04:41,362
-detenerte en ciento treinta y cinco
+00:04:04,612 --> 00:04:06,070
+si ya aceptaste dar ciento veinte
 
 153
-00:04:41,375 --> 00:04:42,562
-te obliga a admitir que lo
+00:04:06,080 --> 00:04:07,512
+voltios hace dos minutos,
 
 154
-00:04:42,575 --> 00:04:44,250
-que hiciste antes ya estuvo mal
+00:04:07,712 --> 00:04:09,412
+detenerte en ciento treinta y cinco
 
 155
-00:04:45,112 --> 00:04:47,125
-Para evitar esa disonancia cognitiva
+00:04:09,412 --> 00:04:10,612
+te obliga a admitir que lo
 
 156
-00:04:47,388 --> 00:04:49,500
-el cerebro justifica el siguiente paso
+00:04:10,612 --> 00:04:12,112
+que hiciste antes ya estuvo mal.
 
 157
-00:04:50,362 --> 00:04:50,925
-Tercero
+00:04:12,416 --> 00:04:14,316
+Para evitar esa disonancia cognitiva,
 
 158
-00:04:51,162 --> 00:04:52,425
-Autoridad Institucional
+00:04:14,416 --> 00:04:16,316
+el cerebro justifica el siguiente paso.
 
 159
-00:04:52,662 --> 00:04:54,225
-cuando Milgram sacó el estudio de
+00:04:16,620 --> 00:04:17,120
+Tercero,
 
 160
-00:04:54,238 --> 00:04:56,012
-la prestigiosa Universidad de Yale y
+00:04:17,220 --> 00:04:18,720
+Autoridad Institucional:
 
 161
-00:04:56,012 --> 00:04:57,675
-lo trasladó a una oficina anodina
+00:04:19,104 --> 00:04:20,504
+cuando Milgram sacó el estudio de
 
 162
-00:04:57,688 --> 00:04:59,975
-en Bridgeport bajo una supuesta firma
+00:04:20,504 --> 00:04:22,354
+la prestigiosa Universidad de Yale y
 
 163
-00:04:59,988 --> 00:05:00,438
-privada
+00:04:22,304 --> 00:04:24,104
+lo trasladó a una oficina anodina
 
 164
-00:05:00,762 --> 00:05:02,712
-la obediencia total cayó del sesenta
+00:04:24,104 --> 00:04:26,204
+en Bridgeport bajo una supuesta firma
 
 165
-00:05:02,725 --> 00:05:03,950
-y cinco al cuarenta y siete
+00:04:26,204 --> 00:04:26,804
+privada,
 
 166
-00:05:03,962 --> 00:05:05,312
-coma cinco por ciento
+00:04:26,988 --> 00:04:28,816
+la obediencia total cayó del sesenta
 
 167
-00:05:06,200 --> 00:05:07,662
-El edificio y la bata daban
+00:04:28,826 --> 00:04:30,057
+y cinco al cuarenta y siete
 
 168
-00:05:07,675 --> 00:05:08,638
-permiso moral
+00:04:30,067 --> 00:04:30,988
+coma cinco por ciento.
 
 169
-00:05:09,500 --> 00:05:10,025
-Cuarto
+00:04:31,292 --> 00:04:32,992
+El edificio y la bata daban
 
 170
-00:05:10,250 --> 00:05:12,112
-Distancia Psicológica y Proximidad
+00:04:32,992 --> 00:04:33,692
+permiso moral.
 
 171
-00:05:12,375 --> 00:05:14,600
-cuando el maestro debía forzar físicamente
+00:04:33,996 --> 00:04:34,396
+Cuarto,
 
 172
-00:05:14,612 --> 00:05:15,900
-la mano del alumno sobre una
+00:04:34,496 --> 00:04:36,196
+Distancia Psicológica y Proximidad:
 
 173
-00:05:15,912 --> 00:05:16,788
-placa eléctrica
+00:04:36,500 --> 00:04:38,700
+cuando el maestro debía forzar físicamente
 
 174
-00:05:17,062 --> 00:05:18,788
-la obediencia cayó al treinta por
+00:04:38,700 --> 00:04:40,000
+la mano del alumno sobre una
 
 175
-00:05:18,800 --> 00:05:19,362
-ciento
+00:04:40,000 --> 00:04:40,900
+placa eléctrica,
 
 176
-00:05:20,225 --> 00:05:22,088
-Y cuando dos compañeros cómplices se
+00:04:41,000 --> 00:04:42,361
+la obediencia cayó al treinta por
 
 177
-00:05:22,100 --> 00:05:24,312
-negaban a continuar delante del participante
+00:04:42,371 --> 00:04:42,700
+ciento.
 
 178
-00:05:24,625 --> 00:05:26,325
-el noventa por ciento también se
+00:04:43,004 --> 00:04:44,704
+Y cuando dos compañeros cómplices se
 
 179
-00:05:26,338 --> 00:05:27,012
-rebelaba
+00:04:44,704 --> 00:04:47,004
+negaban a continuar delante del participante,
 
 180
-00:05:27,875 --> 00:05:29,788
-Ver a una sola persona desobedecer
+00:04:47,204 --> 00:04:48,904
+el noventa por ciento también se
 
 181
-00:05:29,800 --> 00:05:30,812
-rompe el hechizo
+00:04:48,904 --> 00:04:49,404
+rebelaba.
 
 182
-00:05:32,500 --> 00:05:34,012
-Hoy nadie te pide presionar un
+00:04:49,708 --> 00:04:51,708
+Ver a una sola persona desobedecer
 
 183
-00:05:34,025 --> 00:05:35,775
-generador de descargas en Yale
+00:04:51,808 --> 00:04:52,708
+rompe el hechizo.
 
 184
-00:05:36,638 --> 00:05:38,550
-Pero los mismos cuatro resortes siguen
+00:04:53,800 --> 00:04:56,000
+Hoy nadie te pide presionar un
 
 185
-00:05:38,562 --> 00:05:39,512
-operando cada día
+00:04:56,000 --> 00:04:57,800
+generador de descargas en Yale.
 
 186
-00:05:39,825 --> 00:05:41,825
-en decisiones corporativas donde así lo
+00:04:57,984 --> 00:05:00,184
+Pero los mismos cuatro resortes siguen
 
 187
-00:05:41,838 --> 00:05:42,700
-pide dirección
+00:05:00,184 --> 00:05:01,284
+operando cada día:
 
 188
-00:05:43,025 --> 00:05:44,675
-en dinámicas de grupo donde nadie
+00:05:01,588 --> 00:05:04,088
+en decisiones corporativas donde así lo
 
 189
-00:05:44,688 --> 00:05:45,950
-quiere ser el primero en decir
+00:05:04,088 --> 00:05:05,088
+pide dirección,
 
 190
-00:05:45,962 --> 00:05:46,962
-que algo no está bien
+00:05:05,272 --> 00:05:07,072
+en dinámicas de grupo donde nadie
 
 191
-00:05:47,262 --> 00:05:49,325
-o en peticiones escalonadas que empiezan
+00:05:07,072 --> 00:05:08,572
+quiere ser el primero en decir
 
 192
-00:05:49,338 --> 00:05:50,500
-siendo inofensivas
+00:05:08,572 --> 00:05:10,072
+que algo no está bien,
 
 193
-00:05:51,362 --> 00:05:52,938
-La vacuna práctica que dejan los
+00:05:10,156 --> 00:05:12,256
+o en peticiones escalonadas que empiezan
 
 194
-00:05:52,950 --> 00:05:54,362
-datos de Milgram es simple pero
+00:05:12,256 --> 00:05:13,256
+siendo inofensivas.
 
 195
-00:05:54,375 --> 00:05:54,888
-incómoda
+00:05:13,560 --> 00:05:15,160
+La vacuna práctica que dejan los
 
 196
-00:05:55,112 --> 00:05:55,600
-primero
+00:05:15,160 --> 00:05:16,860
+datos de Milgram es simple pero
 
 197
-00:05:55,900 --> 00:05:57,575
-pregunta en voz alta quién responde
+00:05:16,860 --> 00:05:17,460
+incómoda:
 
 198
-00:05:57,588 --> 00:05:59,500
-realmente por las consecuencias si algo
+00:05:17,764 --> 00:05:18,264
+primero,
 
 199
-00:05:59,512 --> 00:06:00,762
-sale mal segundo
+00:05:18,464 --> 00:05:20,264
+pregunta en voz alta quién responde
 
 200
-00:06:01,062 --> 00:06:02,800
-evalúa cada escalón como si fuera
+00:05:20,264 --> 00:05:22,464
+realmente por las consecuencias si algo
 
 201
-00:06:02,812 --> 00:06:04,325
-la primera vez que aceptas y
+00:05:22,464 --> 00:05:22,964
+sale mal;
 
 202
-00:06:04,325 --> 00:06:04,850
-tercero
+00:05:23,268 --> 00:05:23,868
+segundo,
 
 203
-00:06:05,188 --> 00:06:06,788
-recuerda que basta una sola voz
+00:05:24,052 --> 00:05:25,852
+evalúa cada escalón como si fuera
 
 204
-00:06:06,800 --> 00:06:08,425
-disidente para que el noventa por
+00:05:25,852 --> 00:05:27,352
+la primera vez que aceptas;
 
 205
-00:06:08,438 --> 00:06:09,938
-ciento de una sala recupere su
+00:05:27,656 --> 00:05:28,356
+y tercero,
 
 206
-00:06:09,950 --> 00:06:10,600
-criterio
+00:05:28,540 --> 00:05:30,440
+recuerda que basta una sola voz
 
 207
-00:06:11,462 --> 00:06:12,712
-Pero qué pasa cuando no hay
+00:05:30,440 --> 00:05:32,255
+disidente para que el noventa por
 
 208
-00:06:12,725 --> 00:06:14,550
-un profesor con bata blanca dándote
+00:05:32,265 --> 00:05:34,040
+ciento de una sala recupere su
 
 209
-00:06:14,562 --> 00:06:15,062
-órdenes
+00:05:34,040 --> 00:05:34,540
+criterio.
 
 210
-00:06:15,362 --> 00:06:17,950
-sino siete personas comunes diciendo exactamente
+00:05:34,844 --> 00:05:36,644
+Pero ¿qué pasa cuando no hay
 
 211
-00:06:17,962 --> 00:06:19,088
-lo contrario de lo que estás
+00:05:36,644 --> 00:05:38,344
+un profesor con bata blanca dándote
 
 212
-00:06:19,100 --> 00:06:20,638
-viendo con tus propios ojos
+00:05:38,344 --> 00:05:38,944
+órdenes,
 
 213
-00:06:21,500 --> 00:06:23,488
-En el siguiente expediente analizamos el
+00:05:38,944 --> 00:05:41,944
+sino siete personas comunes diciendo exactamente
 
 214
-00:06:23,500 --> 00:06:25,200
-experimento de Solomon Asch sobre la
+00:05:41,944 --> 00:05:43,144
+lo contrario de lo que estás
 
 215
-00:06:25,212 --> 00:06:26,612
-conformidad silenciosa
+00:05:43,144 --> 00:05:44,744
+viendo con tus propios ojos?
+
+216
+00:05:45,048 --> 00:05:46,948
+En el siguiente expediente analizamos el
+
+217
+00:05:46,948 --> 00:05:49,148
+experimento de Solomon Asch sobre la
+
+218
+00:05:49,148 --> 00:05:50,448
+conformidad silenciosa.

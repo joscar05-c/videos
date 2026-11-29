@@ -26,7 +26,7 @@ Produce spoken-first, high-retention faceless psychology scripts ready for neura
 
 ## 2. TTS & Visual Cue Rules
 
-- Write **short, punchy spoken sentences** (8–16 words max) with explicit punctuation (commas, periods, em-dashes) so `edge-tts` pauses naturally.
+- Write **fluid, ear-first spoken sentences** without unnecessary commas before `y`/`o`, parenthetical em-dashes (`—...—`), or long staccato chains of 2-word periods; connect related short clauses with semicolons or natural conjunctions so `studio/tts.py` reads continuously without mid-phrase stalls.
 - Keep **two outputs** per project:
   1. `script.txt` — **pure spoken narration only** (no brackets or stage directions, ready for `studio/tts.py`).
   2. `storyboard.md` — full annotated script with `[SCENE]`, `[DIAGRAM]`, `[ARCHIVE]`, `[SFX]`, and `[CAPTION]` cues plus 3 YouTube title + thumbnail curiosity-gap variants.

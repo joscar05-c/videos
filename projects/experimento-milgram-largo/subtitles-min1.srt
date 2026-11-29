@@ -1,123 +1,123 @@
 1
-00:00:00,100 --> 00:00:02,488
+00:00:00,000 --> 00:00:02,300
 Imagina entrar a un laboratorio universitario
 
 2
-00:00:02,500 --> 00:00:03,650
-por cuatro dólares
+00:00:02,300 --> 00:00:03,300
+por cuatro dólares.
 
 3
-00:00:04,512 --> 00:00:05,800
+00:00:03,604 --> 00:00:05,204
 Frente a ti hay una máquina
 
 4
-00:00:05,812 --> 00:00:07,762
-con treinta interruptores metálicos
+00:00:05,204 --> 00:00:07,104
+con treinta interruptores metálicos.
 
 5
-00:00:08,625 --> 00:00:10,175
-Empiezan en quince voltios
+00:00:07,408 --> 00:00:09,508
+Empiezan en quince voltios y terminan
 
 6
-00:00:10,412 --> 00:00:12,200
-y terminan en cuatrocientos cincuenta
+00:00:09,508 --> 00:00:11,008
+en cuatrocientos cincuenta:
 
 7
-00:00:12,438 --> 00:00:13,425
-peligro severo
+00:00:11,208 --> 00:00:12,008
+peligro severo.
 
 8
-00:00:14,288 --> 00:00:15,500
-Al otro lado de la pared
+00:00:12,312 --> 00:00:13,612
+Al otro lado de la pared,
 
 9
-00:00:15,825 --> 00:00:17,688
+00:00:13,712 --> 00:00:15,612
 un desconocido grita de dolor cada
 
 10
-00:00:17,700 --> 00:00:19,225
+00:00:15,612 --> 00:00:17,312
 vez que se equivoca de respuesta
 
 11
-00:00:19,238 --> 00:00:20,738
+00:00:17,396 --> 00:00:19,096
 y te ordenan presionar el siguiente
 
 12
-00:00:20,750 --> 00:00:22,675
-interruptor Tú te detendrías
+00:00:19,096 --> 00:00:19,596
+interruptor.
 
 13
-00:00:22,912 --> 00:00:23,362
-verdad
+00:00:19,900 --> 00:00:20,800
+Tú te detendrías,
 
 14
-00:00:24,250 --> 00:00:25,688
-Antes de iniciar el estudio
+00:00:20,800 --> 00:00:21,100
+¿verdad?
 
 15
-00:00:25,950 --> 00:00:28,100
-cuarenta psiquiatras predijeron que casi nadie
+00:00:21,404 --> 00:00:22,804
+Antes de iniciar el estudio,
 
 16
-00:00:28,112 --> 00:00:29,175
-llegaría al final
+00:00:22,804 --> 00:00:25,104
+cuarenta psiquiatras predijeron que casi nadie
 
 17
-00:00:30,038 --> 00:00:31,388
-Menos del uno por ciento
+00:00:25,104 --> 00:00:26,104
+llegaría al final;
 
 18
-00:00:31,612 --> 00:00:32,925
-solo casos extremos
+00:00:26,304 --> 00:00:27,404
+menos del uno por ciento,
 
 19
-00:00:33,788 --> 00:00:35,662
-Pero se equivocaron por completo
+00:00:27,504 --> 00:00:28,604
+solo casos extremos.
 
 20
-00:00:36,525 --> 00:00:38,225
-En 1961
+00:00:28,908 --> 00:00:30,108
+Pero se equivocaron por completo.
 
 21
-00:00:38,450 --> 00:00:39,700
-en la Universidad de Yale
+00:00:30,412 --> 00:00:31,912
+En 1961,
 
 22
-00:00:40,000 --> 00:00:42,025
-el psicólogo Stanley Milgram demostró que
+00:00:31,912 --> 00:00:33,212
+en la Universidad de Yale,
 
 23
-00:00:42,038 --> 00:00:43,425
-el sesenta y cinco por ciento
+00:00:33,412 --> 00:00:35,712
+el psicólogo Stanley Milgram demostró que
 
 24
-00:00:43,438 --> 00:00:46,275
-de personas completamente normales presionó hasta
+00:00:35,712 --> 00:00:37,112
+el sesenta y cinco por ciento
 
 25
-00:00:46,288 --> 00:00:47,350
-la descarga máxima
+00:00:37,112 --> 00:00:40,256
+de personas completamente normales presionó hasta
 
 26
-00:00:47,638 --> 00:00:48,950
-solo porque un hombre con bata
+00:00:40,256 --> 00:00:42,156
+la descarga máxima solo porque un
 
 27
-00:00:48,962 --> 00:00:49,912
-blanca les repitió
+00:00:42,156 --> 00:00:43,956
+hombre con bata blanca les repitió:
 
 28
-00:00:50,175 --> 00:00:52,212
-el experimento requiere que continúe
+00:00:44,140 --> 00:00:45,840
+el experimento requiere que continúe.
 
 29
-00:00:53,075 --> 00:00:54,975
+00:00:46,144 --> 00:00:47,944
 Lo que descubrió aquel verano todavía
 
 30
-00:00:54,988 --> 00:00:57,062
+00:00:47,944 --> 00:00:50,428
 explica cómo obedecemos hoy sin darnos
 
 31
-00:00:57,075 --> 00:00:57,612
-cuenta
+00:00:50,428 --> 00:00:50,728
+cuenta.

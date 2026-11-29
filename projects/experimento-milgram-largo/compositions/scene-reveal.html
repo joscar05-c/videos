@@ -122,7 +122,7 @@
   </style>
 
   <div id="root" data-composition-id="scene-reveal" data-width="1920" data-height="1080">
-    <div id="srv-clip" class="clip" data-start="0" data-duration="13.9" data-track-index="0">
+    <div id="srv-clip" class="clip" data-start="0" data-duration="12.5" data-track-index="0">
       <div id="srv-stage" class="stage">
         <div class="top-bar">
           <div class="title-wrap">
@@ -216,28 +216,28 @@
       "#srv-redact",
       { scaleX: 1 },
       { scaleX: 0, duration: 0.75, ease: "power4.inOut" },
-      0.2
+      0.20
     );
     // Light up 26 of 40 dots (65%) right when narration says "sesenta y cinco por ciento" (~8.3s local)
     tl.fromTo(
       ".obey-dot",
       { fill: "#2A303B", stroke: "#64748B" },
       { fill: "#F06464", stroke: "#EAE4D3", duration: 0.14, stagger: 0.05 },
-      8.1
+      7.28
     );
     tl.fromTo(
       "#srv-bar-real",
       { scaleX: 0.02 },
       { scaleX: 1, duration: 1.4, ease: "power4.out" },
-      8.2
+      7.37
     );
     tl.fromTo(
       "#srv-num",
       { opacity: 0.3, scale: 0.9 },
       { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" },
-      8.2
+      7.37
     );
-    tl.to("#srv-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 13.72);
+    tl.to("#srv-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 12.32);
 
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-reveal"] = tl;

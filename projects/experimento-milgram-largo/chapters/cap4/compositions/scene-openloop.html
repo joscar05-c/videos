@@ -18,7 +18,7 @@
     .next-pill { align-self: flex-start; background: #eae4d3; color: #16181d; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700; padding: 14px 26px; border-radius: 6px; }
   </style>
   <div id="root" data-composition-id="scene-openloop" data-width="1920" data-height="1080">
-    <div id="c4o-clip" class="clip" data-start="0" data-duration="17.1" data-track-index="0">
+    <div id="c4o-clip" class="clip" data-start="0" data-duration="16.5" data-track-index="0">
       <div id="c4o-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">PRÓXIMO EXPEDIENTE · ARCHIVO #02</span>
@@ -52,9 +52,9 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#c4o-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
-    tl.fromTo("#c4o-match", { opacity: 0.4 }, { opacity: 1, duration: 0.6 }, 4.2);
-    tl.fromTo("#c4o-pill", { opacity: 0.3, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 10.0);
-    tl.to("#c4o-stage", { opacity: 0.99, duration: 0.2 }, 16.85);
+    tl.fromTo("#c4o-match", { opacity: 0.4 }, { opacity: 1, duration: 0.6 }, 4.05);
+    tl.fromTo("#c4o-pill", { opacity: 0.3, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 9.65);
+    tl.to("#c4o-stage", { opacity: 0.99, duration: 0.2 }, 16.25);
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-openloop"] = tl;
   </script>

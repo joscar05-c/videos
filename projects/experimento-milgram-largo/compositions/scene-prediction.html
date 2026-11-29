@@ -81,7 +81,7 @@
   </style>
 
   <div id="root" data-composition-id="scene-prediction" data-width="1920" data-height="1080">
-    <div id="sp-clip" class="clip" data-start="0" data-duration="9.6" data-track-index="0">
+    <div id="sp-clip" class="clip" data-start="0" data-duration="7.5" data-track-index="0">
       <div id="sp-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">ENCUESTA PREVIA · 40 PSIQUIATRAS DE YALE</span>
@@ -165,15 +165,15 @@
       "#sp-lone",
       { fill: "#2A303B", scale: 1, transformOrigin: "50% 50%" },
       { fill: "#E09F3E", scale: 1.25, duration: 0.5, ease: "power3.out" },
-      5.7
+      4.45
     );
     tl.fromTo(
       "#sp-num",
       { opacity: 0.4, scale: 0.94 },
       { opacity: 1, scale: 1, duration: 0.45, ease: "power3.out" },
-      5.7
+      4.45
     );
-    tl.to("#sp-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 9.42);
+    tl.to("#sp-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 7.32);
 
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-prediction"] = tl;

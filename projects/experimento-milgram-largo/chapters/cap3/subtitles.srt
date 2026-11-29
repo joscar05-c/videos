@@ -1,195 +1,199 @@
 1
-00:00:00,100 --> 00:00:02,375
+00:00:00,000 --> 00:00:02,700
 Milgram repitió el experimento en diecinueve
 
 2
-00:00:02,388 --> 00:00:04,812
-variaciones con más de setecientas personas
+00:00:02,700 --> 00:00:05,400
+variaciones con más de setecientas personas.
 
 3
-00:00:05,675 --> 00:00:07,112
+00:00:05,704 --> 00:00:07,204
 Y lo que encontró desmonta la
 
 4
-00:00:07,125 --> 00:00:08,750
+00:00:07,204 --> 00:00:09,104
 idea cómoda de que solo obedecen
 
 5
-00:00:08,762 --> 00:00:10,025
-las personas crueles
+00:00:09,104 --> 00:00:10,204
+las personas crueles.
 
 6
-00:00:10,888 --> 00:00:13,062
-Cuatro mecanismos explican lo ocurrido
+00:00:10,508 --> 00:00:12,608
+Cuatro mecanismos explican lo ocurrido:
 
 7
-00:00:13,338 --> 00:00:15,112
-Primero el Estado Agéntico
+00:00:12,912 --> 00:00:13,312
+Primero,
 
 8
-00:00:15,362 --> 00:00:17,038
-en lugar de sentirse autor moral
+00:00:13,412 --> 00:00:14,812
+el Estado Agéntico:
 
 9
-00:00:17,050 --> 00:00:17,800
-de sus actos
+00:00:15,116 --> 00:00:16,916
+en lugar de sentirse autor moral
 
 10
-00:00:18,088 --> 00:00:20,400
-el sujeto transfiere la responsabilidad hacia
+00:00:16,916 --> 00:00:17,816
+de sus actos,
 
 11
-00:00:20,412 --> 00:00:21,600
-quien dirige el cuarto
+00:00:17,916 --> 00:00:20,216
+el sujeto transfiere la responsabilidad hacia
 
 12
-00:00:22,462 --> 00:00:24,038
-Yo solo cumplo con mi parte
+00:00:20,216 --> 00:00:21,416
+quien dirige el cuarto.
 
 13
-00:00:24,275 --> 00:00:26,262
-pensaban cuando el investigador aseguraba
+00:00:21,720 --> 00:00:23,020
+Yo solo cumplo con mi parte,
 
 14
-00:00:26,525 --> 00:00:28,225
-yo asumo toda la responsabilidad
+00:00:23,204 --> 00:00:25,304
+pensaban cuando el investigador aseguraba:
 
 15
-00:00:29,088 --> 00:00:29,750
-Segundo
+00:00:25,404 --> 00:00:27,404
+yo asumo toda la responsabilidad.
 
 16
-00:00:29,975 --> 00:00:31,638
-el Compromiso Escalonado o pie en
+00:00:27,708 --> 00:00:28,208
+Segundo,
 
 17
-00:00:31,650 --> 00:00:32,175
-la puerta
+00:00:28,308 --> 00:00:30,058
+el Compromiso Escalonado o pie en
 
 18
-00:00:32,438 --> 00:00:34,075
-si ya aceptaste dar ciento veinte
+00:00:30,008 --> 00:00:30,508
+la puerta:
 
 19
-00:00:34,088 --> 00:00:35,450
-voltios hace dos minutos
+00:00:30,812 --> 00:00:32,270
+si ya aceptaste dar ciento veinte
 
 20
-00:00:35,775 --> 00:00:37,562
-detenerte en ciento treinta y cinco
+00:00:32,280 --> 00:00:33,712
+voltios hace dos minutos,
 
 21
-00:00:37,575 --> 00:00:38,762
-te obliga a admitir que lo
+00:00:33,912 --> 00:00:35,612
+detenerte en ciento treinta y cinco
 
 22
-00:00:38,775 --> 00:00:40,450
-que hiciste antes ya estuvo mal
+00:00:35,612 --> 00:00:36,812
+te obliga a admitir que lo
 
 23
-00:00:41,312 --> 00:00:43,325
-Para evitar esa disonancia cognitiva
+00:00:36,812 --> 00:00:38,312
+que hiciste antes ya estuvo mal.
 
 24
-00:00:43,588 --> 00:00:45,700
-el cerebro justifica el siguiente paso
+00:00:38,616 --> 00:00:40,516
+Para evitar esa disonancia cognitiva,
 
 25
-00:00:46,562 --> 00:00:47,125
-Tercero
+00:00:40,616 --> 00:00:42,516
+el cerebro justifica el siguiente paso.
 
 26
-00:00:47,362 --> 00:00:48,625
-Autoridad Institucional
+00:00:42,820 --> 00:00:43,320
+Tercero,
 
 27
-00:00:48,862 --> 00:00:50,425
-cuando Milgram sacó el estudio de
+00:00:43,420 --> 00:00:44,920
+Autoridad Institucional:
 
 28
-00:00:50,438 --> 00:00:52,212
-la prestigiosa Universidad de Yale y
+00:00:45,304 --> 00:00:46,704
+cuando Milgram sacó el estudio de
 
 29
-00:00:52,212 --> 00:00:53,875
-lo trasladó a una oficina anodina
+00:00:46,704 --> 00:00:48,554
+la prestigiosa Universidad de Yale y
 
 30
-00:00:53,888 --> 00:00:56,175
-en Bridgeport bajo una supuesta firma
+00:00:48,504 --> 00:00:50,304
+lo trasladó a una oficina anodina
 
 31
-00:00:56,188 --> 00:00:56,638
-privada
+00:00:50,304 --> 00:00:52,404
+en Bridgeport bajo una supuesta firma
 
 32
-00:00:56,962 --> 00:00:58,912
-la obediencia total cayó del sesenta
+00:00:52,404 --> 00:00:53,004
+privada,
 
 33
-00:00:58,925 --> 00:01:00,150
-y cinco al cuarenta y siete
+00:00:53,188 --> 00:00:55,016
+la obediencia total cayó del sesenta
 
 34
-00:01:00,162 --> 00:01:01,512
-coma cinco por ciento
+00:00:55,026 --> 00:00:56,257
+y cinco al cuarenta y siete
 
 35
-00:01:02,400 --> 00:01:03,862
-El edificio y la bata daban
+00:00:56,267 --> 00:00:57,188
+coma cinco por ciento.
 
 36
-00:01:03,875 --> 00:01:04,838
-permiso moral
+00:00:57,492 --> 00:00:59,192
+El edificio y la bata daban
 
 37
-00:01:05,700 --> 00:01:06,225
-Cuarto
+00:00:59,192 --> 00:00:59,892
+permiso moral.
 
 38
-00:01:06,450 --> 00:01:08,312
-Distancia Psicológica y Proximidad
+00:01:00,196 --> 00:01:00,596
+Cuarto,
 
 39
-00:01:08,575 --> 00:01:10,800
-cuando el maestro debía forzar físicamente
+00:01:00,696 --> 00:01:02,396
+Distancia Psicológica y Proximidad:
 
 40
-00:01:10,812 --> 00:01:12,100
-la mano del alumno sobre una
+00:01:02,700 --> 00:01:04,900
+cuando el maestro debía forzar físicamente
 
 41
-00:01:12,112 --> 00:01:12,988
-placa eléctrica
+00:01:04,900 --> 00:01:06,200
+la mano del alumno sobre una
 
 42
-00:01:13,262 --> 00:01:14,988
-la obediencia cayó al treinta por
+00:01:06,200 --> 00:01:07,100
+placa eléctrica,
 
 43
-00:01:15,000 --> 00:01:15,562
-ciento
+00:01:07,200 --> 00:01:08,561
+la obediencia cayó al treinta por
 
 44
-00:01:16,425 --> 00:01:18,288
-Y cuando dos compañeros cómplices se
+00:01:08,571 --> 00:01:08,900
+ciento.
 
 45
-00:01:18,300 --> 00:01:20,512
-negaban a continuar delante del participante
+00:01:09,204 --> 00:01:10,904
+Y cuando dos compañeros cómplices se
 
 46
-00:01:20,825 --> 00:01:22,525
-el noventa por ciento también se
+00:01:10,904 --> 00:01:13,204
+negaban a continuar delante del participante,
 
 47
-00:01:22,538 --> 00:01:23,212
-rebelaba
+00:01:13,404 --> 00:01:15,104
+el noventa por ciento también se
 
 48
-00:01:24,075 --> 00:01:25,988
-Ver a una sola persona desobedecer
+00:01:15,104 --> 00:01:15,604
+rebelaba.
 
 49
-00:01:26,000 --> 00:01:27,012
-rompe el hechizo
+00:01:15,908 --> 00:01:17,908
+Ver a una sola persona desobedecer
+
+50
+00:01:18,008 --> 00:01:18,908
+rompe el hechizo.

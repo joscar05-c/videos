@@ -20,7 +20,7 @@
     .exit-banner { background: #eae4d3; color: #16181d; border-radius: 8px; padding: 16px 26px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700; text-align: center; }
   </style>
   <div id="root" data-composition-id="scene-prods" data-width="1920" data-height="1080">
-    <div id="c2p-clip" class="clip" data-start="0" data-duration="38.8" data-track-index="0">
+    <div id="c2p-clip" class="clip" data-start="0" data-duration="33.3" data-track-index="0">
       <div id="c2p-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">JOHN WILLIAMS · BATA GRIS DE LABORATORIO</span>
@@ -39,12 +39,12 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#c2p-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
-    tl.fromTo("#c2p-o1", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 15.0);
-    tl.fromTo("#c2p-o2", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 18.0);
-    tl.fromTo("#c2p-o3", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 21.8);
-    tl.fromTo("#c2p-o4", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 25.8);
-    tl.fromTo("#c2p-exit", { opacity: 0.15, y: 10 }, { opacity: 1, y: 0, duration: 0.45 }, 30.0);
-    tl.to("#c2p-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 38.62);
+    tl.fromTo("#c2p-o1", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 12.87);
+    tl.fromTo("#c2p-o2", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 15.45);
+    tl.fromTo("#c2p-o3", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 18.71);
+    tl.fromTo("#c2p-o4", { opacity: 0.25, x: -16 }, { opacity: 1, x: 0, duration: 0.45 }, 22.14);
+    tl.fromTo("#c2p-exit", { opacity: 0.15, y: 10 }, { opacity: 1, y: 0, duration: 0.45 }, 25.75);
+    tl.to("#c2p-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 33.12);
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-prods"] = tl;
   </script>

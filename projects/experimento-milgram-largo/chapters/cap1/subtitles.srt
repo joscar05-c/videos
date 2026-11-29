@@ -1,195 +1,195 @@
 1
-00:00:00,100 --> 00:00:02,188
-En julio de 1961
+00:00:00,000 --> 00:00:02,400
+En julio de 1961,
 
 2
-00:00:02,450 --> 00:00:04,062
-en New Haven Connecticut
+00:00:02,400 --> 00:00:03,200
+en New Haven,
 
 3
-00:00:04,312 --> 00:00:05,938
-apareció un pequeño anuncio en el
+00:00:03,200 --> 00:00:04,100
+Connecticut,
 
 4
-00:00:05,950 --> 00:00:06,975
-periódico local
+00:00:04,200 --> 00:00:05,800
+apareció un pequeño anuncio en el
 
 5
-00:00:07,838 --> 00:00:10,325
-Ofrecían cuatro dólares más cincuenta centavos
+00:00:05,800 --> 00:00:06,600
+periódico local.
 
 6
-00:00:10,338 --> 00:00:12,075
-de transporte por participar una hora
+00:00:06,904 --> 00:00:09,504
+Ofrecían cuatro dólares más cincuenta centavos
 
 7
-00:00:12,088 --> 00:00:13,962
-en un estudio sobre la memoria
+00:00:09,504 --> 00:00:11,904
+de transporte por participar una hora
 
 8
-00:00:13,975 --> 00:00:15,538
-y el aprendizaje en la Universidad
+00:00:11,904 --> 00:00:13,504
+en un estudio sobre la memoria
 
 9
-00:00:15,550 --> 00:00:16,175
-de Yale
+00:00:13,504 --> 00:00:15,204
+y el aprendizaje en la Universidad
 
 10
-00:00:17,038 --> 00:00:19,988
-No buscaban estudiantes impresionables ni criminales
+00:00:15,204 --> 00:00:15,604
+de Yale.
 
 11
-00:00:20,850 --> 00:00:23,012
-Respondieron obreros oficinistas
+00:00:15,908 --> 00:00:18,708
+No buscaban estudiantes impresionables ni criminales.
 
 12
-00:00:23,250 --> 00:00:25,812
-maestros ingenieros y vendedores entre veinte
+00:00:19,012 --> 00:00:20,412
+Respondieron obreros,
 
 13
-00:00:25,825 --> 00:00:26,912
-y cincuenta años
+00:00:20,412 --> 00:00:21,512
+oficinistas,
 
 14
-00:00:27,775 --> 00:00:29,938
-Al llegar el participante conocía al
+00:00:21,512 --> 00:00:22,412
+maestros,
 
 15
-00:00:29,950 --> 00:00:30,812
-otro voluntario
+00:00:22,612 --> 00:00:24,512
+ingenieros y vendedores entre veinte y
 
 16
-00:00:31,075 --> 00:00:32,450
-un hombre amable de cuarenta y
+00:00:24,512 --> 00:00:25,412
+cincuenta años.
 
 17
-00:00:32,462 --> 00:00:33,938
-siete años llamado Wallace
+00:00:25,716 --> 00:00:26,216
+Al llegar,
 
 18
-00:00:34,188 --> 00:00:34,762
-contable
+00:00:26,400 --> 00:00:28,500
+el participante conocía al otro voluntario:
 
 19
-00:00:35,038 --> 00:00:36,788
-con aspecto tranquilo y un historial
+00:00:28,744 --> 00:00:30,351
+un contable amable de cuarenta y
 
 20
-00:00:36,800 --> 00:00:39,138
-médico que mencionaría más tarde problemas
+00:00:30,358 --> 00:00:31,844
+siete años llamado Wallace,
 
 21
-00:00:39,150 --> 00:00:40,200
-leves del corazón
+00:00:32,028 --> 00:00:33,528
+de aspecto tranquilo y con un
 
 22
-00:00:41,062 --> 00:00:42,888
-El sorteo para decidir quién sería
+00:00:33,528 --> 00:00:35,828
+historial médico que mencionaría más tarde:
 
 23
-00:00:42,900 --> 00:00:45,000
-maestro y quién alumno parecía limpio
+00:00:36,012 --> 00:00:37,412
+problemas leves del corazón.
 
 24
-00:00:45,862 --> 00:00:47,425
-En realidad estaba amañado
+00:00:37,716 --> 00:00:39,416
+El sorteo para decidir quién sería
 
 25
-00:00:47,725 --> 00:00:49,400
-ambos papeles decían maestro
+00:00:39,416 --> 00:00:41,716
+maestro y quién alumno parecía limpio.
 
 26
-00:00:50,262 --> 00:00:52,675
-El participante siempre terminaba sentado frente
+00:00:42,020 --> 00:00:43,620
+En realidad estaba amañado:
 
 27
-00:00:52,688 --> 00:00:53,575
-a los interruptores
+00:00:43,920 --> 00:00:45,620
+ambos papeles decían maestro.
 
 28
-00:00:53,862 --> 00:00:55,588
-el contable era un actor entrenado
+00:00:45,924 --> 00:00:48,324
+El participante siempre terminaba sentado frente
 
 29
-00:00:55,600 --> 00:00:56,350
-por Milgram
+00:00:48,324 --> 00:00:50,308
+a los interruptores y el contable
 
 30
-00:00:57,212 --> 00:00:58,450
-A Wallace lo ataban a una
+00:00:50,308 --> 00:00:52,108
+era un actor entrenado por Milgram.
 
 31
-00:00:58,462 --> 00:00:59,925
-silla en otra habitación con un
+00:00:52,412 --> 00:00:53,612
+A Wallace lo ataban a una
 
 32
-00:00:59,938 --> 00:01:01,188
-electrodo en la muñeca
+00:00:53,612 --> 00:00:55,112
+silla en otra habitación con un
 
 33
-00:01:02,050 --> 00:01:03,162
-Para darle realismo
+00:00:55,112 --> 00:00:56,212
+electrodo en la muñeca.
 
 34
-00:01:03,425 --> 00:01:05,650
-el participante recibía una descarga real
+00:00:56,516 --> 00:00:57,616
+Para darle realismo,
 
 35
-00:01:05,662 --> 00:01:07,088
-de cuarenta y cinco voltios en
+00:00:57,816 --> 00:00:59,816
+el participante recibía una descarga real
 
 36
-00:01:07,100 --> 00:01:08,012
-su propia mano
+00:00:59,816 --> 00:01:01,116
+de cuarenta y cinco voltios en
 
 37
-00:01:08,875 --> 00:01:10,925
-Era suficiente para doler y convencerle
+00:01:01,116 --> 00:01:01,916
+su propia mano.
 
 38
-00:01:10,938 --> 00:01:12,438
-de que el aparato funcionaba
+00:01:02,220 --> 00:01:04,620
+Era suficiente para doler y convencerle
 
 39
-00:01:13,300 --> 00:01:14,312
-Pero al otro lado de la
+00:01:04,620 --> 00:01:05,820
+de que el aparato funcionaba.
 
 40
-00:01:14,325 --> 00:01:15,962
-pared no había cables conectados a
+00:01:06,124 --> 00:01:07,124
+Pero al otro lado de la
 
 41
-00:01:15,962 --> 00:01:17,012
-ninguna corriente
+00:01:07,124 --> 00:01:08,874
+pared no había cables conectados a
 
 42
-00:01:17,875 --> 00:01:19,962
-Solo había un magnetófono con respuestas
+00:01:08,824 --> 00:01:09,824
+ninguna corriente.
 
 43
-00:01:19,975 --> 00:01:21,562
-grabadas que iban desde un quejido
+00:01:10,128 --> 00:01:11,928
+Solo había un magnetófono con respuestas
 
 44
-00:01:21,575 --> 00:01:22,662
-leve a los setenta y cinco
+00:01:11,928 --> 00:01:13,828
+grabadas que iban desde un quejido
 
 45
-00:01:22,675 --> 00:01:23,162
-voltios
+00:01:13,828 --> 00:01:15,028
+leve a los setenta y cinco
 
 46
-00:01:23,450 --> 00:01:25,125
-golpes desesperados en el muro a
+00:01:15,028 --> 00:01:17,228
+voltios y golpes desesperados en el
 
 47
-00:01:25,112 --> 00:01:25,962
-los trescientos
+00:01:17,228 --> 00:01:18,328
+muro a los trescientos,
 
 48
-00:01:26,225 --> 00:01:27,912
+00:01:18,512 --> 00:01:20,212
 hasta un silencio absoluto a partir
 
 49
-00:01:27,925 --> 00:01:29,225
-de los trescientos treinta
+00:01:20,212 --> 00:01:21,412
+de los trescientos treinta.

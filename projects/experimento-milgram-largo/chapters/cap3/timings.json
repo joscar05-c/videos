@@ -1,3104 +1,3113 @@
 {
-  "engine": "edge",
+  "engine": "gemini",
   "preset": "psico-es-narrador",
-  "voice": "es-ES-AlvaroNeural",
-  "rate": "+0%",
-  "pitch": "-2Hz",
-  "duration_sec": 87.84,
+  "voice": "Charon",
+  "rate": "gemini-natural",
+  "pitch": "gemini-natural",
+  "trim_pauses": true,
+  "duration_sec": 79.2,
   "word_count": 225,
-  "cue_count": 49,
+  "cue_count": 50,
   "words": [
     {
       "index": 0,
       "word": "Milgram",
-      "start_ms": 100,
-      "end_ms": 600
+      "start_ms": 0,
+      "end_ms": 500
     },
     {
       "index": 1,
       "word": "repitió",
-      "start_ms": 612,
-      "end_ms": 1050
+      "start_ms": 500,
+      "end_ms": 1000
     },
     {
       "index": 2,
       "word": "el",
-      "start_ms": 1062,
-      "end_ms": 1125
+      "start_ms": 1000,
+      "end_ms": 1050
     },
     {
       "index": 3,
       "word": "experimento",
-      "start_ms": 1138,
-      "end_ms": 1762
+      "start_ms": 1000,
+      "end_ms": 1700
     },
     {
       "index": 4,
       "word": "en",
-      "start_ms": 1775,
-      "end_ms": 1862
+      "start_ms": 1700,
+      "end_ms": 1800
     },
     {
       "index": 5,
       "word": "diecinueve",
-      "start_ms": 1875,
-      "end_ms": 2375
+      "start_ms": 1800,
+      "end_ms": 2700
     },
     {
       "index": 6,
       "word": "variaciones",
-      "start_ms": 2388,
-      "end_ms": 3038
+      "start_ms": 2700,
+      "end_ms": 3600
     },
     {
       "index": 7,
       "word": "con",
-      "start_ms": 3050,
-      "end_ms": 3225
+      "start_ms": 3700,
+      "end_ms": 3900
     },
     {
       "index": 8,
       "word": "más",
-      "start_ms": 3238,
-      "end_ms": 3400
+      "start_ms": 3900,
+      "end_ms": 4000
     },
     {
       "index": 9,
       "word": "de",
-      "start_ms": 3412,
-      "end_ms": 3488
+      "start_ms": 4000,
+      "end_ms": 4100
     },
     {
       "index": 10,
       "word": "setecientas",
-      "start_ms": 3500,
-      "end_ms": 4088
+      "start_ms": 4100,
+      "end_ms": 5000
     },
     {
       "index": 11,
-      "word": "personas",
-      "start_ms": 4100,
-      "end_ms": 4812
+      "word": "personas.",
+      "start_ms": 5000,
+      "end_ms": 5400
     },
     {
       "index": 12,
       "word": "Y",
-      "start_ms": 5675,
-      "end_ms": 5850
+      "start_ms": 5704,
+      "end_ms": 5804
     },
     {
       "index": 13,
       "word": "lo",
-      "start_ms": 5862,
-      "end_ms": 5975
+      "start_ms": 5804,
+      "end_ms": 5904
     },
     {
       "index": 14,
       "word": "que",
-      "start_ms": 5988,
-      "end_ms": 6088
+      "start_ms": 5904,
+      "end_ms": 6004
     },
     {
       "index": 15,
       "word": "encontró",
-      "start_ms": 6100,
-      "end_ms": 6500
+      "start_ms": 6004,
+      "end_ms": 6504
     },
     {
       "index": 16,
       "word": "desmonta",
-      "start_ms": 6512,
-      "end_ms": 7012
+      "start_ms": 6604,
+      "end_ms": 7104
     },
     {
       "index": 17,
       "word": "la",
-      "start_ms": 7025,
-      "end_ms": 7112
+      "start_ms": 7104,
+      "end_ms": 7204
     },
     {
       "index": 18,
       "word": "idea",
-      "start_ms": 7125,
-      "end_ms": 7400
+      "start_ms": 7204,
+      "end_ms": 7504
     },
     {
       "index": 19,
       "word": "cómoda",
-      "start_ms": 7412,
-      "end_ms": 7762
+      "start_ms": 7504,
+      "end_ms": 7904
     },
     {
       "index": 20,
       "word": "de",
-      "start_ms": 7775,
-      "end_ms": 7875
+      "start_ms": 7904,
+      "end_ms": 8004
     },
     {
       "index": 21,
       "word": "que",
-      "start_ms": 7888,
-      "end_ms": 8012
+      "start_ms": 8004,
+      "end_ms": 8204
     },
     {
       "index": 22,
       "word": "solo",
-      "start_ms": 8025,
-      "end_ms": 8275
+      "start_ms": 8204,
+      "end_ms": 8504
     },
     {
       "index": 23,
       "word": "obedecen",
-      "start_ms": 8288,
-      "end_ms": 8750
+      "start_ms": 8504,
+      "end_ms": 9104
     },
     {
       "index": 24,
       "word": "las",
-      "start_ms": 8762,
-      "end_ms": 8912
+      "start_ms": 9104,
+      "end_ms": 9204
     },
     {
       "index": 25,
       "word": "personas",
-      "start_ms": 8925,
-      "end_ms": 9375
+      "start_ms": 9204,
+      "end_ms": 9704
     },
     {
       "index": 26,
-      "word": "crueles",
-      "start_ms": 9388,
-      "end_ms": 10025
+      "word": "crueles.",
+      "start_ms": 9704,
+      "end_ms": 10204
     },
     {
       "index": 27,
       "word": "Cuatro",
-      "start_ms": 10888,
-      "end_ms": 11275
+      "start_ms": 10508,
+      "end_ms": 10808
     },
     {
       "index": 28,
       "word": "mecanismos",
-      "start_ms": 11288,
-      "end_ms": 11900
+      "start_ms": 10808,
+      "end_ms": 11408
     },
     {
       "index": 29,
       "word": "explican",
-      "start_ms": 11912,
-      "end_ms": 12388
+      "start_ms": 11408,
+      "end_ms": 11908
     },
     {
       "index": 30,
       "word": "lo",
-      "start_ms": 12400,
-      "end_ms": 12500
+      "start_ms": 11908,
+      "end_ms": 12008
     },
     {
       "index": 31,
-      "word": "ocurrido",
-      "start_ms": 12512,
-      "end_ms": 13062
+      "word": "ocurrido:",
+      "start_ms": 12008,
+      "end_ms": 12608
     },
     {
       "index": 32,
-      "word": "Primero",
-      "start_ms": 13338,
-      "end_ms": 13812
+      "word": "Primero,",
+      "start_ms": 12912,
+      "end_ms": 13312
     },
     {
       "index": 33,
       "word": "el",
-      "start_ms": 14012,
-      "end_ms": 14138
+      "start_ms": 13412,
+      "end_ms": 13612
     },
     {
       "index": 34,
       "word": "Estado",
-      "start_ms": 14150,
-      "end_ms": 14488
+      "start_ms": 13612,
+      "end_ms": 14112
     },
     {
       "index": 35,
-      "word": "Agéntico",
-      "start_ms": 14500,
-      "end_ms": 15112
+      "word": "Agéntico:",
+      "start_ms": 14112,
+      "end_ms": 14812
     },
     {
       "index": 36,
       "word": "en",
-      "start_ms": 15362,
-      "end_ms": 15575
+      "start_ms": 15116,
+      "end_ms": 15216
     },
     {
       "index": 37,
       "word": "lugar",
-      "start_ms": 15588,
-      "end_ms": 15862
+      "start_ms": 15216,
+      "end_ms": 15416
     },
     {
       "index": 38,
       "word": "de",
-      "start_ms": 15875,
-      "end_ms": 15962
+      "start_ms": 15416,
+      "end_ms": 15516
     },
     {
       "index": 39,
       "word": "sentirse",
-      "start_ms": 15975,
-      "end_ms": 16462
+      "start_ms": 15516,
+      "end_ms": 16216
     },
     {
       "index": 40,
       "word": "autor",
-      "start_ms": 16475,
-      "end_ms": 16750
+      "start_ms": 16216,
+      "end_ms": 16516
     },
     {
       "index": 41,
       "word": "moral",
-      "start_ms": 16762,
-      "end_ms": 17038
+      "start_ms": 16516,
+      "end_ms": 16916
     },
     {
       "index": 42,
       "word": "de",
-      "start_ms": 17050,
-      "end_ms": 17138
+      "start_ms": 16916,
+      "end_ms": 17016
     },
     {
       "index": 43,
       "word": "sus",
-      "start_ms": 17150,
-      "end_ms": 17338
+      "start_ms": 17016,
+      "end_ms": 17216
     },
     {
       "index": 44,
-      "word": "actos",
-      "start_ms": 17350,
-      "end_ms": 17800
+      "word": "actos,",
+      "start_ms": 17216,
+      "end_ms": 17816
     },
     {
       "index": 45,
       "word": "el",
-      "start_ms": 18088,
-      "end_ms": 18300
+      "start_ms": 17916,
+      "end_ms": 18016
     },
     {
       "index": 46,
       "word": "sujeto",
-      "start_ms": 18312,
-      "end_ms": 18688
+      "start_ms": 18016,
+      "end_ms": 18316
     },
     {
       "index": 47,
       "word": "transfiere",
-      "start_ms": 18700,
-      "end_ms": 19200
+      "start_ms": 18316,
+      "end_ms": 18916
     },
     {
       "index": 48,
       "word": "la",
-      "start_ms": 19212,
-      "end_ms": 19300
+      "start_ms": 18916,
+      "end_ms": 19016
     },
     {
       "index": 49,
       "word": "responsabilidad",
-      "start_ms": 19312,
-      "end_ms": 20125
+      "start_ms": 19016,
+      "end_ms": 19916
     },
     {
       "index": 50,
       "word": "hacia",
-      "start_ms": 20138,
-      "end_ms": 20400
+      "start_ms": 19916,
+      "end_ms": 20216
     },
     {
       "index": 51,
       "word": "quien",
-      "start_ms": 20412,
-      "end_ms": 20600
+      "start_ms": 20216,
+      "end_ms": 20516
     },
     {
       "index": 52,
       "word": "dirige",
-      "start_ms": 20612,
-      "end_ms": 20925
+      "start_ms": 20516,
+      "end_ms": 20916
     },
     {
       "index": 53,
       "word": "el",
-      "start_ms": 20938,
-      "end_ms": 21012
+      "start_ms": 20916,
+      "end_ms": 21016
     },
     {
       "index": 54,
-      "word": "cuarto",
-      "start_ms": 21025,
-      "end_ms": 21600
+      "word": "cuarto.",
+      "start_ms": 21016,
+      "end_ms": 21416
     },
     {
       "index": 55,
       "word": "Yo",
-      "start_ms": 22462,
-      "end_ms": 22725
+      "start_ms": 21720,
+      "end_ms": 21820
     },
     {
       "index": 56,
       "word": "solo",
-      "start_ms": 22738,
-      "end_ms": 22975
+      "start_ms": 21820,
+      "end_ms": 22020
     },
     {
       "index": 57,
       "word": "cumplo",
-      "start_ms": 22988,
-      "end_ms": 23312
+      "start_ms": 22020,
+      "end_ms": 22320
     },
     {
       "index": 58,
       "word": "con",
-      "start_ms": 23325,
-      "end_ms": 23475
+      "start_ms": 22320,
+      "end_ms": 22420
     },
     {
       "index": 59,
       "word": "mi",
-      "start_ms": 23488,
-      "end_ms": 23588
+      "start_ms": 22420,
+      "end_ms": 22520
     },
     {
       "index": 60,
-      "word": "parte",
-      "start_ms": 23600,
-      "end_ms": 24038
+      "word": "parte,",
+      "start_ms": 22520,
+      "end_ms": 23020
     },
     {
       "index": 61,
       "word": "pensaban",
-      "start_ms": 24275,
-      "end_ms": 24738
+      "start_ms": 23204,
+      "end_ms": 23704
     },
     {
       "index": 62,
       "word": "cuando",
-      "start_ms": 24750,
-      "end_ms": 24988
+      "start_ms": 23704,
+      "end_ms": 24004
     },
     {
       "index": 63,
       "word": "el",
-      "start_ms": 25000,
-      "end_ms": 25050
+      "start_ms": 24004,
+      "end_ms": 24054
     },
     {
       "index": 64,
       "word": "investigador",
-      "start_ms": 25062,
-      "end_ms": 25638
+      "start_ms": 24004,
+      "end_ms": 24604
     },
     {
       "index": 65,
-      "word": "aseguraba",
-      "start_ms": 25650,
-      "end_ms": 26262
+      "word": "aseguraba:",
+      "start_ms": 24604,
+      "end_ms": 25304
     },
     {
       "index": 66,
       "word": "yo",
-      "start_ms": 26525,
-      "end_ms": 26662
+      "start_ms": 25404,
+      "end_ms": 25604
     },
     {
       "index": 67,
       "word": "asumo",
-      "start_ms": 26675,
-      "end_ms": 27025
+      "start_ms": 25604,
+      "end_ms": 26004
     },
     {
       "index": 68,
       "word": "toda",
-      "start_ms": 27038,
-      "end_ms": 27250
+      "start_ms": 26004,
+      "end_ms": 26404
     },
     {
       "index": 69,
       "word": "la",
-      "start_ms": 27262,
-      "end_ms": 27338
+      "start_ms": 26404,
+      "end_ms": 26504
     },
     {
       "index": 70,
-      "word": "responsabilidad",
-      "start_ms": 27350,
-      "end_ms": 28225
+      "word": "responsabilidad.",
+      "start_ms": 26504,
+      "end_ms": 27404
     },
     {
       "index": 71,
-      "word": "Segundo",
-      "start_ms": 29088,
-      "end_ms": 29750
+      "word": "Segundo,",
+      "start_ms": 27708,
+      "end_ms": 28208
     },
     {
       "index": 72,
       "word": "el",
-      "start_ms": 29975,
-      "end_ms": 30088
+      "start_ms": 28308,
+      "end_ms": 28408
     },
     {
       "index": 73,
       "word": "Compromiso",
-      "start_ms": 30100,
-      "end_ms": 30650
+      "start_ms": 28408,
+      "end_ms": 28908
     },
     {
       "index": 74,
       "word": "Escalonado",
-      "start_ms": 30662,
-      "end_ms": 31262
+      "start_ms": 28908,
+      "end_ms": 29608
     },
     {
       "index": 75,
       "word": "o",
-      "start_ms": 31275,
-      "end_ms": 31362
+      "start_ms": 29608,
+      "end_ms": 29708
     },
     {
       "index": 76,
       "word": "pie",
-      "start_ms": 31375,
-      "end_ms": 31562
+      "start_ms": 29708,
+      "end_ms": 30008
     },
     {
       "index": 77,
       "word": "en",
-      "start_ms": 31575,
-      "end_ms": 31638
+      "start_ms": 30008,
+      "end_ms": 30058
     },
     {
       "index": 78,
       "word": "la",
-      "start_ms": 31650,
-      "end_ms": 31750
+      "start_ms": 30008,
+      "end_ms": 30108
     },
     {
       "index": 79,
-      "word": "puerta",
-      "start_ms": 31762,
-      "end_ms": 32175
+      "word": "puerta:",
+      "start_ms": 30108,
+      "end_ms": 30508
     },
     {
       "index": 80,
       "word": "si",
-      "start_ms": 32438,
-      "end_ms": 32562
+      "start_ms": 30812,
+      "end_ms": 30912
     },
     {
       "index": 81,
       "word": "ya",
-      "start_ms": 32575,
-      "end_ms": 32700
+      "start_ms": 30912,
+      "end_ms": 31012
     },
     {
       "index": 82,
       "word": "aceptaste",
-      "start_ms": 32712,
-      "end_ms": 33250
+      "start_ms": 31012,
+      "end_ms": 31512
     },
     {
       "index": 83,
       "word": "dar",
-      "start_ms": 33262,
-      "end_ms": 33462
+      "start_ms": 31512,
+      "end_ms": 31712
     },
     {
       "index": 84,
       "word": "ciento",
-      "start_ms": 33475,
-      "end_ms": 33762
+      "start_ms": 31712,
+      "end_ms": 31986
     },
     {
       "index": 85,
       "word": "veinte",
-      "start_ms": 33775,
-      "end_ms": 34075
+      "start_ms": 31996,
+      "end_ms": 32270
     },
     {
       "index": 86,
       "word": "voltios",
-      "start_ms": 34088,
-      "end_ms": 34512
+      "start_ms": 32280,
+      "end_ms": 32612
     },
     {
       "index": 87,
       "word": "hace",
-      "start_ms": 34525,
-      "end_ms": 34725
+      "start_ms": 32712,
+      "end_ms": 32912
     },
     {
       "index": 88,
       "word": "dos",
-      "start_ms": 34738,
-      "end_ms": 34912
+      "start_ms": 32912,
+      "end_ms": 33012
     },
     {
       "index": 89,
-      "word": "minutos",
-      "start_ms": 34925,
-      "end_ms": 35450
+      "word": "minutos,",
+      "start_ms": 33012,
+      "end_ms": 33712
     },
     {
       "index": 90,
       "word": "detenerte",
-      "start_ms": 35775,
-      "end_ms": 36375
+      "start_ms": 33912,
+      "end_ms": 34412
     },
     {
       "index": 91,
       "word": "en",
-      "start_ms": 36388,
-      "end_ms": 36512
+      "start_ms": 34412,
+      "end_ms": 34512
     },
     {
       "index": 92,
       "word": "ciento",
-      "start_ms": 36525,
-      "end_ms": 36838
+      "start_ms": 34512,
+      "end_ms": 34849
     },
     {
       "index": 93,
       "word": "treinta",
-      "start_ms": 36850,
-      "end_ms": 37150
+      "start_ms": 34859,
+      "end_ms": 35255
     },
     {
       "index": 94,
       "word": "y",
-      "start_ms": 37162,
-      "end_ms": 37212
+      "start_ms": 35265,
+      "end_ms": 35315
     },
     {
       "index": 95,
       "word": "cinco",
-      "start_ms": 37225,
-      "end_ms": 37562
+      "start_ms": 35323,
+      "end_ms": 35612
     },
     {
       "index": 96,
       "word": "te",
-      "start_ms": 37575,
-      "end_ms": 37675
+      "start_ms": 35612,
+      "end_ms": 35712
     },
     {
       "index": 97,
       "word": "obliga",
-      "start_ms": 37688,
-      "end_ms": 38012
+      "start_ms": 35712,
+      "end_ms": 36112
     },
     {
       "index": 98,
       "word": "a",
-      "start_ms": 38025,
-      "end_ms": 38075
+      "start_ms": 36112,
+      "end_ms": 36162
     },
     {
       "index": 99,
       "word": "admitir",
-      "start_ms": 38075,
-      "end_ms": 38525
+      "start_ms": 36112,
+      "end_ms": 36612
     },
     {
       "index": 100,
       "word": "que",
-      "start_ms": 38538,
-      "end_ms": 38650
+      "start_ms": 36612,
+      "end_ms": 36712
     },
     {
       "index": 101,
       "word": "lo",
-      "start_ms": 38662,
-      "end_ms": 38762
+      "start_ms": 36712,
+      "end_ms": 36812
     },
     {
       "index": 102,
       "word": "que",
-      "start_ms": 38775,
-      "end_ms": 38875
+      "start_ms": 36812,
+      "end_ms": 36912
     },
     {
       "index": 103,
       "word": "hiciste",
-      "start_ms": 38888,
-      "end_ms": 39238
+      "start_ms": 36912,
+      "end_ms": 37312
     },
     {
       "index": 104,
       "word": "antes",
-      "start_ms": 39250,
-      "end_ms": 39538
+      "start_ms": 37312,
+      "end_ms": 37712
     },
     {
       "index": 105,
       "word": "ya",
-      "start_ms": 39550,
-      "end_ms": 39675
+      "start_ms": 37712,
+      "end_ms": 37812
     },
     {
       "index": 106,
       "word": "estuvo",
-      "start_ms": 39688,
-      "end_ms": 39988
+      "start_ms": 37812,
+      "end_ms": 38112
     },
     {
       "index": 107,
-      "word": "mal",
-      "start_ms": 40000,
-      "end_ms": 40450
+      "word": "mal.",
+      "start_ms": 38112,
+      "end_ms": 38312
     },
     {
       "index": 108,
       "word": "Para",
-      "start_ms": 41312,
-      "end_ms": 41575
+      "start_ms": 38616,
+      "end_ms": 38716
     },
     {
       "index": 109,
       "word": "evitar",
-      "start_ms": 41588,
-      "end_ms": 41925
+      "start_ms": 38716,
+      "end_ms": 39016
     },
     {
       "index": 110,
       "word": "esa",
-      "start_ms": 41938,
-      "end_ms": 42112
+      "start_ms": 39016,
+      "end_ms": 39216
     },
     {
       "index": 111,
       "word": "disonancia",
-      "start_ms": 42125,
-      "end_ms": 42662
+      "start_ms": 39216,
+      "end_ms": 39716
     },
     {
       "index": 112,
-      "word": "cognitiva",
-      "start_ms": 42675,
-      "end_ms": 43325
+      "word": "cognitiva,",
+      "start_ms": 39716,
+      "end_ms": 40516
     },
     {
       "index": 113,
       "word": "el",
-      "start_ms": 43588,
-      "end_ms": 43725
+      "start_ms": 40616,
+      "end_ms": 40716
     },
     {
       "index": 114,
       "word": "cerebro",
-      "start_ms": 43738,
-      "end_ms": 44088
+      "start_ms": 40716,
+      "end_ms": 41116
     },
     {
       "index": 115,
       "word": "justifica",
-      "start_ms": 44100,
-      "end_ms": 44688
+      "start_ms": 41116,
+      "end_ms": 41716
     },
     {
       "index": 116,
       "word": "el",
-      "start_ms": 44700,
-      "end_ms": 44788
+      "start_ms": 41716,
+      "end_ms": 41816
     },
     {
       "index": 117,
       "word": "siguiente",
-      "start_ms": 44800,
-      "end_ms": 45200
+      "start_ms": 41816,
+      "end_ms": 42216
     },
     {
       "index": 118,
-      "word": "paso",
-      "start_ms": 45212,
-      "end_ms": 45700
+      "word": "paso.",
+      "start_ms": 42216,
+      "end_ms": 42516
     },
     {
       "index": 119,
-      "word": "Tercero",
-      "start_ms": 46562,
-      "end_ms": 47125
+      "word": "Tercero,",
+      "start_ms": 42820,
+      "end_ms": 43320
     },
     {
       "index": 120,
       "word": "Autoridad",
-      "start_ms": 47362,
-      "end_ms": 47875
+      "start_ms": 43420,
+      "end_ms": 44020
     },
     {
       "index": 121,
-      "word": "Institucional",
-      "start_ms": 47888,
-      "end_ms": 48625
+      "word": "Institucional:",
+      "start_ms": 44020,
+      "end_ms": 44920
     },
     {
       "index": 122,
       "word": "cuando",
-      "start_ms": 48862,
-      "end_ms": 49212
+      "start_ms": 45304,
+      "end_ms": 45504
     },
     {
       "index": 123,
       "word": "Milgram",
-      "start_ms": 49225,
-      "end_ms": 49575
+      "start_ms": 45504,
+      "end_ms": 45904
     },
     {
       "index": 124,
       "word": "sacó",
-      "start_ms": 49588,
-      "end_ms": 49888
+      "start_ms": 45904,
+      "end_ms": 46104
     },
     {
       "index": 125,
       "word": "el",
-      "start_ms": 49900,
-      "end_ms": 49962
+      "start_ms": 46104,
+      "end_ms": 46204
     },
     {
       "index": 126,
       "word": "estudio",
-      "start_ms": 49975,
-      "end_ms": 50338
+      "start_ms": 46204,
+      "end_ms": 46604
     },
     {
       "index": 127,
       "word": "de",
-      "start_ms": 50350,
-      "end_ms": 50425
+      "start_ms": 46604,
+      "end_ms": 46704
     },
     {
       "index": 128,
       "word": "la",
-      "start_ms": 50438,
-      "end_ms": 50525
+      "start_ms": 46704,
+      "end_ms": 46804
     },
     {
       "index": 129,
       "word": "prestigiosa",
-      "start_ms": 50538,
-      "end_ms": 51125
+      "start_ms": 46804,
+      "end_ms": 47304
     },
     {
       "index": 130,
       "word": "Universidad",
-      "start_ms": 51138,
-      "end_ms": 51712
+      "start_ms": 47304,
+      "end_ms": 47904
     },
     {
       "index": 131,
       "word": "de",
-      "start_ms": 51725,
-      "end_ms": 51825
+      "start_ms": 47904,
+      "end_ms": 48004
     },
     {
       "index": 132,
       "word": "Yale",
-      "start_ms": 51838,
-      "end_ms": 52150
+      "start_ms": 48004,
+      "end_ms": 48404
     },
     {
       "index": 133,
       "word": "y",
-      "start_ms": 52162,
-      "end_ms": 52212
+      "start_ms": 48504,
+      "end_ms": 48554
     },
     {
       "index": 134,
       "word": "lo",
-      "start_ms": 52212,
-      "end_ms": 52312
+      "start_ms": 48504,
+      "end_ms": 48604
     },
     {
       "index": 135,
       "word": "trasladó",
-      "start_ms": 52325,
-      "end_ms": 52762
+      "start_ms": 48604,
+      "end_ms": 49104
     },
     {
       "index": 136,
       "word": "a",
-      "start_ms": 52775,
-      "end_ms": 52825
+      "start_ms": 49104,
+      "end_ms": 49154
     },
     {
       "index": 137,
       "word": "una",
-      "start_ms": 52825,
-      "end_ms": 53000
+      "start_ms": 49104,
+      "end_ms": 49304
     },
     {
       "index": 138,
       "word": "oficina",
-      "start_ms": 53012,
-      "end_ms": 53450
+      "start_ms": 49304,
+      "end_ms": 49704
     },
     {
       "index": 139,
       "word": "anodina",
-      "start_ms": 53462,
-      "end_ms": 53875
+      "start_ms": 49704,
+      "end_ms": 50304
     },
     {
       "index": 140,
       "word": "en",
-      "start_ms": 53888,
-      "end_ms": 54200
+      "start_ms": 50304,
+      "end_ms": 50404
     },
     {
       "index": 141,
       "word": "Bridgeport",
-      "start_ms": 54362,
-      "end_ms": 54938
+      "start_ms": 50404,
+      "end_ms": 51204
     },
     {
       "index": 142,
       "word": "bajo",
-      "start_ms": 54950,
-      "end_ms": 55212
+      "start_ms": 51304,
+      "end_ms": 51504
     },
     {
       "index": 143,
       "word": "una",
-      "start_ms": 55225,
-      "end_ms": 55375
+      "start_ms": 51504,
+      "end_ms": 51704
     },
     {
       "index": 144,
       "word": "supuesta",
-      "start_ms": 55388,
-      "end_ms": 55850
+      "start_ms": 51704,
+      "end_ms": 52204
     },
     {
       "index": 145,
       "word": "firma",
-      "start_ms": 55862,
-      "end_ms": 56175
+      "start_ms": 52204,
+      "end_ms": 52404
     },
     {
       "index": 146,
-      "word": "privada",
-      "start_ms": 56188,
-      "end_ms": 56638
+      "word": "privada,",
+      "start_ms": 52404,
+      "end_ms": 53004
     },
     {
       "index": 147,
       "word": "la",
-      "start_ms": 56962,
-      "end_ms": 57225
+      "start_ms": 53188,
+      "end_ms": 53288
     },
     {
       "index": 148,
       "word": "obediencia",
-      "start_ms": 57238,
-      "end_ms": 57762
+      "start_ms": 53288,
+      "end_ms": 53788
     },
     {
       "index": 149,
       "word": "total",
-      "start_ms": 57775,
-      "end_ms": 58112
+      "start_ms": 53788,
+      "end_ms": 53988
     },
     {
       "index": 150,
       "word": "cayó",
-      "start_ms": 58125,
-      "end_ms": 58362
+      "start_ms": 53988,
+      "end_ms": 54288
     },
     {
       "index": 151,
       "word": "del",
-      "start_ms": 58375,
-      "end_ms": 58512
+      "start_ms": 54288,
+      "end_ms": 54488
     },
     {
       "index": 152,
       "word": "sesenta",
-      "start_ms": 58525,
-      "end_ms": 58912
+      "start_ms": 54488,
+      "end_ms": 55016
     },
     {
       "index": 153,
       "word": "y",
-      "start_ms": 58925,
-      "end_ms": 58975
+      "start_ms": 55026,
+      "end_ms": 55093
     },
     {
       "index": 154,
       "word": "cinco",
-      "start_ms": 58988,
-      "end_ms": 59300
+      "start_ms": 55103,
+      "end_ms": 55488
     },
     {
       "index": 155,
       "word": "al",
-      "start_ms": 59312,
-      "end_ms": 59400
+      "start_ms": 55488,
+      "end_ms": 55588
     },
     {
       "index": 156,
       "word": "cuarenta",
-      "start_ms": 59412,
-      "end_ms": 59762
+      "start_ms": 55588,
+      "end_ms": 55966
     },
     {
       "index": 157,
       "word": "y",
-      "start_ms": 59775,
-      "end_ms": 59838
+      "start_ms": 55976,
+      "end_ms": 56026
     },
     {
       "index": 158,
       "word": "siete",
-      "start_ms": 59850,
-      "end_ms": 60150
+      "start_ms": 56024,
+      "end_ms": 56257
     },
     {
       "index": 159,
       "word": "coma",
-      "start_ms": 60162,
-      "end_ms": 60412
+      "start_ms": 56267,
+      "end_ms": 56451
     },
     {
       "index": 160,
       "word": "cinco",
-      "start_ms": 60425,
-      "end_ms": 60750
+      "start_ms": 56461,
+      "end_ms": 56693
     },
     {
       "index": 161,
       "word": "por",
-      "start_ms": 60762,
-      "end_ms": 60938
+      "start_ms": 56703,
+      "end_ms": 56839
     },
     {
       "index": 162,
-      "word": "ciento",
-      "start_ms": 60950,
-      "end_ms": 61512
+      "word": "ciento.",
+      "start_ms": 56849,
+      "end_ms": 57188
     },
     {
       "index": 163,
       "word": "El",
-      "start_ms": 62400,
-      "end_ms": 62550
+      "start_ms": 57492,
+      "end_ms": 57592
     },
     {
       "index": 164,
       "word": "edificio",
-      "start_ms": 62562,
-      "end_ms": 63100
+      "start_ms": 57592,
+      "end_ms": 58192
     },
     {
       "index": 165,
       "word": "y",
-      "start_ms": 63112,
-      "end_ms": 63162
+      "start_ms": 58192,
+      "end_ms": 58292
     },
     {
       "index": 166,
       "word": "la",
-      "start_ms": 63162,
-      "end_ms": 63250
+      "start_ms": 58292,
+      "end_ms": 58392
     },
     {
       "index": 167,
       "word": "bata",
-      "start_ms": 63262,
-      "end_ms": 63538
+      "start_ms": 58392,
+      "end_ms": 58792
     },
     {
       "index": 168,
       "word": "daban",
-      "start_ms": 63550,
-      "end_ms": 63862
+      "start_ms": 58892,
+      "end_ms": 59192
     },
     {
       "index": 169,
       "word": "permiso",
-      "start_ms": 63875,
-      "end_ms": 64275
+      "start_ms": 59192,
+      "end_ms": 59592
     },
     {
       "index": 170,
-      "word": "moral",
-      "start_ms": 64288,
-      "end_ms": 64838
+      "word": "moral.",
+      "start_ms": 59592,
+      "end_ms": 59892
     },
     {
       "index": 171,
-      "word": "Cuarto",
-      "start_ms": 65700,
-      "end_ms": 66225
+      "word": "Cuarto,",
+      "start_ms": 60196,
+      "end_ms": 60596
     },
     {
       "index": 172,
       "word": "Distancia",
-      "start_ms": 66450,
-      "end_ms": 66938
+      "start_ms": 60696,
+      "end_ms": 61196
     },
     {
       "index": 173,
       "word": "Psicológica",
-      "start_ms": 66950,
-      "end_ms": 67612
+      "start_ms": 61196,
+      "end_ms": 61696
     },
     {
       "index": 174,
       "word": "y",
-      "start_ms": 67625,
-      "end_ms": 67688
+      "start_ms": 61696,
+      "end_ms": 61796
     },
     {
       "index": 175,
-      "word": "Proximidad",
-      "start_ms": 67700,
-      "end_ms": 68312
+      "word": "Proximidad:",
+      "start_ms": 61796,
+      "end_ms": 62396
     },
     {
       "index": 176,
       "word": "cuando",
-      "start_ms": 68575,
-      "end_ms": 68912
+      "start_ms": 62700,
+      "end_ms": 62900
     },
     {
       "index": 177,
       "word": "el",
-      "start_ms": 68925,
-      "end_ms": 68975
+      "start_ms": 62900,
+      "end_ms": 63000
     },
     {
       "index": 178,
       "word": "maestro",
-      "start_ms": 68988,
-      "end_ms": 69362
+      "start_ms": 63000,
+      "end_ms": 63300
     },
     {
       "index": 179,
       "word": "debía",
-      "start_ms": 69375,
-      "end_ms": 69688
+      "start_ms": 63300,
+      "end_ms": 63600
     },
     {
       "index": 180,
       "word": "forzar",
-      "start_ms": 69700,
-      "end_ms": 70100
+      "start_ms": 63600,
+      "end_ms": 64200
     },
     {
       "index": 181,
       "word": "físicamente",
-      "start_ms": 70112,
-      "end_ms": 70800
+      "start_ms": 64200,
+      "end_ms": 64900
     },
     {
       "index": 182,
       "word": "la",
-      "start_ms": 70812,
-      "end_ms": 70912
+      "start_ms": 64900,
+      "end_ms": 65000
     },
     {
       "index": 183,
       "word": "mano",
-      "start_ms": 70925,
-      "end_ms": 71150
+      "start_ms": 65000,
+      "end_ms": 65200
     },
     {
       "index": 184,
       "word": "del",
-      "start_ms": 71162,
-      "end_ms": 71288
+      "start_ms": 65200,
+      "end_ms": 65300
     },
     {
       "index": 185,
       "word": "alumno",
-      "start_ms": 71300,
-      "end_ms": 71662
+      "start_ms": 65300,
+      "end_ms": 65700
     },
     {
       "index": 186,
       "word": "sobre",
-      "start_ms": 71675,
-      "end_ms": 71912
+      "start_ms": 65700,
+      "end_ms": 65900
     },
     {
       "index": 187,
       "word": "una",
-      "start_ms": 71925,
-      "end_ms": 72100
+      "start_ms": 65900,
+      "end_ms": 66200
     },
     {
       "index": 188,
       "word": "placa",
-      "start_ms": 72112,
-      "end_ms": 72412
+      "start_ms": 66200,
+      "end_ms": 66500
     },
     {
       "index": 189,
-      "word": "eléctrica",
-      "start_ms": 72425,
-      "end_ms": 72988
+      "word": "eléctrica,",
+      "start_ms": 66500,
+      "end_ms": 67100
     },
     {
       "index": 190,
       "word": "la",
-      "start_ms": 73262,
-      "end_ms": 73512
+      "start_ms": 67200,
+      "end_ms": 67250
     },
     {
       "index": 191,
       "word": "obediencia",
-      "start_ms": 73525,
-      "end_ms": 74075
+      "start_ms": 67200,
+      "end_ms": 67800
     },
     {
       "index": 192,
       "word": "cayó",
-      "start_ms": 74088,
-      "end_ms": 74350
+      "start_ms": 67800,
+      "end_ms": 68000
     },
     {
       "index": 193,
       "word": "al",
-      "start_ms": 74362,
-      "end_ms": 74462
+      "start_ms": 68000,
+      "end_ms": 68100
     },
     {
       "index": 194,
       "word": "treinta",
-      "start_ms": 74475,
-      "end_ms": 74800
+      "start_ms": 68100,
+      "end_ms": 68419
     },
     {
       "index": 195,
       "word": "por",
-      "start_ms": 74812,
-      "end_ms": 74988
+      "start_ms": 68429,
+      "end_ms": 68561
     },
     {
       "index": 196,
-      "word": "ciento",
-      "start_ms": 75000,
-      "end_ms": 75562
+      "word": "ciento.",
+      "start_ms": 68571,
+      "end_ms": 68900
     },
     {
       "index": 197,
       "word": "Y",
-      "start_ms": 76425,
-      "end_ms": 76600
+      "start_ms": 69204,
+      "end_ms": 69304
     },
     {
       "index": 198,
       "word": "cuando",
-      "start_ms": 76612,
-      "end_ms": 76900
+      "start_ms": 69304,
+      "end_ms": 69504
     },
     {
       "index": 199,
       "word": "dos",
-      "start_ms": 76912,
-      "end_ms": 77100
+      "start_ms": 69504,
+      "end_ms": 69704
     },
     {
       "index": 200,
       "word": "compañeros",
-      "start_ms": 77112,
-      "end_ms": 77650
+      "start_ms": 69704,
+      "end_ms": 70204
     },
     {
       "index": 201,
       "word": "cómplices",
-      "start_ms": 77662,
-      "end_ms": 78175
+      "start_ms": 70204,
+      "end_ms": 70804
     },
     {
       "index": 202,
       "word": "se",
-      "start_ms": 78188,
-      "end_ms": 78288
+      "start_ms": 70804,
+      "end_ms": 70904
     },
     {
       "index": 203,
       "word": "negaban",
-      "start_ms": 78300,
-      "end_ms": 78662
+      "start_ms": 70904,
+      "end_ms": 71304
     },
     {
       "index": 204,
       "word": "a",
-      "start_ms": 78675,
-      "end_ms": 78725
+      "start_ms": 71304,
+      "end_ms": 71404
     },
     {
       "index": 205,
       "word": "continuar",
-      "start_ms": 78725,
-      "end_ms": 79225
+      "start_ms": 71404,
+      "end_ms": 71804
     },
     {
       "index": 206,
       "word": "delante",
-      "start_ms": 79238,
-      "end_ms": 79600
+      "start_ms": 71804,
+      "end_ms": 72204
     },
     {
       "index": 207,
       "word": "del",
-      "start_ms": 79612,
-      "end_ms": 79750
+      "start_ms": 72204,
+      "end_ms": 72404
     },
     {
       "index": 208,
-      "word": "participante",
-      "start_ms": 79762,
-      "end_ms": 80512
+      "word": "participante,",
+      "start_ms": 72404,
+      "end_ms": 73204
     },
     {
       "index": 209,
       "word": "el",
-      "start_ms": 80825,
-      "end_ms": 81050
+      "start_ms": 73404,
+      "end_ms": 73604
     },
     {
       "index": 210,
       "word": "noventa",
-      "start_ms": 81062,
-      "end_ms": 81475
+      "start_ms": 73604,
+      "end_ms": 73988
     },
     {
       "index": 211,
       "word": "por",
-      "start_ms": 81488,
-      "end_ms": 81675
+      "start_ms": 73998,
+      "end_ms": 74156
     },
     {
       "index": 212,
       "word": "ciento",
-      "start_ms": 81688,
-      "end_ms": 82012
+      "start_ms": 74166,
+      "end_ms": 74504
     },
     {
       "index": 213,
       "word": "también",
-      "start_ms": 82025,
-      "end_ms": 82400
+      "start_ms": 74504,
+      "end_ms": 74904
     },
     {
       "index": 214,
       "word": "se",
-      "start_ms": 82412,
-      "end_ms": 82525
+      "start_ms": 74904,
+      "end_ms": 75104
     },
     {
       "index": 215,
-      "word": "rebelaba",
-      "start_ms": 82538,
-      "end_ms": 83212
+      "word": "rebelaba.",
+      "start_ms": 75104,
+      "end_ms": 75604
     },
     {
       "index": 216,
       "word": "Ver",
-      "start_ms": 84075,
-      "end_ms": 84362
+      "start_ms": 75908,
+      "end_ms": 76008
     },
     {
       "index": 217,
       "word": "a",
-      "start_ms": 84375,
-      "end_ms": 84425
+      "start_ms": 76008,
+      "end_ms": 76108
     },
     {
       "index": 218,
       "word": "una",
-      "start_ms": 84425,
-      "end_ms": 84588
+      "start_ms": 76108,
+      "end_ms": 76308
     },
     {
       "index": 219,
       "word": "sola",
-      "start_ms": 84600,
-      "end_ms": 84888
+      "start_ms": 76308,
+      "end_ms": 76608
     },
     {
       "index": 220,
       "word": "persona",
-      "start_ms": 84900,
-      "end_ms": 85325
+      "start_ms": 76608,
+      "end_ms": 77108
     },
     {
       "index": 221,
       "word": "desobedecer",
-      "start_ms": 85338,
-      "end_ms": 85988
+      "start_ms": 77108,
+      "end_ms": 77908
     },
     {
       "index": 222,
       "word": "rompe",
-      "start_ms": 86000,
-      "end_ms": 86288
+      "start_ms": 78008,
+      "end_ms": 78408
     },
     {
       "index": 223,
       "word": "el",
-      "start_ms": 86300,
-      "end_ms": 86375
+      "start_ms": 78408,
+      "end_ms": 78508
     },
     {
       "index": 224,
-      "word": "hechizo",
-      "start_ms": 86388,
-      "end_ms": 87012
+      "word": "hechizo.",
+      "start_ms": 78508,
+      "end_ms": 78908
     }
   ],
   "cues": [
     {
       "index": 1,
       "text": "Milgram repitió el experimento en diecinueve",
-      "start_ms": 100,
-      "end_ms": 2375,
+      "start_ms": 0,
+      "end_ms": 2700,
       "words": [
         {
           "index": 0,
           "word": "Milgram",
-          "start_ms": 100,
-          "end_ms": 600
+          "start_ms": 0,
+          "end_ms": 500
         },
         {
           "index": 1,
           "word": "repitió",
-          "start_ms": 612,
-          "end_ms": 1050
+          "start_ms": 500,
+          "end_ms": 1000
         },
         {
           "index": 2,
           "word": "el",
-          "start_ms": 1062,
-          "end_ms": 1125
+          "start_ms": 1000,
+          "end_ms": 1050
         },
         {
           "index": 3,
           "word": "experimento",
-          "start_ms": 1138,
-          "end_ms": 1762
+          "start_ms": 1000,
+          "end_ms": 1700
         },
         {
           "index": 4,
           "word": "en",
-          "start_ms": 1775,
-          "end_ms": 1862
+          "start_ms": 1700,
+          "end_ms": 1800
         },
         {
           "index": 5,
           "word": "diecinueve",
-          "start_ms": 1875,
-          "end_ms": 2375
+          "start_ms": 1800,
+          "end_ms": 2700
         }
       ]
     },
     {
       "index": 2,
-      "text": "variaciones con más de setecientas personas",
-      "start_ms": 2388,
-      "end_ms": 4812,
+      "text": "variaciones con más de setecientas personas.",
+      "start_ms": 2700,
+      "end_ms": 5400,
       "words": [
         {
           "index": 6,
           "word": "variaciones",
-          "start_ms": 2388,
-          "end_ms": 3038
+          "start_ms": 2700,
+          "end_ms": 3600
         },
         {
           "index": 7,
           "word": "con",
-          "start_ms": 3050,
-          "end_ms": 3225
+          "start_ms": 3700,
+          "end_ms": 3900
         },
         {
           "index": 8,
           "word": "más",
-          "start_ms": 3238,
-          "end_ms": 3400
+          "start_ms": 3900,
+          "end_ms": 4000
         },
         {
           "index": 9,
           "word": "de",
-          "start_ms": 3412,
-          "end_ms": 3488
+          "start_ms": 4000,
+          "end_ms": 4100
         },
         {
           "index": 10,
           "word": "setecientas",
-          "start_ms": 3500,
-          "end_ms": 4088
+          "start_ms": 4100,
+          "end_ms": 5000
         },
         {
           "index": 11,
-          "word": "personas",
-          "start_ms": 4100,
-          "end_ms": 4812
+          "word": "personas.",
+          "start_ms": 5000,
+          "end_ms": 5400
         }
       ]
     },
     {
       "index": 3,
       "text": "Y lo que encontró desmonta la",
-      "start_ms": 5675,
-      "end_ms": 7112,
+      "start_ms": 5704,
+      "end_ms": 7204,
       "words": [
         {
           "index": 12,
           "word": "Y",
-          "start_ms": 5675,
-          "end_ms": 5850
+          "start_ms": 5704,
+          "end_ms": 5804
         },
         {
           "index": 13,
           "word": "lo",
-          "start_ms": 5862,
-          "end_ms": 5975
+          "start_ms": 5804,
+          "end_ms": 5904
         },
         {
           "index": 14,
           "word": "que",
-          "start_ms": 5988,
-          "end_ms": 6088
+          "start_ms": 5904,
+          "end_ms": 6004
         },
         {
           "index": 15,
           "word": "encontró",
-          "start_ms": 6100,
-          "end_ms": 6500
+          "start_ms": 6004,
+          "end_ms": 6504
         },
         {
           "index": 16,
           "word": "desmonta",
-          "start_ms": 6512,
-          "end_ms": 7012
+          "start_ms": 6604,
+          "end_ms": 7104
         },
         {
           "index": 17,
           "word": "la",
-          "start_ms": 7025,
-          "end_ms": 7112
+          "start_ms": 7104,
+          "end_ms": 7204
         }
       ]
     },
     {
       "index": 4,
       "text": "idea cómoda de que solo obedecen",
-      "start_ms": 7125,
-      "end_ms": 8750,
+      "start_ms": 7204,
+      "end_ms": 9104,
       "words": [
         {
           "index": 18,
           "word": "idea",
-          "start_ms": 7125,
-          "end_ms": 7400
+          "start_ms": 7204,
+          "end_ms": 7504
         },
         {
           "index": 19,
           "word": "cómoda",
-          "start_ms": 7412,
-          "end_ms": 7762
+          "start_ms": 7504,
+          "end_ms": 7904
         },
         {
           "index": 20,
           "word": "de",
-          "start_ms": 7775,
-          "end_ms": 7875
+          "start_ms": 7904,
+          "end_ms": 8004
         },
         {
           "index": 21,
           "word": "que",
-          "start_ms": 7888,
-          "end_ms": 8012
+          "start_ms": 8004,
+          "end_ms": 8204
         },
         {
           "index": 22,
           "word": "solo",
-          "start_ms": 8025,
-          "end_ms": 8275
+          "start_ms": 8204,
+          "end_ms": 8504
         },
         {
           "index": 23,
           "word": "obedecen",
-          "start_ms": 8288,
-          "end_ms": 8750
+          "start_ms": 8504,
+          "end_ms": 9104
         }
       ]
     },
     {
       "index": 5,
-      "text": "las personas crueles",
-      "start_ms": 8762,
-      "end_ms": 10025,
+      "text": "las personas crueles.",
+      "start_ms": 9104,
+      "end_ms": 10204,
       "words": [
         {
           "index": 24,
           "word": "las",
-          "start_ms": 8762,
-          "end_ms": 8912
+          "start_ms": 9104,
+          "end_ms": 9204
         },
         {
           "index": 25,
           "word": "personas",
-          "start_ms": 8925,
-          "end_ms": 9375
+          "start_ms": 9204,
+          "end_ms": 9704
         },
         {
           "index": 26,
-          "word": "crueles",
-          "start_ms": 9388,
-          "end_ms": 10025
+          "word": "crueles.",
+          "start_ms": 9704,
+          "end_ms": 10204
         }
       ]
     },
     {
       "index": 6,
-      "text": "Cuatro mecanismos explican lo ocurrido",
-      "start_ms": 10888,
-      "end_ms": 13062,
+      "text": "Cuatro mecanismos explican lo ocurrido:",
+      "start_ms": 10508,
+      "end_ms": 12608,
       "words": [
         {
           "index": 27,
           "word": "Cuatro",
-          "start_ms": 10888,
-          "end_ms": 11275
+          "start_ms": 10508,
+          "end_ms": 10808
         },
         {
           "index": 28,
           "word": "mecanismos",
-          "start_ms": 11288,
-          "end_ms": 11900
+          "start_ms": 10808,
+          "end_ms": 11408
         },
         {
           "index": 29,
           "word": "explican",
-          "start_ms": 11912,
-          "end_ms": 12388
+          "start_ms": 11408,
+          "end_ms": 11908
         },
         {
           "index": 30,
           "word": "lo",
-          "start_ms": 12400,
-          "end_ms": 12500
+          "start_ms": 11908,
+          "end_ms": 12008
         },
         {
           "index": 31,
-          "word": "ocurrido",
-          "start_ms": 12512,
-          "end_ms": 13062
+          "word": "ocurrido:",
+          "start_ms": 12008,
+          "end_ms": 12608
         }
       ]
     },
     {
       "index": 7,
-      "text": "Primero el Estado Agéntico",
-      "start_ms": 13338,
-      "end_ms": 15112,
+      "text": "Primero,",
+      "start_ms": 12912,
+      "end_ms": 13312,
       "words": [
         {
           "index": 32,
-          "word": "Primero",
-          "start_ms": 13338,
-          "end_ms": 13812
-        },
-        {
-          "index": 33,
-          "word": "el",
-          "start_ms": 14012,
-          "end_ms": 14138
-        },
-        {
-          "index": 34,
-          "word": "Estado",
-          "start_ms": 14150,
-          "end_ms": 14488
-        },
-        {
-          "index": 35,
-          "word": "Agéntico",
-          "start_ms": 14500,
-          "end_ms": 15112
+          "word": "Primero,",
+          "start_ms": 12912,
+          "end_ms": 13312
         }
       ]
     },
     {
       "index": 8,
-      "text": "en lugar de sentirse autor moral",
-      "start_ms": 15362,
-      "end_ms": 17038,
+      "text": "el Estado Agéntico:",
+      "start_ms": 13412,
+      "end_ms": 14812,
       "words": [
         {
-          "index": 36,
-          "word": "en",
-          "start_ms": 15362,
-          "end_ms": 15575
+          "index": 33,
+          "word": "el",
+          "start_ms": 13412,
+          "end_ms": 13612
         },
         {
-          "index": 37,
-          "word": "lugar",
-          "start_ms": 15588,
-          "end_ms": 15862
+          "index": 34,
+          "word": "Estado",
+          "start_ms": 13612,
+          "end_ms": 14112
         },
         {
-          "index": 38,
-          "word": "de",
-          "start_ms": 15875,
-          "end_ms": 15962
-        },
-        {
-          "index": 39,
-          "word": "sentirse",
-          "start_ms": 15975,
-          "end_ms": 16462
-        },
-        {
-          "index": 40,
-          "word": "autor",
-          "start_ms": 16475,
-          "end_ms": 16750
-        },
-        {
-          "index": 41,
-          "word": "moral",
-          "start_ms": 16762,
-          "end_ms": 17038
+          "index": 35,
+          "word": "Agéntico:",
+          "start_ms": 14112,
+          "end_ms": 14812
         }
       ]
     },
     {
       "index": 9,
-      "text": "de sus actos",
-      "start_ms": 17050,
-      "end_ms": 17800,
+      "text": "en lugar de sentirse autor moral",
+      "start_ms": 15116,
+      "end_ms": 16916,
       "words": [
         {
-          "index": 42,
+          "index": 36,
+          "word": "en",
+          "start_ms": 15116,
+          "end_ms": 15216
+        },
+        {
+          "index": 37,
+          "word": "lugar",
+          "start_ms": 15216,
+          "end_ms": 15416
+        },
+        {
+          "index": 38,
           "word": "de",
-          "start_ms": 17050,
-          "end_ms": 17138
+          "start_ms": 15416,
+          "end_ms": 15516
         },
         {
-          "index": 43,
-          "word": "sus",
-          "start_ms": 17150,
-          "end_ms": 17338
+          "index": 39,
+          "word": "sentirse",
+          "start_ms": 15516,
+          "end_ms": 16216
         },
         {
-          "index": 44,
-          "word": "actos",
-          "start_ms": 17350,
-          "end_ms": 17800
+          "index": 40,
+          "word": "autor",
+          "start_ms": 16216,
+          "end_ms": 16516
+        },
+        {
+          "index": 41,
+          "word": "moral",
+          "start_ms": 16516,
+          "end_ms": 16916
         }
       ]
     },
     {
       "index": 10,
-      "text": "el sujeto transfiere la responsabilidad hacia",
-      "start_ms": 18088,
-      "end_ms": 20400,
+      "text": "de sus actos,",
+      "start_ms": 16916,
+      "end_ms": 17816,
       "words": [
         {
-          "index": 45,
-          "word": "el",
-          "start_ms": 18088,
-          "end_ms": 18300
+          "index": 42,
+          "word": "de",
+          "start_ms": 16916,
+          "end_ms": 17016
         },
         {
-          "index": 46,
-          "word": "sujeto",
-          "start_ms": 18312,
-          "end_ms": 18688
+          "index": 43,
+          "word": "sus",
+          "start_ms": 17016,
+          "end_ms": 17216
         },
         {
-          "index": 47,
-          "word": "transfiere",
-          "start_ms": 18700,
-          "end_ms": 19200
-        },
-        {
-          "index": 48,
-          "word": "la",
-          "start_ms": 19212,
-          "end_ms": 19300
-        },
-        {
-          "index": 49,
-          "word": "responsabilidad",
-          "start_ms": 19312,
-          "end_ms": 20125
-        },
-        {
-          "index": 50,
-          "word": "hacia",
-          "start_ms": 20138,
-          "end_ms": 20400
+          "index": 44,
+          "word": "actos,",
+          "start_ms": 17216,
+          "end_ms": 17816
         }
       ]
     },
     {
       "index": 11,
-      "text": "quien dirige el cuarto",
-      "start_ms": 20412,
-      "end_ms": 21600,
+      "text": "el sujeto transfiere la responsabilidad hacia",
+      "start_ms": 17916,
+      "end_ms": 20216,
       "words": [
         {
-          "index": 51,
-          "word": "quien",
-          "start_ms": 20412,
-          "end_ms": 20600
-        },
-        {
-          "index": 52,
-          "word": "dirige",
-          "start_ms": 20612,
-          "end_ms": 20925
-        },
-        {
-          "index": 53,
+          "index": 45,
           "word": "el",
-          "start_ms": 20938,
-          "end_ms": 21012
+          "start_ms": 17916,
+          "end_ms": 18016
         },
         {
-          "index": 54,
-          "word": "cuarto",
-          "start_ms": 21025,
-          "end_ms": 21600
+          "index": 46,
+          "word": "sujeto",
+          "start_ms": 18016,
+          "end_ms": 18316
+        },
+        {
+          "index": 47,
+          "word": "transfiere",
+          "start_ms": 18316,
+          "end_ms": 18916
+        },
+        {
+          "index": 48,
+          "word": "la",
+          "start_ms": 18916,
+          "end_ms": 19016
+        },
+        {
+          "index": 49,
+          "word": "responsabilidad",
+          "start_ms": 19016,
+          "end_ms": 19916
+        },
+        {
+          "index": 50,
+          "word": "hacia",
+          "start_ms": 19916,
+          "end_ms": 20216
         }
       ]
     },
     {
       "index": 12,
-      "text": "Yo solo cumplo con mi parte",
-      "start_ms": 22462,
-      "end_ms": 24038,
+      "text": "quien dirige el cuarto.",
+      "start_ms": 20216,
+      "end_ms": 21416,
       "words": [
         {
-          "index": 55,
-          "word": "Yo",
-          "start_ms": 22462,
-          "end_ms": 22725
+          "index": 51,
+          "word": "quien",
+          "start_ms": 20216,
+          "end_ms": 20516
         },
         {
-          "index": 56,
-          "word": "solo",
-          "start_ms": 22738,
-          "end_ms": 22975
+          "index": 52,
+          "word": "dirige",
+          "start_ms": 20516,
+          "end_ms": 20916
         },
         {
-          "index": 57,
-          "word": "cumplo",
-          "start_ms": 22988,
-          "end_ms": 23312
+          "index": 53,
+          "word": "el",
+          "start_ms": 20916,
+          "end_ms": 21016
         },
         {
-          "index": 58,
-          "word": "con",
-          "start_ms": 23325,
-          "end_ms": 23475
-        },
-        {
-          "index": 59,
-          "word": "mi",
-          "start_ms": 23488,
-          "end_ms": 23588
-        },
-        {
-          "index": 60,
-          "word": "parte",
-          "start_ms": 23600,
-          "end_ms": 24038
+          "index": 54,
+          "word": "cuarto.",
+          "start_ms": 21016,
+          "end_ms": 21416
         }
       ]
     },
     {
       "index": 13,
-      "text": "pensaban cuando el investigador aseguraba",
-      "start_ms": 24275,
-      "end_ms": 26262,
+      "text": "Yo solo cumplo con mi parte,",
+      "start_ms": 21720,
+      "end_ms": 23020,
       "words": [
         {
-          "index": 61,
-          "word": "pensaban",
-          "start_ms": 24275,
-          "end_ms": 24738
+          "index": 55,
+          "word": "Yo",
+          "start_ms": 21720,
+          "end_ms": 21820
         },
         {
-          "index": 62,
-          "word": "cuando",
-          "start_ms": 24750,
-          "end_ms": 24988
+          "index": 56,
+          "word": "solo",
+          "start_ms": 21820,
+          "end_ms": 22020
         },
         {
-          "index": 63,
-          "word": "el",
-          "start_ms": 25000,
-          "end_ms": 25050
+          "index": 57,
+          "word": "cumplo",
+          "start_ms": 22020,
+          "end_ms": 22320
         },
         {
-          "index": 64,
-          "word": "investigador",
-          "start_ms": 25062,
-          "end_ms": 25638
+          "index": 58,
+          "word": "con",
+          "start_ms": 22320,
+          "end_ms": 22420
         },
         {
-          "index": 65,
-          "word": "aseguraba",
-          "start_ms": 25650,
-          "end_ms": 26262
+          "index": 59,
+          "word": "mi",
+          "start_ms": 22420,
+          "end_ms": 22520
+        },
+        {
+          "index": 60,
+          "word": "parte,",
+          "start_ms": 22520,
+          "end_ms": 23020
         }
       ]
     },
     {
       "index": 14,
-      "text": "yo asumo toda la responsabilidad",
-      "start_ms": 26525,
-      "end_ms": 28225,
+      "text": "pensaban cuando el investigador aseguraba:",
+      "start_ms": 23204,
+      "end_ms": 25304,
       "words": [
         {
-          "index": 66,
-          "word": "yo",
-          "start_ms": 26525,
-          "end_ms": 26662
+          "index": 61,
+          "word": "pensaban",
+          "start_ms": 23204,
+          "end_ms": 23704
         },
         {
-          "index": 67,
-          "word": "asumo",
-          "start_ms": 26675,
-          "end_ms": 27025
+          "index": 62,
+          "word": "cuando",
+          "start_ms": 23704,
+          "end_ms": 24004
         },
         {
-          "index": 68,
-          "word": "toda",
-          "start_ms": 27038,
-          "end_ms": 27250
+          "index": 63,
+          "word": "el",
+          "start_ms": 24004,
+          "end_ms": 24054
         },
         {
-          "index": 69,
-          "word": "la",
-          "start_ms": 27262,
-          "end_ms": 27338
+          "index": 64,
+          "word": "investigador",
+          "start_ms": 24004,
+          "end_ms": 24604
         },
         {
-          "index": 70,
-          "word": "responsabilidad",
-          "start_ms": 27350,
-          "end_ms": 28225
+          "index": 65,
+          "word": "aseguraba:",
+          "start_ms": 24604,
+          "end_ms": 25304
         }
       ]
     },
     {
       "index": 15,
-      "text": "Segundo",
-      "start_ms": 29088,
-      "end_ms": 29750,
+      "text": "yo asumo toda la responsabilidad.",
+      "start_ms": 25404,
+      "end_ms": 27404,
       "words": [
         {
-          "index": 71,
-          "word": "Segundo",
-          "start_ms": 29088,
-          "end_ms": 29750
+          "index": 66,
+          "word": "yo",
+          "start_ms": 25404,
+          "end_ms": 25604
+        },
+        {
+          "index": 67,
+          "word": "asumo",
+          "start_ms": 25604,
+          "end_ms": 26004
+        },
+        {
+          "index": 68,
+          "word": "toda",
+          "start_ms": 26004,
+          "end_ms": 26404
+        },
+        {
+          "index": 69,
+          "word": "la",
+          "start_ms": 26404,
+          "end_ms": 26504
+        },
+        {
+          "index": 70,
+          "word": "responsabilidad.",
+          "start_ms": 26504,
+          "end_ms": 27404
         }
       ]
     },
     {
       "index": 16,
-      "text": "el Compromiso Escalonado o pie en",
-      "start_ms": 29975,
-      "end_ms": 31638,
+      "text": "Segundo,",
+      "start_ms": 27708,
+      "end_ms": 28208,
       "words": [
         {
-          "index": 72,
-          "word": "el",
-          "start_ms": 29975,
-          "end_ms": 30088
-        },
-        {
-          "index": 73,
-          "word": "Compromiso",
-          "start_ms": 30100,
-          "end_ms": 30650
-        },
-        {
-          "index": 74,
-          "word": "Escalonado",
-          "start_ms": 30662,
-          "end_ms": 31262
-        },
-        {
-          "index": 75,
-          "word": "o",
-          "start_ms": 31275,
-          "end_ms": 31362
-        },
-        {
-          "index": 76,
-          "word": "pie",
-          "start_ms": 31375,
-          "end_ms": 31562
-        },
-        {
-          "index": 77,
-          "word": "en",
-          "start_ms": 31575,
-          "end_ms": 31638
+          "index": 71,
+          "word": "Segundo,",
+          "start_ms": 27708,
+          "end_ms": 28208
         }
       ]
     },
     {
       "index": 17,
-      "text": "la puerta",
-      "start_ms": 31650,
-      "end_ms": 32175,
+      "text": "el Compromiso Escalonado o pie en",
+      "start_ms": 28308,
+      "end_ms": 30058,
       "words": [
         {
-          "index": 78,
-          "word": "la",
-          "start_ms": 31650,
-          "end_ms": 31750
+          "index": 72,
+          "word": "el",
+          "start_ms": 28308,
+          "end_ms": 28408
         },
         {
-          "index": 79,
-          "word": "puerta",
-          "start_ms": 31762,
-          "end_ms": 32175
+          "index": 73,
+          "word": "Compromiso",
+          "start_ms": 28408,
+          "end_ms": 28908
+        },
+        {
+          "index": 74,
+          "word": "Escalonado",
+          "start_ms": 28908,
+          "end_ms": 29608
+        },
+        {
+          "index": 75,
+          "word": "o",
+          "start_ms": 29608,
+          "end_ms": 29708
+        },
+        {
+          "index": 76,
+          "word": "pie",
+          "start_ms": 29708,
+          "end_ms": 30008
+        },
+        {
+          "index": 77,
+          "word": "en",
+          "start_ms": 30008,
+          "end_ms": 30058
         }
       ]
     },
     {
       "index": 18,
-      "text": "si ya aceptaste dar ciento veinte",
-      "start_ms": 32438,
-      "end_ms": 34075,
+      "text": "la puerta:",
+      "start_ms": 30008,
+      "end_ms": 30508,
       "words": [
         {
-          "index": 80,
-          "word": "si",
-          "start_ms": 32438,
-          "end_ms": 32562
+          "index": 78,
+          "word": "la",
+          "start_ms": 30008,
+          "end_ms": 30108
         },
         {
-          "index": 81,
-          "word": "ya",
-          "start_ms": 32575,
-          "end_ms": 32700
-        },
-        {
-          "index": 82,
-          "word": "aceptaste",
-          "start_ms": 32712,
-          "end_ms": 33250
-        },
-        {
-          "index": 83,
-          "word": "dar",
-          "start_ms": 33262,
-          "end_ms": 33462
-        },
-        {
-          "index": 84,
-          "word": "ciento",
-          "start_ms": 33475,
-          "end_ms": 33762
-        },
-        {
-          "index": 85,
-          "word": "veinte",
-          "start_ms": 33775,
-          "end_ms": 34075
+          "index": 79,
+          "word": "puerta:",
+          "start_ms": 30108,
+          "end_ms": 30508
         }
       ]
     },
     {
       "index": 19,
-      "text": "voltios hace dos minutos",
-      "start_ms": 34088,
-      "end_ms": 35450,
+      "text": "si ya aceptaste dar ciento veinte",
+      "start_ms": 30812,
+      "end_ms": 32270,
       "words": [
         {
-          "index": 86,
-          "word": "voltios",
-          "start_ms": 34088,
-          "end_ms": 34512
+          "index": 80,
+          "word": "si",
+          "start_ms": 30812,
+          "end_ms": 30912
         },
         {
-          "index": 87,
-          "word": "hace",
-          "start_ms": 34525,
-          "end_ms": 34725
+          "index": 81,
+          "word": "ya",
+          "start_ms": 30912,
+          "end_ms": 31012
         },
         {
-          "index": 88,
-          "word": "dos",
-          "start_ms": 34738,
-          "end_ms": 34912
+          "index": 82,
+          "word": "aceptaste",
+          "start_ms": 31012,
+          "end_ms": 31512
         },
         {
-          "index": 89,
-          "word": "minutos",
-          "start_ms": 34925,
-          "end_ms": 35450
+          "index": 83,
+          "word": "dar",
+          "start_ms": 31512,
+          "end_ms": 31712
+        },
+        {
+          "index": 84,
+          "word": "ciento",
+          "start_ms": 31712,
+          "end_ms": 31986
+        },
+        {
+          "index": 85,
+          "word": "veinte",
+          "start_ms": 31996,
+          "end_ms": 32270
         }
       ]
     },
     {
       "index": 20,
-      "text": "detenerte en ciento treinta y cinco",
-      "start_ms": 35775,
-      "end_ms": 37562,
+      "text": "voltios hace dos minutos,",
+      "start_ms": 32280,
+      "end_ms": 33712,
       "words": [
         {
-          "index": 90,
-          "word": "detenerte",
-          "start_ms": 35775,
-          "end_ms": 36375
+          "index": 86,
+          "word": "voltios",
+          "start_ms": 32280,
+          "end_ms": 32612
         },
         {
-          "index": 91,
-          "word": "en",
-          "start_ms": 36388,
-          "end_ms": 36512
+          "index": 87,
+          "word": "hace",
+          "start_ms": 32712,
+          "end_ms": 32912
         },
         {
-          "index": 92,
-          "word": "ciento",
-          "start_ms": 36525,
-          "end_ms": 36838
+          "index": 88,
+          "word": "dos",
+          "start_ms": 32912,
+          "end_ms": 33012
         },
         {
-          "index": 93,
-          "word": "treinta",
-          "start_ms": 36850,
-          "end_ms": 37150
-        },
-        {
-          "index": 94,
-          "word": "y",
-          "start_ms": 37162,
-          "end_ms": 37212
-        },
-        {
-          "index": 95,
-          "word": "cinco",
-          "start_ms": 37225,
-          "end_ms": 37562
+          "index": 89,
+          "word": "minutos,",
+          "start_ms": 33012,
+          "end_ms": 33712
         }
       ]
     },
     {
       "index": 21,
-      "text": "te obliga a admitir que lo",
-      "start_ms": 37575,
-      "end_ms": 38762,
+      "text": "detenerte en ciento treinta y cinco",
+      "start_ms": 33912,
+      "end_ms": 35612,
       "words": [
         {
-          "index": 96,
-          "word": "te",
-          "start_ms": 37575,
-          "end_ms": 37675
+          "index": 90,
+          "word": "detenerte",
+          "start_ms": 33912,
+          "end_ms": 34412
         },
         {
-          "index": 97,
-          "word": "obliga",
-          "start_ms": 37688,
-          "end_ms": 38012
+          "index": 91,
+          "word": "en",
+          "start_ms": 34412,
+          "end_ms": 34512
         },
         {
-          "index": 98,
-          "word": "a",
-          "start_ms": 38025,
-          "end_ms": 38075
+          "index": 92,
+          "word": "ciento",
+          "start_ms": 34512,
+          "end_ms": 34849
         },
         {
-          "index": 99,
-          "word": "admitir",
-          "start_ms": 38075,
-          "end_ms": 38525
+          "index": 93,
+          "word": "treinta",
+          "start_ms": 34859,
+          "end_ms": 35255
         },
         {
-          "index": 100,
-          "word": "que",
-          "start_ms": 38538,
-          "end_ms": 38650
+          "index": 94,
+          "word": "y",
+          "start_ms": 35265,
+          "end_ms": 35315
         },
         {
-          "index": 101,
-          "word": "lo",
-          "start_ms": 38662,
-          "end_ms": 38762
+          "index": 95,
+          "word": "cinco",
+          "start_ms": 35323,
+          "end_ms": 35612
         }
       ]
     },
     {
       "index": 22,
-      "text": "que hiciste antes ya estuvo mal",
-      "start_ms": 38775,
-      "end_ms": 40450,
+      "text": "te obliga a admitir que lo",
+      "start_ms": 35612,
+      "end_ms": 36812,
       "words": [
         {
-          "index": 102,
+          "index": 96,
+          "word": "te",
+          "start_ms": 35612,
+          "end_ms": 35712
+        },
+        {
+          "index": 97,
+          "word": "obliga",
+          "start_ms": 35712,
+          "end_ms": 36112
+        },
+        {
+          "index": 98,
+          "word": "a",
+          "start_ms": 36112,
+          "end_ms": 36162
+        },
+        {
+          "index": 99,
+          "word": "admitir",
+          "start_ms": 36112,
+          "end_ms": 36612
+        },
+        {
+          "index": 100,
           "word": "que",
-          "start_ms": 38775,
-          "end_ms": 38875
+          "start_ms": 36612,
+          "end_ms": 36712
         },
         {
-          "index": 103,
-          "word": "hiciste",
-          "start_ms": 38888,
-          "end_ms": 39238
-        },
-        {
-          "index": 104,
-          "word": "antes",
-          "start_ms": 39250,
-          "end_ms": 39538
-        },
-        {
-          "index": 105,
-          "word": "ya",
-          "start_ms": 39550,
-          "end_ms": 39675
-        },
-        {
-          "index": 106,
-          "word": "estuvo",
-          "start_ms": 39688,
-          "end_ms": 39988
-        },
-        {
-          "index": 107,
-          "word": "mal",
-          "start_ms": 40000,
-          "end_ms": 40450
+          "index": 101,
+          "word": "lo",
+          "start_ms": 36712,
+          "end_ms": 36812
         }
       ]
     },
     {
       "index": 23,
-      "text": "Para evitar esa disonancia cognitiva",
-      "start_ms": 41312,
-      "end_ms": 43325,
+      "text": "que hiciste antes ya estuvo mal.",
+      "start_ms": 36812,
+      "end_ms": 38312,
       "words": [
         {
-          "index": 108,
-          "word": "Para",
-          "start_ms": 41312,
-          "end_ms": 41575
+          "index": 102,
+          "word": "que",
+          "start_ms": 36812,
+          "end_ms": 36912
         },
         {
-          "index": 109,
-          "word": "evitar",
-          "start_ms": 41588,
-          "end_ms": 41925
+          "index": 103,
+          "word": "hiciste",
+          "start_ms": 36912,
+          "end_ms": 37312
         },
         {
-          "index": 110,
-          "word": "esa",
-          "start_ms": 41938,
-          "end_ms": 42112
+          "index": 104,
+          "word": "antes",
+          "start_ms": 37312,
+          "end_ms": 37712
         },
         {
-          "index": 111,
-          "word": "disonancia",
-          "start_ms": 42125,
-          "end_ms": 42662
+          "index": 105,
+          "word": "ya",
+          "start_ms": 37712,
+          "end_ms": 37812
         },
         {
-          "index": 112,
-          "word": "cognitiva",
-          "start_ms": 42675,
-          "end_ms": 43325
+          "index": 106,
+          "word": "estuvo",
+          "start_ms": 37812,
+          "end_ms": 38112
+        },
+        {
+          "index": 107,
+          "word": "mal.",
+          "start_ms": 38112,
+          "end_ms": 38312
         }
       ]
     },
     {
       "index": 24,
-      "text": "el cerebro justifica el siguiente paso",
-      "start_ms": 43588,
-      "end_ms": 45700,
+      "text": "Para evitar esa disonancia cognitiva,",
+      "start_ms": 38616,
+      "end_ms": 40516,
       "words": [
         {
-          "index": 113,
-          "word": "el",
-          "start_ms": 43588,
-          "end_ms": 43725
+          "index": 108,
+          "word": "Para",
+          "start_ms": 38616,
+          "end_ms": 38716
         },
         {
-          "index": 114,
-          "word": "cerebro",
-          "start_ms": 43738,
-          "end_ms": 44088
+          "index": 109,
+          "word": "evitar",
+          "start_ms": 38716,
+          "end_ms": 39016
         },
         {
-          "index": 115,
-          "word": "justifica",
-          "start_ms": 44100,
-          "end_ms": 44688
+          "index": 110,
+          "word": "esa",
+          "start_ms": 39016,
+          "end_ms": 39216
         },
         {
-          "index": 116,
-          "word": "el",
-          "start_ms": 44700,
-          "end_ms": 44788
+          "index": 111,
+          "word": "disonancia",
+          "start_ms": 39216,
+          "end_ms": 39716
         },
         {
-          "index": 117,
-          "word": "siguiente",
-          "start_ms": 44800,
-          "end_ms": 45200
-        },
-        {
-          "index": 118,
-          "word": "paso",
-          "start_ms": 45212,
-          "end_ms": 45700
+          "index": 112,
+          "word": "cognitiva,",
+          "start_ms": 39716,
+          "end_ms": 40516
         }
       ]
     },
     {
       "index": 25,
-      "text": "Tercero",
-      "start_ms": 46562,
-      "end_ms": 47125,
+      "text": "el cerebro justifica el siguiente paso.",
+      "start_ms": 40616,
+      "end_ms": 42516,
       "words": [
         {
-          "index": 119,
-          "word": "Tercero",
-          "start_ms": 46562,
-          "end_ms": 47125
+          "index": 113,
+          "word": "el",
+          "start_ms": 40616,
+          "end_ms": 40716
+        },
+        {
+          "index": 114,
+          "word": "cerebro",
+          "start_ms": 40716,
+          "end_ms": 41116
+        },
+        {
+          "index": 115,
+          "word": "justifica",
+          "start_ms": 41116,
+          "end_ms": 41716
+        },
+        {
+          "index": 116,
+          "word": "el",
+          "start_ms": 41716,
+          "end_ms": 41816
+        },
+        {
+          "index": 117,
+          "word": "siguiente",
+          "start_ms": 41816,
+          "end_ms": 42216
+        },
+        {
+          "index": 118,
+          "word": "paso.",
+          "start_ms": 42216,
+          "end_ms": 42516
         }
       ]
     },
     {
       "index": 26,
-      "text": "Autoridad Institucional",
-      "start_ms": 47362,
-      "end_ms": 48625,
+      "text": "Tercero,",
+      "start_ms": 42820,
+      "end_ms": 43320,
       "words": [
         {
-          "index": 120,
-          "word": "Autoridad",
-          "start_ms": 47362,
-          "end_ms": 47875
-        },
-        {
-          "index": 121,
-          "word": "Institucional",
-          "start_ms": 47888,
-          "end_ms": 48625
+          "index": 119,
+          "word": "Tercero,",
+          "start_ms": 42820,
+          "end_ms": 43320
         }
       ]
     },
     {
       "index": 27,
-      "text": "cuando Milgram sacó el estudio de",
-      "start_ms": 48862,
-      "end_ms": 50425,
+      "text": "Autoridad Institucional:",
+      "start_ms": 43420,
+      "end_ms": 44920,
       "words": [
         {
-          "index": 122,
-          "word": "cuando",
-          "start_ms": 48862,
-          "end_ms": 49212
+          "index": 120,
+          "word": "Autoridad",
+          "start_ms": 43420,
+          "end_ms": 44020
         },
         {
-          "index": 123,
-          "word": "Milgram",
-          "start_ms": 49225,
-          "end_ms": 49575
-        },
-        {
-          "index": 124,
-          "word": "sacó",
-          "start_ms": 49588,
-          "end_ms": 49888
-        },
-        {
-          "index": 125,
-          "word": "el",
-          "start_ms": 49900,
-          "end_ms": 49962
-        },
-        {
-          "index": 126,
-          "word": "estudio",
-          "start_ms": 49975,
-          "end_ms": 50338
-        },
-        {
-          "index": 127,
-          "word": "de",
-          "start_ms": 50350,
-          "end_ms": 50425
+          "index": 121,
+          "word": "Institucional:",
+          "start_ms": 44020,
+          "end_ms": 44920
         }
       ]
     },
     {
       "index": 28,
-      "text": "la prestigiosa Universidad de Yale y",
-      "start_ms": 50438,
-      "end_ms": 52212,
+      "text": "cuando Milgram sacó el estudio de",
+      "start_ms": 45304,
+      "end_ms": 46704,
       "words": [
         {
-          "index": 128,
-          "word": "la",
-          "start_ms": 50438,
-          "end_ms": 50525
+          "index": 122,
+          "word": "cuando",
+          "start_ms": 45304,
+          "end_ms": 45504
         },
         {
-          "index": 129,
-          "word": "prestigiosa",
-          "start_ms": 50538,
-          "end_ms": 51125
+          "index": 123,
+          "word": "Milgram",
+          "start_ms": 45504,
+          "end_ms": 45904
         },
         {
-          "index": 130,
-          "word": "Universidad",
-          "start_ms": 51138,
-          "end_ms": 51712
+          "index": 124,
+          "word": "sacó",
+          "start_ms": 45904,
+          "end_ms": 46104
         },
         {
-          "index": 131,
+          "index": 125,
+          "word": "el",
+          "start_ms": 46104,
+          "end_ms": 46204
+        },
+        {
+          "index": 126,
+          "word": "estudio",
+          "start_ms": 46204,
+          "end_ms": 46604
+        },
+        {
+          "index": 127,
           "word": "de",
-          "start_ms": 51725,
-          "end_ms": 51825
-        },
-        {
-          "index": 132,
-          "word": "Yale",
-          "start_ms": 51838,
-          "end_ms": 52150
-        },
-        {
-          "index": 133,
-          "word": "y",
-          "start_ms": 52162,
-          "end_ms": 52212
+          "start_ms": 46604,
+          "end_ms": 46704
         }
       ]
     },
     {
       "index": 29,
-      "text": "lo trasladó a una oficina anodina",
-      "start_ms": 52212,
-      "end_ms": 53875,
+      "text": "la prestigiosa Universidad de Yale y",
+      "start_ms": 46704,
+      "end_ms": 48554,
       "words": [
         {
-          "index": 134,
-          "word": "lo",
-          "start_ms": 52212,
-          "end_ms": 52312
+          "index": 128,
+          "word": "la",
+          "start_ms": 46704,
+          "end_ms": 46804
         },
         {
-          "index": 135,
-          "word": "trasladó",
-          "start_ms": 52325,
-          "end_ms": 52762
+          "index": 129,
+          "word": "prestigiosa",
+          "start_ms": 46804,
+          "end_ms": 47304
         },
         {
-          "index": 136,
-          "word": "a",
-          "start_ms": 52775,
-          "end_ms": 52825
+          "index": 130,
+          "word": "Universidad",
+          "start_ms": 47304,
+          "end_ms": 47904
         },
         {
-          "index": 137,
-          "word": "una",
-          "start_ms": 52825,
-          "end_ms": 53000
+          "index": 131,
+          "word": "de",
+          "start_ms": 47904,
+          "end_ms": 48004
         },
         {
-          "index": 138,
-          "word": "oficina",
-          "start_ms": 53012,
-          "end_ms": 53450
+          "index": 132,
+          "word": "Yale",
+          "start_ms": 48004,
+          "end_ms": 48404
         },
         {
-          "index": 139,
-          "word": "anodina",
-          "start_ms": 53462,
-          "end_ms": 53875
+          "index": 133,
+          "word": "y",
+          "start_ms": 48504,
+          "end_ms": 48554
         }
       ]
     },
     {
       "index": 30,
-      "text": "en Bridgeport bajo una supuesta firma",
-      "start_ms": 53888,
-      "end_ms": 56175,
+      "text": "lo trasladó a una oficina anodina",
+      "start_ms": 48504,
+      "end_ms": 50304,
       "words": [
         {
-          "index": 140,
-          "word": "en",
-          "start_ms": 53888,
-          "end_ms": 54200
+          "index": 134,
+          "word": "lo",
+          "start_ms": 48504,
+          "end_ms": 48604
         },
         {
-          "index": 141,
-          "word": "Bridgeport",
-          "start_ms": 54362,
-          "end_ms": 54938
+          "index": 135,
+          "word": "trasladó",
+          "start_ms": 48604,
+          "end_ms": 49104
         },
         {
-          "index": 142,
-          "word": "bajo",
-          "start_ms": 54950,
-          "end_ms": 55212
+          "index": 136,
+          "word": "a",
+          "start_ms": 49104,
+          "end_ms": 49154
         },
         {
-          "index": 143,
+          "index": 137,
           "word": "una",
-          "start_ms": 55225,
-          "end_ms": 55375
+          "start_ms": 49104,
+          "end_ms": 49304
         },
         {
-          "index": 144,
-          "word": "supuesta",
-          "start_ms": 55388,
-          "end_ms": 55850
+          "index": 138,
+          "word": "oficina",
+          "start_ms": 49304,
+          "end_ms": 49704
         },
         {
-          "index": 145,
-          "word": "firma",
-          "start_ms": 55862,
-          "end_ms": 56175
+          "index": 139,
+          "word": "anodina",
+          "start_ms": 49704,
+          "end_ms": 50304
         }
       ]
     },
     {
       "index": 31,
-      "text": "privada",
-      "start_ms": 56188,
-      "end_ms": 56638,
+      "text": "en Bridgeport bajo una supuesta firma",
+      "start_ms": 50304,
+      "end_ms": 52404,
       "words": [
         {
-          "index": 146,
-          "word": "privada",
-          "start_ms": 56188,
-          "end_ms": 56638
+          "index": 140,
+          "word": "en",
+          "start_ms": 50304,
+          "end_ms": 50404
+        },
+        {
+          "index": 141,
+          "word": "Bridgeport",
+          "start_ms": 50404,
+          "end_ms": 51204
+        },
+        {
+          "index": 142,
+          "word": "bajo",
+          "start_ms": 51304,
+          "end_ms": 51504
+        },
+        {
+          "index": 143,
+          "word": "una",
+          "start_ms": 51504,
+          "end_ms": 51704
+        },
+        {
+          "index": 144,
+          "word": "supuesta",
+          "start_ms": 51704,
+          "end_ms": 52204
+        },
+        {
+          "index": 145,
+          "word": "firma",
+          "start_ms": 52204,
+          "end_ms": 52404
         }
       ]
     },
     {
       "index": 32,
-      "text": "la obediencia total cayó del sesenta",
-      "start_ms": 56962,
-      "end_ms": 58912,
+      "text": "privada,",
+      "start_ms": 52404,
+      "end_ms": 53004,
       "words": [
         {
-          "index": 147,
-          "word": "la",
-          "start_ms": 56962,
-          "end_ms": 57225
-        },
-        {
-          "index": 148,
-          "word": "obediencia",
-          "start_ms": 57238,
-          "end_ms": 57762
-        },
-        {
-          "index": 149,
-          "word": "total",
-          "start_ms": 57775,
-          "end_ms": 58112
-        },
-        {
-          "index": 150,
-          "word": "cayó",
-          "start_ms": 58125,
-          "end_ms": 58362
-        },
-        {
-          "index": 151,
-          "word": "del",
-          "start_ms": 58375,
-          "end_ms": 58512
-        },
-        {
-          "index": 152,
-          "word": "sesenta",
-          "start_ms": 58525,
-          "end_ms": 58912
+          "index": 146,
+          "word": "privada,",
+          "start_ms": 52404,
+          "end_ms": 53004
         }
       ]
     },
     {
       "index": 33,
-      "text": "y cinco al cuarenta y siete",
-      "start_ms": 58925,
-      "end_ms": 60150,
+      "text": "la obediencia total cayó del sesenta",
+      "start_ms": 53188,
+      "end_ms": 55016,
       "words": [
         {
-          "index": 153,
-          "word": "y",
-          "start_ms": 58925,
-          "end_ms": 58975
+          "index": 147,
+          "word": "la",
+          "start_ms": 53188,
+          "end_ms": 53288
         },
         {
-          "index": 154,
-          "word": "cinco",
-          "start_ms": 58988,
-          "end_ms": 59300
+          "index": 148,
+          "word": "obediencia",
+          "start_ms": 53288,
+          "end_ms": 53788
         },
         {
-          "index": 155,
-          "word": "al",
-          "start_ms": 59312,
-          "end_ms": 59400
+          "index": 149,
+          "word": "total",
+          "start_ms": 53788,
+          "end_ms": 53988
         },
         {
-          "index": 156,
-          "word": "cuarenta",
-          "start_ms": 59412,
-          "end_ms": 59762
+          "index": 150,
+          "word": "cayó",
+          "start_ms": 53988,
+          "end_ms": 54288
         },
         {
-          "index": 157,
-          "word": "y",
-          "start_ms": 59775,
-          "end_ms": 59838
+          "index": 151,
+          "word": "del",
+          "start_ms": 54288,
+          "end_ms": 54488
         },
         {
-          "index": 158,
-          "word": "siete",
-          "start_ms": 59850,
-          "end_ms": 60150
+          "index": 152,
+          "word": "sesenta",
+          "start_ms": 54488,
+          "end_ms": 55016
         }
       ]
     },
     {
       "index": 34,
-      "text": "coma cinco por ciento",
-      "start_ms": 60162,
-      "end_ms": 61512,
+      "text": "y cinco al cuarenta y siete",
+      "start_ms": 55026,
+      "end_ms": 56257,
       "words": [
         {
-          "index": 159,
-          "word": "coma",
-          "start_ms": 60162,
-          "end_ms": 60412
+          "index": 153,
+          "word": "y",
+          "start_ms": 55026,
+          "end_ms": 55093
         },
         {
-          "index": 160,
+          "index": 154,
           "word": "cinco",
-          "start_ms": 60425,
-          "end_ms": 60750
+          "start_ms": 55103,
+          "end_ms": 55488
         },
         {
-          "index": 161,
-          "word": "por",
-          "start_ms": 60762,
-          "end_ms": 60938
+          "index": 155,
+          "word": "al",
+          "start_ms": 55488,
+          "end_ms": 55588
         },
         {
-          "index": 162,
-          "word": "ciento",
-          "start_ms": 60950,
-          "end_ms": 61512
+          "index": 156,
+          "word": "cuarenta",
+          "start_ms": 55588,
+          "end_ms": 55966
+        },
+        {
+          "index": 157,
+          "word": "y",
+          "start_ms": 55976,
+          "end_ms": 56026
+        },
+        {
+          "index": 158,
+          "word": "siete",
+          "start_ms": 56024,
+          "end_ms": 56257
         }
       ]
     },
     {
       "index": 35,
-      "text": "El edificio y la bata daban",
-      "start_ms": 62400,
-      "end_ms": 63862,
+      "text": "coma cinco por ciento.",
+      "start_ms": 56267,
+      "end_ms": 57188,
       "words": [
         {
-          "index": 163,
-          "word": "El",
-          "start_ms": 62400,
-          "end_ms": 62550
+          "index": 159,
+          "word": "coma",
+          "start_ms": 56267,
+          "end_ms": 56451
         },
         {
-          "index": 164,
-          "word": "edificio",
-          "start_ms": 62562,
-          "end_ms": 63100
+          "index": 160,
+          "word": "cinco",
+          "start_ms": 56461,
+          "end_ms": 56693
         },
         {
-          "index": 165,
-          "word": "y",
-          "start_ms": 63112,
-          "end_ms": 63162
+          "index": 161,
+          "word": "por",
+          "start_ms": 56703,
+          "end_ms": 56839
         },
         {
-          "index": 166,
-          "word": "la",
-          "start_ms": 63162,
-          "end_ms": 63250
-        },
-        {
-          "index": 167,
-          "word": "bata",
-          "start_ms": 63262,
-          "end_ms": 63538
-        },
-        {
-          "index": 168,
-          "word": "daban",
-          "start_ms": 63550,
-          "end_ms": 63862
+          "index": 162,
+          "word": "ciento.",
+          "start_ms": 56849,
+          "end_ms": 57188
         }
       ]
     },
     {
       "index": 36,
-      "text": "permiso moral",
-      "start_ms": 63875,
-      "end_ms": 64838,
+      "text": "El edificio y la bata daban",
+      "start_ms": 57492,
+      "end_ms": 59192,
       "words": [
         {
-          "index": 169,
-          "word": "permiso",
-          "start_ms": 63875,
-          "end_ms": 64275
+          "index": 163,
+          "word": "El",
+          "start_ms": 57492,
+          "end_ms": 57592
         },
         {
-          "index": 170,
-          "word": "moral",
-          "start_ms": 64288,
-          "end_ms": 64838
+          "index": 164,
+          "word": "edificio",
+          "start_ms": 57592,
+          "end_ms": 58192
+        },
+        {
+          "index": 165,
+          "word": "y",
+          "start_ms": 58192,
+          "end_ms": 58292
+        },
+        {
+          "index": 166,
+          "word": "la",
+          "start_ms": 58292,
+          "end_ms": 58392
+        },
+        {
+          "index": 167,
+          "word": "bata",
+          "start_ms": 58392,
+          "end_ms": 58792
+        },
+        {
+          "index": 168,
+          "word": "daban",
+          "start_ms": 58892,
+          "end_ms": 59192
         }
       ]
     },
     {
       "index": 37,
-      "text": "Cuarto",
-      "start_ms": 65700,
-      "end_ms": 66225,
+      "text": "permiso moral.",
+      "start_ms": 59192,
+      "end_ms": 59892,
       "words": [
         {
-          "index": 171,
-          "word": "Cuarto",
-          "start_ms": 65700,
-          "end_ms": 66225
+          "index": 169,
+          "word": "permiso",
+          "start_ms": 59192,
+          "end_ms": 59592
+        },
+        {
+          "index": 170,
+          "word": "moral.",
+          "start_ms": 59592,
+          "end_ms": 59892
         }
       ]
     },
     {
       "index": 38,
-      "text": "Distancia Psicológica y Proximidad",
-      "start_ms": 66450,
-      "end_ms": 68312,
+      "text": "Cuarto,",
+      "start_ms": 60196,
+      "end_ms": 60596,
       "words": [
         {
-          "index": 172,
-          "word": "Distancia",
-          "start_ms": 66450,
-          "end_ms": 66938
-        },
-        {
-          "index": 173,
-          "word": "Psicológica",
-          "start_ms": 66950,
-          "end_ms": 67612
-        },
-        {
-          "index": 174,
-          "word": "y",
-          "start_ms": 67625,
-          "end_ms": 67688
-        },
-        {
-          "index": 175,
-          "word": "Proximidad",
-          "start_ms": 67700,
-          "end_ms": 68312
+          "index": 171,
+          "word": "Cuarto,",
+          "start_ms": 60196,
+          "end_ms": 60596
         }
       ]
     },
     {
       "index": 39,
-      "text": "cuando el maestro debía forzar físicamente",
-      "start_ms": 68575,
-      "end_ms": 70800,
+      "text": "Distancia Psicológica y Proximidad:",
+      "start_ms": 60696,
+      "end_ms": 62396,
       "words": [
         {
-          "index": 176,
-          "word": "cuando",
-          "start_ms": 68575,
-          "end_ms": 68912
+          "index": 172,
+          "word": "Distancia",
+          "start_ms": 60696,
+          "end_ms": 61196
         },
         {
-          "index": 177,
-          "word": "el",
-          "start_ms": 68925,
-          "end_ms": 68975
+          "index": 173,
+          "word": "Psicológica",
+          "start_ms": 61196,
+          "end_ms": 61696
         },
         {
-          "index": 178,
-          "word": "maestro",
-          "start_ms": 68988,
-          "end_ms": 69362
+          "index": 174,
+          "word": "y",
+          "start_ms": 61696,
+          "end_ms": 61796
         },
         {
-          "index": 179,
-          "word": "debía",
-          "start_ms": 69375,
-          "end_ms": 69688
-        },
-        {
-          "index": 180,
-          "word": "forzar",
-          "start_ms": 69700,
-          "end_ms": 70100
-        },
-        {
-          "index": 181,
-          "word": "físicamente",
-          "start_ms": 70112,
-          "end_ms": 70800
+          "index": 175,
+          "word": "Proximidad:",
+          "start_ms": 61796,
+          "end_ms": 62396
         }
       ]
     },
     {
       "index": 40,
-      "text": "la mano del alumno sobre una",
-      "start_ms": 70812,
-      "end_ms": 72100,
+      "text": "cuando el maestro debía forzar físicamente",
+      "start_ms": 62700,
+      "end_ms": 64900,
       "words": [
         {
-          "index": 182,
-          "word": "la",
-          "start_ms": 70812,
-          "end_ms": 70912
+          "index": 176,
+          "word": "cuando",
+          "start_ms": 62700,
+          "end_ms": 62900
         },
         {
-          "index": 183,
-          "word": "mano",
-          "start_ms": 70925,
-          "end_ms": 71150
+          "index": 177,
+          "word": "el",
+          "start_ms": 62900,
+          "end_ms": 63000
         },
         {
-          "index": 184,
-          "word": "del",
-          "start_ms": 71162,
-          "end_ms": 71288
+          "index": 178,
+          "word": "maestro",
+          "start_ms": 63000,
+          "end_ms": 63300
         },
         {
-          "index": 185,
-          "word": "alumno",
-          "start_ms": 71300,
-          "end_ms": 71662
+          "index": 179,
+          "word": "debía",
+          "start_ms": 63300,
+          "end_ms": 63600
         },
         {
-          "index": 186,
-          "word": "sobre",
-          "start_ms": 71675,
-          "end_ms": 71912
+          "index": 180,
+          "word": "forzar",
+          "start_ms": 63600,
+          "end_ms": 64200
         },
         {
-          "index": 187,
-          "word": "una",
-          "start_ms": 71925,
-          "end_ms": 72100
+          "index": 181,
+          "word": "físicamente",
+          "start_ms": 64200,
+          "end_ms": 64900
         }
       ]
     },
     {
       "index": 41,
-      "text": "placa eléctrica",
-      "start_ms": 72112,
-      "end_ms": 72988,
+      "text": "la mano del alumno sobre una",
+      "start_ms": 64900,
+      "end_ms": 66200,
       "words": [
         {
-          "index": 188,
-          "word": "placa",
-          "start_ms": 72112,
-          "end_ms": 72412
+          "index": 182,
+          "word": "la",
+          "start_ms": 64900,
+          "end_ms": 65000
         },
         {
-          "index": 189,
-          "word": "eléctrica",
-          "start_ms": 72425,
-          "end_ms": 72988
+          "index": 183,
+          "word": "mano",
+          "start_ms": 65000,
+          "end_ms": 65200
+        },
+        {
+          "index": 184,
+          "word": "del",
+          "start_ms": 65200,
+          "end_ms": 65300
+        },
+        {
+          "index": 185,
+          "word": "alumno",
+          "start_ms": 65300,
+          "end_ms": 65700
+        },
+        {
+          "index": 186,
+          "word": "sobre",
+          "start_ms": 65700,
+          "end_ms": 65900
+        },
+        {
+          "index": 187,
+          "word": "una",
+          "start_ms": 65900,
+          "end_ms": 66200
         }
       ]
     },
     {
       "index": 42,
-      "text": "la obediencia cayó al treinta por",
-      "start_ms": 73262,
-      "end_ms": 74988,
+      "text": "placa eléctrica,",
+      "start_ms": 66200,
+      "end_ms": 67100,
       "words": [
         {
-          "index": 190,
-          "word": "la",
-          "start_ms": 73262,
-          "end_ms": 73512
+          "index": 188,
+          "word": "placa",
+          "start_ms": 66200,
+          "end_ms": 66500
         },
         {
-          "index": 191,
-          "word": "obediencia",
-          "start_ms": 73525,
-          "end_ms": 74075
-        },
-        {
-          "index": 192,
-          "word": "cayó",
-          "start_ms": 74088,
-          "end_ms": 74350
-        },
-        {
-          "index": 193,
-          "word": "al",
-          "start_ms": 74362,
-          "end_ms": 74462
-        },
-        {
-          "index": 194,
-          "word": "treinta",
-          "start_ms": 74475,
-          "end_ms": 74800
-        },
-        {
-          "index": 195,
-          "word": "por",
-          "start_ms": 74812,
-          "end_ms": 74988
+          "index": 189,
+          "word": "eléctrica,",
+          "start_ms": 66500,
+          "end_ms": 67100
         }
       ]
     },
     {
       "index": 43,
-      "text": "ciento",
-      "start_ms": 75000,
-      "end_ms": 75562,
+      "text": "la obediencia cayó al treinta por",
+      "start_ms": 67200,
+      "end_ms": 68561,
       "words": [
         {
-          "index": 196,
-          "word": "ciento",
-          "start_ms": 75000,
-          "end_ms": 75562
+          "index": 190,
+          "word": "la",
+          "start_ms": 67200,
+          "end_ms": 67250
+        },
+        {
+          "index": 191,
+          "word": "obediencia",
+          "start_ms": 67200,
+          "end_ms": 67800
+        },
+        {
+          "index": 192,
+          "word": "cayó",
+          "start_ms": 67800,
+          "end_ms": 68000
+        },
+        {
+          "index": 193,
+          "word": "al",
+          "start_ms": 68000,
+          "end_ms": 68100
+        },
+        {
+          "index": 194,
+          "word": "treinta",
+          "start_ms": 68100,
+          "end_ms": 68419
+        },
+        {
+          "index": 195,
+          "word": "por",
+          "start_ms": 68429,
+          "end_ms": 68561
         }
       ]
     },
     {
       "index": 44,
-      "text": "Y cuando dos compañeros cómplices se",
-      "start_ms": 76425,
-      "end_ms": 78288,
+      "text": "ciento.",
+      "start_ms": 68571,
+      "end_ms": 68900,
       "words": [
         {
-          "index": 197,
-          "word": "Y",
-          "start_ms": 76425,
-          "end_ms": 76600
-        },
-        {
-          "index": 198,
-          "word": "cuando",
-          "start_ms": 76612,
-          "end_ms": 76900
-        },
-        {
-          "index": 199,
-          "word": "dos",
-          "start_ms": 76912,
-          "end_ms": 77100
-        },
-        {
-          "index": 200,
-          "word": "compañeros",
-          "start_ms": 77112,
-          "end_ms": 77650
-        },
-        {
-          "index": 201,
-          "word": "cómplices",
-          "start_ms": 77662,
-          "end_ms": 78175
-        },
-        {
-          "index": 202,
-          "word": "se",
-          "start_ms": 78188,
-          "end_ms": 78288
+          "index": 196,
+          "word": "ciento.",
+          "start_ms": 68571,
+          "end_ms": 68900
         }
       ]
     },
     {
       "index": 45,
-      "text": "negaban a continuar delante del participante",
-      "start_ms": 78300,
-      "end_ms": 80512,
+      "text": "Y cuando dos compañeros cómplices se",
+      "start_ms": 69204,
+      "end_ms": 70904,
       "words": [
         {
-          "index": 203,
-          "word": "negaban",
-          "start_ms": 78300,
-          "end_ms": 78662
+          "index": 197,
+          "word": "Y",
+          "start_ms": 69204,
+          "end_ms": 69304
         },
         {
-          "index": 204,
-          "word": "a",
-          "start_ms": 78675,
-          "end_ms": 78725
+          "index": 198,
+          "word": "cuando",
+          "start_ms": 69304,
+          "end_ms": 69504
         },
         {
-          "index": 205,
-          "word": "continuar",
-          "start_ms": 78725,
-          "end_ms": 79225
+          "index": 199,
+          "word": "dos",
+          "start_ms": 69504,
+          "end_ms": 69704
         },
         {
-          "index": 206,
-          "word": "delante",
-          "start_ms": 79238,
-          "end_ms": 79600
+          "index": 200,
+          "word": "compañeros",
+          "start_ms": 69704,
+          "end_ms": 70204
         },
         {
-          "index": 207,
-          "word": "del",
-          "start_ms": 79612,
-          "end_ms": 79750
+          "index": 201,
+          "word": "cómplices",
+          "start_ms": 70204,
+          "end_ms": 70804
         },
         {
-          "index": 208,
-          "word": "participante",
-          "start_ms": 79762,
-          "end_ms": 80512
+          "index": 202,
+          "word": "se",
+          "start_ms": 70804,
+          "end_ms": 70904
         }
       ]
     },
     {
       "index": 46,
-      "text": "el noventa por ciento también se",
-      "start_ms": 80825,
-      "end_ms": 82525,
+      "text": "negaban a continuar delante del participante,",
+      "start_ms": 70904,
+      "end_ms": 73204,
       "words": [
         {
-          "index": 209,
-          "word": "el",
-          "start_ms": 80825,
-          "end_ms": 81050
+          "index": 203,
+          "word": "negaban",
+          "start_ms": 70904,
+          "end_ms": 71304
         },
         {
-          "index": 210,
-          "word": "noventa",
-          "start_ms": 81062,
-          "end_ms": 81475
+          "index": 204,
+          "word": "a",
+          "start_ms": 71304,
+          "end_ms": 71404
         },
         {
-          "index": 211,
-          "word": "por",
-          "start_ms": 81488,
-          "end_ms": 81675
+          "index": 205,
+          "word": "continuar",
+          "start_ms": 71404,
+          "end_ms": 71804
         },
         {
-          "index": 212,
-          "word": "ciento",
-          "start_ms": 81688,
-          "end_ms": 82012
+          "index": 206,
+          "word": "delante",
+          "start_ms": 71804,
+          "end_ms": 72204
         },
         {
-          "index": 213,
-          "word": "también",
-          "start_ms": 82025,
-          "end_ms": 82400
+          "index": 207,
+          "word": "del",
+          "start_ms": 72204,
+          "end_ms": 72404
         },
         {
-          "index": 214,
-          "word": "se",
-          "start_ms": 82412,
-          "end_ms": 82525
+          "index": 208,
+          "word": "participante,",
+          "start_ms": 72404,
+          "end_ms": 73204
         }
       ]
     },
     {
       "index": 47,
-      "text": "rebelaba",
-      "start_ms": 82538,
-      "end_ms": 83212,
+      "text": "el noventa por ciento también se",
+      "start_ms": 73404,
+      "end_ms": 75104,
       "words": [
         {
-          "index": 215,
-          "word": "rebelaba",
-          "start_ms": 82538,
-          "end_ms": 83212
+          "index": 209,
+          "word": "el",
+          "start_ms": 73404,
+          "end_ms": 73604
+        },
+        {
+          "index": 210,
+          "word": "noventa",
+          "start_ms": 73604,
+          "end_ms": 73988
+        },
+        {
+          "index": 211,
+          "word": "por",
+          "start_ms": 73998,
+          "end_ms": 74156
+        },
+        {
+          "index": 212,
+          "word": "ciento",
+          "start_ms": 74166,
+          "end_ms": 74504
+        },
+        {
+          "index": 213,
+          "word": "también",
+          "start_ms": 74504,
+          "end_ms": 74904
+        },
+        {
+          "index": 214,
+          "word": "se",
+          "start_ms": 74904,
+          "end_ms": 75104
         }
       ]
     },
     {
       "index": 48,
-      "text": "Ver a una sola persona desobedecer",
-      "start_ms": 84075,
-      "end_ms": 85988,
+      "text": "rebelaba.",
+      "start_ms": 75104,
+      "end_ms": 75604,
       "words": [
         {
-          "index": 216,
-          "word": "Ver",
-          "start_ms": 84075,
-          "end_ms": 84362
-        },
-        {
-          "index": 217,
-          "word": "a",
-          "start_ms": 84375,
-          "end_ms": 84425
-        },
-        {
-          "index": 218,
-          "word": "una",
-          "start_ms": 84425,
-          "end_ms": 84588
-        },
-        {
-          "index": 219,
-          "word": "sola",
-          "start_ms": 84600,
-          "end_ms": 84888
-        },
-        {
-          "index": 220,
-          "word": "persona",
-          "start_ms": 84900,
-          "end_ms": 85325
-        },
-        {
-          "index": 221,
-          "word": "desobedecer",
-          "start_ms": 85338,
-          "end_ms": 85988
+          "index": 215,
+          "word": "rebelaba.",
+          "start_ms": 75104,
+          "end_ms": 75604
         }
       ]
     },
     {
       "index": 49,
-      "text": "rompe el hechizo",
-      "start_ms": 86000,
-      "end_ms": 87012,
+      "text": "Ver a una sola persona desobedecer",
+      "start_ms": 75908,
+      "end_ms": 77908,
+      "words": [
+        {
+          "index": 216,
+          "word": "Ver",
+          "start_ms": 75908,
+          "end_ms": 76008
+        },
+        {
+          "index": 217,
+          "word": "a",
+          "start_ms": 76008,
+          "end_ms": 76108
+        },
+        {
+          "index": 218,
+          "word": "una",
+          "start_ms": 76108,
+          "end_ms": 76308
+        },
+        {
+          "index": 219,
+          "word": "sola",
+          "start_ms": 76308,
+          "end_ms": 76608
+        },
+        {
+          "index": 220,
+          "word": "persona",
+          "start_ms": 76608,
+          "end_ms": 77108
+        },
+        {
+          "index": 221,
+          "word": "desobedecer",
+          "start_ms": 77108,
+          "end_ms": 77908
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "text": "rompe el hechizo.",
+      "start_ms": 78008,
+      "end_ms": 78908,
       "words": [
         {
           "index": 222,
           "word": "rompe",
-          "start_ms": 86000,
-          "end_ms": 86288
+          "start_ms": 78008,
+          "end_ms": 78408
         },
         {
           "index": 223,
           "word": "el",
-          "start_ms": 86300,
-          "end_ms": 86375
+          "start_ms": 78408,
+          "end_ms": 78508
         },
         {
           "index": 224,
-          "word": "hechizo",
-          "start_ms": 86388,
-          "end_ms": 87012
+          "word": "hechizo.",
+          "start_ms": 78508,
+          "end_ms": 78908
         }
       ]
     }

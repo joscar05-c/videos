@@ -19,7 +19,7 @@
     .slip-role { font-family: "IBM Plex Mono", monospace; font-size: 32px; font-weight: 700; color: #9e2a2b; }
   </style>
   <div id="root" data-composition-id="scene-rigged" data-width="1920" data-height="1080">
-    <div id="c1r-clip" class="clip" data-start="0" data-duration="29.4" data-track-index="0">
+    <div id="c1r-clip" class="clip" data-start="0" data-duration="26.7" data-track-index="0">
       <div id="c1r-stage" class="stage">
         <div class="top-bar">
           <span class="mono-tag">PROTOCOLO DE ASIGNACIÓN · SORTEO AMAÑADO</span>
@@ -46,10 +46,10 @@
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#c1r-stage", { opacity: 0.88, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
-    tl.fromTo("#c1r-slip-a, #c1r-slip-b", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.2, ease: "power3.out" }, 13.4);
-    tl.fromTo("#c1r-fake", { opacity: 0.2, scale: 0.9 }, { opacity: 1, scale: 1.06, duration: 0.5, ease: "power3.out" }, 19.8);
-    tl.fromTo("#c1r-badge", { opacity: 0.25 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 25.8);
-    tl.to("#c1r-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 29.22);
+    tl.fromTo("#c1r-slip-a, #c1r-slip-b", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.45, stagger: 0.2, ease: "power3.out" }, 12.17);
+    tl.fromTo("#c1r-fake", { opacity: 0.2, scale: 0.9 }, { opacity: 1, scale: 1.06, duration: 0.5, ease: "power3.out" }, 17.98);
+    tl.fromTo("#c1r-badge", { opacity: 0.25 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 23.43);
+    tl.to("#c1r-stage", { opacity: 0.18, duration: 0.15, ease: "power2.in" }, 26.52);
     window.__timelines = window.__timelines || {};
     window.__timelines["scene-rigged"] = tl;
   </script>

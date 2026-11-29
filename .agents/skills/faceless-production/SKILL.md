@@ -19,12 +19,14 @@ Follow this 8-stage deterministic workflow for every new video in `projects/<pro
 ## 3. Narration & Timings (`studio/tts.py`)
 ```powershell
 .venv\Scripts\python.exe studio/tts.py `
+  --engine auto `
   --file projects/<slug>/script.txt `
   --preset psico-es-grave `
   --out-audio projects/<slug>/assets/voice.mp3 `
   --out-srt projects/<slug>/subtitles.srt `
   --out-timings projects/<slug>/timings.json
 ```
+(`--engine auto` uses `gemini-3.8-flash-tts` + `gemini-3.5-transcribe` word alignment when `GEMINI_API_KEY` is in `.env`, or falls back to `edge-tts` with `studio/pronunciation.json` + automatic pause trimming.)
 Read `timings.json` (`duration_sec`, `cues`, `words`) so every scene cut and caption cue locks directly to the spoken audio.
 
 ## 4. Style Selection (`studio/style_catalog.py`)
