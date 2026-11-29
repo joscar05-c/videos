@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:01,200
+Nadie entra a una
+
+2
+00:00:01,200 --> 00:00:03,000
+habitación dispuesto a hacer
+
+3
+00:00:03,000 --> 00:00:03,900
+daño de golpe.
+
+4
+00:00:04,204 --> 00:00:05,204
+En el experimento de
+
+5
+00:00:05,204 --> 00:00:06,204
+Stanley Milgram,
+
+6
+00:00:06,304 --> 00:00:08,404
+ningún participante empezó dando
+
+7
+00:00:08,404 --> 00:00:10,304
+cuatrocientos cincuenta voltios.
+
+8
+00:00:10,608 --> 00:00:12,008
+Empezaron con quince,
+
+9
+00:00:12,192 --> 00:00:13,392
+apenas un cosquilleo;
+
+10
+00:00:13,696 --> 00:00:14,886
+luego treinta,
+
+11
+00:00:14,896 --> 00:00:16,209
+cuarenta y cinco y
+
+12
+00:00:16,194 --> 00:00:16,480
+sesenta.
+
+13
+00:00:16,784 --> 00:00:17,984
+El truco fue dividir
+
+14
+00:00:17,984 --> 00:00:19,184
+la obediencia en treinta
+
+15
+00:00:19,184 --> 00:00:20,884
+escalones diminutos de solo
+
+16
+00:00:20,884 --> 00:00:21,784
+quince voltios.
+
+17
+00:00:22,088 --> 00:00:23,088
+Si abrimos la máquina,
+
+18
+00:00:23,272 --> 00:00:24,472
+adentro ni siquiera había
+
+19
+00:00:24,472 --> 00:00:25,772
+un transformador letal,
+
+20
+00:00:25,956 --> 00:00:27,356
+sino un circuito falso
+
+21
+00:00:27,356 --> 00:00:28,656
+diseñado para medir tu
+
+22
+00:00:28,656 --> 00:00:29,056
+mente.
+
+23
+00:00:29,360 --> 00:00:30,560
+Así funciona hoy la
+
+24
+00:00:30,560 --> 00:00:32,360
+trampa del compromiso escalonado;
+
+25
+00:00:32,664 --> 00:00:34,364
+descubre cómo romperla en
+
+26
+00:00:34,364 --> 00:00:35,464
+el video relacionado.

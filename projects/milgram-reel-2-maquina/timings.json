@@ -1,0 +1,1255 @@
+{
+  "engine": "gemini",
+  "preset": "psico-es-narrador",
+  "voice": "Charon",
+  "rate": "gemini-natural",
+  "pitch": "gemini-natural",
+  "trim_pauses": true,
+  "duration_sec": 35.846,
+  "word_count": 86,
+  "cue_count": 26,
+  "words": [
+    {
+      "index": 0,
+      "word": "Nadie",
+      "start_ms": 0,
+      "end_ms": 600
+    },
+    {
+      "index": 1,
+      "word": "entra",
+      "start_ms": 600,
+      "end_ms": 900
+    },
+    {
+      "index": 2,
+      "word": "a",
+      "start_ms": 900,
+      "end_ms": 950
+    },
+    {
+      "index": 3,
+      "word": "una",
+      "start_ms": 900,
+      "end_ms": 1200
+    },
+    {
+      "index": 4,
+      "word": "habitación",
+      "start_ms": 1200,
+      "end_ms": 1800
+    },
+    {
+      "index": 5,
+      "word": "dispuesto",
+      "start_ms": 1800,
+      "end_ms": 2600
+    },
+    {
+      "index": 6,
+      "word": "a",
+      "start_ms": 2600,
+      "end_ms": 2650
+    },
+    {
+      "index": 7,
+      "word": "hacer",
+      "start_ms": 2600,
+      "end_ms": 3000
+    },
+    {
+      "index": 8,
+      "word": "daño",
+      "start_ms": 3000,
+      "end_ms": 3400
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "start_ms": 3400,
+      "end_ms": 3500
+    },
+    {
+      "index": 10,
+      "word": "golpe.",
+      "start_ms": 3500,
+      "end_ms": 3900
+    },
+    {
+      "index": 11,
+      "word": "En",
+      "start_ms": 4204,
+      "end_ms": 4304
+    },
+    {
+      "index": 12,
+      "word": "el",
+      "start_ms": 4304,
+      "end_ms": 4404
+    },
+    {
+      "index": 13,
+      "word": "experimento",
+      "start_ms": 4404,
+      "end_ms": 5104
+    },
+    {
+      "index": 14,
+      "word": "de",
+      "start_ms": 5104,
+      "end_ms": 5204
+    },
+    {
+      "index": 15,
+      "word": "Stanley",
+      "start_ms": 5204,
+      "end_ms": 5604
+    },
+    {
+      "index": 16,
+      "word": "Milgram,",
+      "start_ms": 5604,
+      "end_ms": 6204
+    },
+    {
+      "index": 17,
+      "word": "ningún",
+      "start_ms": 6304,
+      "end_ms": 6904
+    },
+    {
+      "index": 18,
+      "word": "participante",
+      "start_ms": 6904,
+      "end_ms": 7704
+    },
+    {
+      "index": 19,
+      "word": "empezó",
+      "start_ms": 7704,
+      "end_ms": 8004
+    },
+    {
+      "index": 20,
+      "word": "dando",
+      "start_ms": 8004,
+      "end_ms": 8404
+    },
+    {
+      "index": 21,
+      "word": "cuatrocientos",
+      "start_ms": 8404,
+      "end_ms": 9221
+    },
+    {
+      "index": 22,
+      "word": "cincuenta",
+      "start_ms": 9231,
+      "end_ms": 9804
+    },
+    {
+      "index": 23,
+      "word": "voltios.",
+      "start_ms": 9804,
+      "end_ms": 10304
+    },
+    {
+      "index": 24,
+      "word": "Empezaron",
+      "start_ms": 10608,
+      "end_ms": 11208
+    },
+    {
+      "index": 25,
+      "word": "con",
+      "start_ms": 11208,
+      "end_ms": 11508
+    },
+    {
+      "index": 26,
+      "word": "quince,",
+      "start_ms": 11508,
+      "end_ms": 12008
+    },
+    {
+      "index": 27,
+      "word": "apenas",
+      "start_ms": 12192,
+      "end_ms": 12592
+    },
+    {
+      "index": 28,
+      "word": "un",
+      "start_ms": 12592,
+      "end_ms": 12692
+    },
+    {
+      "index": 29,
+      "word": "cosquilleo;",
+      "start_ms": 12692,
+      "end_ms": 13392
+    },
+    {
+      "index": 30,
+      "word": "luego",
+      "start_ms": 13696,
+      "end_ms": 13996
+    },
+    {
+      "index": 31,
+      "word": "treinta,",
+      "start_ms": 13996,
+      "end_ms": 14886
+    },
+    {
+      "index": 32,
+      "word": "cuarenta",
+      "start_ms": 14896,
+      "end_ms": 15796
+    },
+    {
+      "index": 33,
+      "word": "y",
+      "start_ms": 15880,
+      "end_ms": 15980
+    },
+    {
+      "index": 34,
+      "word": "cinco",
+      "start_ms": 15980,
+      "end_ms": 16149
+    },
+    {
+      "index": 35,
+      "word": "y",
+      "start_ms": 16159,
+      "end_ms": 16209
+    },
+    {
+      "index": 36,
+      "word": "sesenta.",
+      "start_ms": 16194,
+      "end_ms": 16480
+    },
+    {
+      "index": 37,
+      "word": "El",
+      "start_ms": 16784,
+      "end_ms": 16984
+    },
+    {
+      "index": 38,
+      "word": "truco",
+      "start_ms": 16984,
+      "end_ms": 17284
+    },
+    {
+      "index": 39,
+      "word": "fue",
+      "start_ms": 17284,
+      "end_ms": 17484
+    },
+    {
+      "index": 40,
+      "word": "dividir",
+      "start_ms": 17484,
+      "end_ms": 17984
+    },
+    {
+      "index": 41,
+      "word": "la",
+      "start_ms": 17984,
+      "end_ms": 18084
+    },
+    {
+      "index": 42,
+      "word": "obediencia",
+      "start_ms": 18084,
+      "end_ms": 18584
+    },
+    {
+      "index": 43,
+      "word": "en",
+      "start_ms": 18584,
+      "end_ms": 18784
+    },
+    {
+      "index": 44,
+      "word": "treinta",
+      "start_ms": 18784,
+      "end_ms": 19184
+    },
+    {
+      "index": 45,
+      "word": "escalones",
+      "start_ms": 19184,
+      "end_ms": 19784
+    },
+    {
+      "index": 46,
+      "word": "diminutos",
+      "start_ms": 19784,
+      "end_ms": 20384
+    },
+    {
+      "index": 47,
+      "word": "de",
+      "start_ms": 20384,
+      "end_ms": 20584
+    },
+    {
+      "index": 48,
+      "word": "solo",
+      "start_ms": 20584,
+      "end_ms": 20884
+    },
+    {
+      "index": 49,
+      "word": "quince",
+      "start_ms": 20884,
+      "end_ms": 21284
+    },
+    {
+      "index": 50,
+      "word": "voltios.",
+      "start_ms": 21284,
+      "end_ms": 21784
+    },
+    {
+      "index": 51,
+      "word": "Si",
+      "start_ms": 22088,
+      "end_ms": 22188
+    },
+    {
+      "index": 52,
+      "word": "abrimos",
+      "start_ms": 22188,
+      "end_ms": 22588
+    },
+    {
+      "index": 53,
+      "word": "la",
+      "start_ms": 22588,
+      "end_ms": 22688
+    },
+    {
+      "index": 54,
+      "word": "máquina,",
+      "start_ms": 22688,
+      "end_ms": 23088
+    },
+    {
+      "index": 55,
+      "word": "adentro",
+      "start_ms": 23272,
+      "end_ms": 23772
+    },
+    {
+      "index": 56,
+      "word": "ni",
+      "start_ms": 23772,
+      "end_ms": 23872
+    },
+    {
+      "index": 57,
+      "word": "siquiera",
+      "start_ms": 23872,
+      "end_ms": 24272
+    },
+    {
+      "index": 58,
+      "word": "había",
+      "start_ms": 24272,
+      "end_ms": 24472
+    },
+    {
+      "index": 59,
+      "word": "un",
+      "start_ms": 24472,
+      "end_ms": 24672
+    },
+    {
+      "index": 60,
+      "word": "transformador",
+      "start_ms": 24672,
+      "end_ms": 25372
+    },
+    {
+      "index": 61,
+      "word": "letal,",
+      "start_ms": 25372,
+      "end_ms": 25772
+    },
+    {
+      "index": 62,
+      "word": "sino",
+      "start_ms": 25956,
+      "end_ms": 26256
+    },
+    {
+      "index": 63,
+      "word": "un",
+      "start_ms": 26256,
+      "end_ms": 26356
+    },
+    {
+      "index": 64,
+      "word": "circuito",
+      "start_ms": 26356,
+      "end_ms": 26856
+    },
+    {
+      "index": 65,
+      "word": "falso",
+      "start_ms": 26856,
+      "end_ms": 27356
+    },
+    {
+      "index": 66,
+      "word": "diseñado",
+      "start_ms": 27356,
+      "end_ms": 27956
+    },
+    {
+      "index": 67,
+      "word": "para",
+      "start_ms": 27956,
+      "end_ms": 28256
+    },
+    {
+      "index": 68,
+      "word": "medir",
+      "start_ms": 28256,
+      "end_ms": 28556
+    },
+    {
+      "index": 69,
+      "word": "tu",
+      "start_ms": 28556,
+      "end_ms": 28656
+    },
+    {
+      "index": 70,
+      "word": "mente.",
+      "start_ms": 28656,
+      "end_ms": 29056
+    },
+    {
+      "index": 71,
+      "word": "Así",
+      "start_ms": 29360,
+      "end_ms": 29660
+    },
+    {
+      "index": 72,
+      "word": "funciona",
+      "start_ms": 29660,
+      "end_ms": 30160
+    },
+    {
+      "index": 73,
+      "word": "hoy",
+      "start_ms": 30160,
+      "end_ms": 30360
+    },
+    {
+      "index": 74,
+      "word": "la",
+      "start_ms": 30360,
+      "end_ms": 30560
+    },
+    {
+      "index": 75,
+      "word": "trampa",
+      "start_ms": 30560,
+      "end_ms": 30960
+    },
+    {
+      "index": 76,
+      "word": "del",
+      "start_ms": 30960,
+      "end_ms": 31160
+    },
+    {
+      "index": 77,
+      "word": "compromiso",
+      "start_ms": 31160,
+      "end_ms": 31760
+    },
+    {
+      "index": 78,
+      "word": "escalonado;",
+      "start_ms": 31760,
+      "end_ms": 32360
+    },
+    {
+      "index": 79,
+      "word": "descubre",
+      "start_ms": 32664,
+      "end_ms": 33064
+    },
+    {
+      "index": 80,
+      "word": "cómo",
+      "start_ms": 33064,
+      "end_ms": 33364
+    },
+    {
+      "index": 81,
+      "word": "romperla",
+      "start_ms": 33364,
+      "end_ms": 34064
+    },
+    {
+      "index": 82,
+      "word": "en",
+      "start_ms": 34164,
+      "end_ms": 34364
+    },
+    {
+      "index": 83,
+      "word": "el",
+      "start_ms": 34364,
+      "end_ms": 34464
+    },
+    {
+      "index": 84,
+      "word": "video",
+      "start_ms": 34464,
+      "end_ms": 34864
+    },
+    {
+      "index": 85,
+      "word": "relacionado.",
+      "start_ms": 34864,
+      "end_ms": 35464
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "Nadie entra a una",
+      "start_ms": 0,
+      "end_ms": 1200,
+      "words": [
+        {
+          "index": 0,
+          "word": "Nadie",
+          "start_ms": 0,
+          "end_ms": 600
+        },
+        {
+          "index": 1,
+          "word": "entra",
+          "start_ms": 600,
+          "end_ms": 900
+        },
+        {
+          "index": 2,
+          "word": "a",
+          "start_ms": 900,
+          "end_ms": 950
+        },
+        {
+          "index": 3,
+          "word": "una",
+          "start_ms": 900,
+          "end_ms": 1200
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "habitación dispuesto a hacer",
+      "start_ms": 1200,
+      "end_ms": 3000,
+      "words": [
+        {
+          "index": 4,
+          "word": "habitación",
+          "start_ms": 1200,
+          "end_ms": 1800
+        },
+        {
+          "index": 5,
+          "word": "dispuesto",
+          "start_ms": 1800,
+          "end_ms": 2600
+        },
+        {
+          "index": 6,
+          "word": "a",
+          "start_ms": 2600,
+          "end_ms": 2650
+        },
+        {
+          "index": 7,
+          "word": "hacer",
+          "start_ms": 2600,
+          "end_ms": 3000
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "daño de golpe.",
+      "start_ms": 3000,
+      "end_ms": 3900,
+      "words": [
+        {
+          "index": 8,
+          "word": "daño",
+          "start_ms": 3000,
+          "end_ms": 3400
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "start_ms": 3400,
+          "end_ms": 3500
+        },
+        {
+          "index": 10,
+          "word": "golpe.",
+          "start_ms": 3500,
+          "end_ms": 3900
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "En el experimento de",
+      "start_ms": 4204,
+      "end_ms": 5204,
+      "words": [
+        {
+          "index": 11,
+          "word": "En",
+          "start_ms": 4204,
+          "end_ms": 4304
+        },
+        {
+          "index": 12,
+          "word": "el",
+          "start_ms": 4304,
+          "end_ms": 4404
+        },
+        {
+          "index": 13,
+          "word": "experimento",
+          "start_ms": 4404,
+          "end_ms": 5104
+        },
+        {
+          "index": 14,
+          "word": "de",
+          "start_ms": 5104,
+          "end_ms": 5204
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Stanley Milgram,",
+      "start_ms": 5204,
+      "end_ms": 6204,
+      "words": [
+        {
+          "index": 15,
+          "word": "Stanley",
+          "start_ms": 5204,
+          "end_ms": 5604
+        },
+        {
+          "index": 16,
+          "word": "Milgram,",
+          "start_ms": 5604,
+          "end_ms": 6204
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "ningún participante empezó dando",
+      "start_ms": 6304,
+      "end_ms": 8404,
+      "words": [
+        {
+          "index": 17,
+          "word": "ningún",
+          "start_ms": 6304,
+          "end_ms": 6904
+        },
+        {
+          "index": 18,
+          "word": "participante",
+          "start_ms": 6904,
+          "end_ms": 7704
+        },
+        {
+          "index": 19,
+          "word": "empezó",
+          "start_ms": 7704,
+          "end_ms": 8004
+        },
+        {
+          "index": 20,
+          "word": "dando",
+          "start_ms": 8004,
+          "end_ms": 8404
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "cuatrocientos cincuenta voltios.",
+      "start_ms": 8404,
+      "end_ms": 10304,
+      "words": [
+        {
+          "index": 21,
+          "word": "cuatrocientos",
+          "start_ms": 8404,
+          "end_ms": 9221
+        },
+        {
+          "index": 22,
+          "word": "cincuenta",
+          "start_ms": 9231,
+          "end_ms": 9804
+        },
+        {
+          "index": 23,
+          "word": "voltios.",
+          "start_ms": 9804,
+          "end_ms": 10304
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Empezaron con quince,",
+      "start_ms": 10608,
+      "end_ms": 12008,
+      "words": [
+        {
+          "index": 24,
+          "word": "Empezaron",
+          "start_ms": 10608,
+          "end_ms": 11208
+        },
+        {
+          "index": 25,
+          "word": "con",
+          "start_ms": 11208,
+          "end_ms": 11508
+        },
+        {
+          "index": 26,
+          "word": "quince,",
+          "start_ms": 11508,
+          "end_ms": 12008
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "apenas un cosquilleo;",
+      "start_ms": 12192,
+      "end_ms": 13392,
+      "words": [
+        {
+          "index": 27,
+          "word": "apenas",
+          "start_ms": 12192,
+          "end_ms": 12592
+        },
+        {
+          "index": 28,
+          "word": "un",
+          "start_ms": 12592,
+          "end_ms": 12692
+        },
+        {
+          "index": 29,
+          "word": "cosquilleo;",
+          "start_ms": 12692,
+          "end_ms": 13392
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "luego treinta,",
+      "start_ms": 13696,
+      "end_ms": 14886,
+      "words": [
+        {
+          "index": 30,
+          "word": "luego",
+          "start_ms": 13696,
+          "end_ms": 13996
+        },
+        {
+          "index": 31,
+          "word": "treinta,",
+          "start_ms": 13996,
+          "end_ms": 14886
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "cuarenta y cinco y",
+      "start_ms": 14896,
+      "end_ms": 16209,
+      "words": [
+        {
+          "index": 32,
+          "word": "cuarenta",
+          "start_ms": 14896,
+          "end_ms": 15796
+        },
+        {
+          "index": 33,
+          "word": "y",
+          "start_ms": 15880,
+          "end_ms": 15980
+        },
+        {
+          "index": 34,
+          "word": "cinco",
+          "start_ms": 15980,
+          "end_ms": 16149
+        },
+        {
+          "index": 35,
+          "word": "y",
+          "start_ms": 16159,
+          "end_ms": 16209
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "sesenta.",
+      "start_ms": 16194,
+      "end_ms": 16480,
+      "words": [
+        {
+          "index": 36,
+          "word": "sesenta.",
+          "start_ms": 16194,
+          "end_ms": 16480
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "El truco fue dividir",
+      "start_ms": 16784,
+      "end_ms": 17984,
+      "words": [
+        {
+          "index": 37,
+          "word": "El",
+          "start_ms": 16784,
+          "end_ms": 16984
+        },
+        {
+          "index": 38,
+          "word": "truco",
+          "start_ms": 16984,
+          "end_ms": 17284
+        },
+        {
+          "index": 39,
+          "word": "fue",
+          "start_ms": 17284,
+          "end_ms": 17484
+        },
+        {
+          "index": 40,
+          "word": "dividir",
+          "start_ms": 17484,
+          "end_ms": 17984
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "la obediencia en treinta",
+      "start_ms": 17984,
+      "end_ms": 19184,
+      "words": [
+        {
+          "index": 41,
+          "word": "la",
+          "start_ms": 17984,
+          "end_ms": 18084
+        },
+        {
+          "index": 42,
+          "word": "obediencia",
+          "start_ms": 18084,
+          "end_ms": 18584
+        },
+        {
+          "index": 43,
+          "word": "en",
+          "start_ms": 18584,
+          "end_ms": 18784
+        },
+        {
+          "index": 44,
+          "word": "treinta",
+          "start_ms": 18784,
+          "end_ms": 19184
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "escalones diminutos de solo",
+      "start_ms": 19184,
+      "end_ms": 20884,
+      "words": [
+        {
+          "index": 45,
+          "word": "escalones",
+          "start_ms": 19184,
+          "end_ms": 19784
+        },
+        {
+          "index": 46,
+          "word": "diminutos",
+          "start_ms": 19784,
+          "end_ms": 20384
+        },
+        {
+          "index": 47,
+          "word": "de",
+          "start_ms": 20384,
+          "end_ms": 20584
+        },
+        {
+          "index": 48,
+          "word": "solo",
+          "start_ms": 20584,
+          "end_ms": 20884
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "quince voltios.",
+      "start_ms": 20884,
+      "end_ms": 21784,
+      "words": [
+        {
+          "index": 49,
+          "word": "quince",
+          "start_ms": 20884,
+          "end_ms": 21284
+        },
+        {
+          "index": 50,
+          "word": "voltios.",
+          "start_ms": 21284,
+          "end_ms": 21784
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Si abrimos la máquina,",
+      "start_ms": 22088,
+      "end_ms": 23088,
+      "words": [
+        {
+          "index": 51,
+          "word": "Si",
+          "start_ms": 22088,
+          "end_ms": 22188
+        },
+        {
+          "index": 52,
+          "word": "abrimos",
+          "start_ms": 22188,
+          "end_ms": 22588
+        },
+        {
+          "index": 53,
+          "word": "la",
+          "start_ms": 22588,
+          "end_ms": 22688
+        },
+        {
+          "index": 54,
+          "word": "máquina,",
+          "start_ms": 22688,
+          "end_ms": 23088
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "adentro ni siquiera había",
+      "start_ms": 23272,
+      "end_ms": 24472,
+      "words": [
+        {
+          "index": 55,
+          "word": "adentro",
+          "start_ms": 23272,
+          "end_ms": 23772
+        },
+        {
+          "index": 56,
+          "word": "ni",
+          "start_ms": 23772,
+          "end_ms": 23872
+        },
+        {
+          "index": 57,
+          "word": "siquiera",
+          "start_ms": 23872,
+          "end_ms": 24272
+        },
+        {
+          "index": 58,
+          "word": "había",
+          "start_ms": 24272,
+          "end_ms": 24472
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "un transformador letal,",
+      "start_ms": 24472,
+      "end_ms": 25772,
+      "words": [
+        {
+          "index": 59,
+          "word": "un",
+          "start_ms": 24472,
+          "end_ms": 24672
+        },
+        {
+          "index": 60,
+          "word": "transformador",
+          "start_ms": 24672,
+          "end_ms": 25372
+        },
+        {
+          "index": 61,
+          "word": "letal,",
+          "start_ms": 25372,
+          "end_ms": 25772
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "sino un circuito falso",
+      "start_ms": 25956,
+      "end_ms": 27356,
+      "words": [
+        {
+          "index": 62,
+          "word": "sino",
+          "start_ms": 25956,
+          "end_ms": 26256
+        },
+        {
+          "index": 63,
+          "word": "un",
+          "start_ms": 26256,
+          "end_ms": 26356
+        },
+        {
+          "index": 64,
+          "word": "circuito",
+          "start_ms": 26356,
+          "end_ms": 26856
+        },
+        {
+          "index": 65,
+          "word": "falso",
+          "start_ms": 26856,
+          "end_ms": 27356
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "diseñado para medir tu",
+      "start_ms": 27356,
+      "end_ms": 28656,
+      "words": [
+        {
+          "index": 66,
+          "word": "diseñado",
+          "start_ms": 27356,
+          "end_ms": 27956
+        },
+        {
+          "index": 67,
+          "word": "para",
+          "start_ms": 27956,
+          "end_ms": 28256
+        },
+        {
+          "index": 68,
+          "word": "medir",
+          "start_ms": 28256,
+          "end_ms": 28556
+        },
+        {
+          "index": 69,
+          "word": "tu",
+          "start_ms": 28556,
+          "end_ms": 28656
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "mente.",
+      "start_ms": 28656,
+      "end_ms": 29056,
+      "words": [
+        {
+          "index": 70,
+          "word": "mente.",
+          "start_ms": 28656,
+          "end_ms": 29056
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "Así funciona hoy la",
+      "start_ms": 29360,
+      "end_ms": 30560,
+      "words": [
+        {
+          "index": 71,
+          "word": "Así",
+          "start_ms": 29360,
+          "end_ms": 29660
+        },
+        {
+          "index": 72,
+          "word": "funciona",
+          "start_ms": 29660,
+          "end_ms": 30160
+        },
+        {
+          "index": 73,
+          "word": "hoy",
+          "start_ms": 30160,
+          "end_ms": 30360
+        },
+        {
+          "index": 74,
+          "word": "la",
+          "start_ms": 30360,
+          "end_ms": 30560
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "trampa del compromiso escalonado;",
+      "start_ms": 30560,
+      "end_ms": 32360,
+      "words": [
+        {
+          "index": 75,
+          "word": "trampa",
+          "start_ms": 30560,
+          "end_ms": 30960
+        },
+        {
+          "index": 76,
+          "word": "del",
+          "start_ms": 30960,
+          "end_ms": 31160
+        },
+        {
+          "index": 77,
+          "word": "compromiso",
+          "start_ms": 31160,
+          "end_ms": 31760
+        },
+        {
+          "index": 78,
+          "word": "escalonado;",
+          "start_ms": 31760,
+          "end_ms": 32360
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "descubre cómo romperla en",
+      "start_ms": 32664,
+      "end_ms": 34364,
+      "words": [
+        {
+          "index": 79,
+          "word": "descubre",
+          "start_ms": 32664,
+          "end_ms": 33064
+        },
+        {
+          "index": 80,
+          "word": "cómo",
+          "start_ms": 33064,
+          "end_ms": 33364
+        },
+        {
+          "index": 81,
+          "word": "romperla",
+          "start_ms": 33364,
+          "end_ms": 34064
+        },
+        {
+          "index": 82,
+          "word": "en",
+          "start_ms": 34164,
+          "end_ms": 34364
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "el video relacionado.",
+      "start_ms": 34364,
+      "end_ms": 35464,
+      "words": [
+        {
+          "index": 83,
+          "word": "el",
+          "start_ms": 34364,
+          "end_ms": 34464
+        },
+        {
+          "index": 84,
+          "word": "video",
+          "start_ms": 34464,
+          "end_ms": 34864
+        },
+        {
+          "index": 85,
+          "word": "relacionado.",
+          "start_ms": 34864,
+          "end_ms": 35464
+        }
+      ]
+    }
+  ]
+}

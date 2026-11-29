@@ -1,0 +1,1403 @@
+{
+  "engine": "gemini",
+  "preset": "psico-es-narrador",
+  "voice": "Charon",
+  "rate": "gemini-natural",
+  "pitch": "gemini-natural",
+  "trim_pauses": true,
+  "duration_sec": 37.412,
+  "word_count": 97,
+  "cue_count": 28,
+  "words": [
+    {
+      "index": 0,
+      "word": "En",
+      "start_ms": 0,
+      "end_ms": 200
+    },
+    {
+      "index": 1,
+      "word": "1961",
+      "start_ms": 200,
+      "end_ms": 2000
+    },
+    {
+      "index": 2,
+      "word": "pagaron",
+      "start_ms": 2000,
+      "end_ms": 2400
+    },
+    {
+      "index": 3,
+      "word": "cuatro",
+      "start_ms": 2400,
+      "end_ms": 2800
+    },
+    {
+      "index": 4,
+      "word": "dólares",
+      "start_ms": 2800,
+      "end_ms": 3300
+    },
+    {
+      "index": 5,
+      "word": "por",
+      "start_ms": 3300,
+      "end_ms": 3500
+    },
+    {
+      "index": 6,
+      "word": "entrar",
+      "start_ms": 3500,
+      "end_ms": 3900
+    },
+    {
+      "index": 7,
+      "word": "a",
+      "start_ms": 3900,
+      "end_ms": 4000
+    },
+    {
+      "index": 8,
+      "word": "este",
+      "start_ms": 4000,
+      "end_ms": 4300
+    },
+    {
+      "index": 9,
+      "word": "laboratorio",
+      "start_ms": 4300,
+      "end_ms": 5100
+    },
+    {
+      "index": 10,
+      "word": "en",
+      "start_ms": 5100,
+      "end_ms": 5200
+    },
+    {
+      "index": 11,
+      "word": "la",
+      "start_ms": 5200,
+      "end_ms": 5300
+    },
+    {
+      "index": 12,
+      "word": "Universidad",
+      "start_ms": 5300,
+      "end_ms": 5900
+    },
+    {
+      "index": 13,
+      "word": "de",
+      "start_ms": 5900,
+      "end_ms": 6000
+    },
+    {
+      "index": 14,
+      "word": "Yale.",
+      "start_ms": 6000,
+      "end_ms": 6400
+    },
+    {
+      "index": 15,
+      "word": "Frente",
+      "start_ms": 6704,
+      "end_ms": 6904
+    },
+    {
+      "index": 16,
+      "word": "al",
+      "start_ms": 6904,
+      "end_ms": 7004
+    },
+    {
+      "index": 17,
+      "word": "voluntario",
+      "start_ms": 7004,
+      "end_ms": 7704
+    },
+    {
+      "index": 18,
+      "word": "había",
+      "start_ms": 7808,
+      "end_ms": 8108
+    },
+    {
+      "index": 19,
+      "word": "treinta",
+      "start_ms": 8108,
+      "end_ms": 8508
+    },
+    {
+      "index": 20,
+      "word": "palancas",
+      "start_ms": 8508,
+      "end_ms": 9108
+    },
+    {
+      "index": 21,
+      "word": "metálicas",
+      "start_ms": 9108,
+      "end_ms": 9808
+    },
+    {
+      "index": 22,
+      "word": "que",
+      "start_ms": 9808,
+      "end_ms": 9908
+    },
+    {
+      "index": 23,
+      "word": "subían",
+      "start_ms": 9908,
+      "end_ms": 10308
+    },
+    {
+      "index": 24,
+      "word": "hasta",
+      "start_ms": 10308,
+      "end_ms": 10508
+    },
+    {
+      "index": 25,
+      "word": "cuatrocientos",
+      "start_ms": 10508,
+      "end_ms": 11207
+    },
+    {
+      "index": 26,
+      "word": "cincuenta",
+      "start_ms": 11217,
+      "end_ms": 11708
+    },
+    {
+      "index": 27,
+      "word": "voltios,",
+      "start_ms": 11708,
+      "end_ms": 12308
+    },
+    {
+      "index": 28,
+      "word": "marcados",
+      "start_ms": 12408,
+      "end_ms": 12908
+    },
+    {
+      "index": 29,
+      "word": "con",
+      "start_ms": 12908,
+      "end_ms": 13308
+    },
+    {
+      "index": 30,
+      "word": "peligro",
+      "start_ms": 13392,
+      "end_ms": 13892
+    },
+    {
+      "index": 31,
+      "word": "severo.",
+      "start_ms": 13892,
+      "end_ms": 14392
+    },
+    {
+      "index": 32,
+      "word": "El",
+      "start_ms": 14696,
+      "end_ms": 14796
+    },
+    {
+      "index": 33,
+      "word": "sesenta",
+      "start_ms": 14796,
+      "end_ms": 15200
+    },
+    {
+      "index": 34,
+      "word": "y",
+      "start_ms": 15210,
+      "end_ms": 15260
+    },
+    {
+      "index": 35,
+      "word": "cinco",
+      "start_ms": 15269,
+      "end_ms": 15554
+    },
+    {
+      "index": 36,
+      "word": "por",
+      "start_ms": 15564,
+      "end_ms": 15731
+    },
+    {
+      "index": 37,
+      "word": "ciento",
+      "start_ms": 15741,
+      "end_ms": 16096
+    },
+    {
+      "index": 38,
+      "word": "de",
+      "start_ms": 16096,
+      "end_ms": 16196
+    },
+    {
+      "index": 39,
+      "word": "personas",
+      "start_ms": 16196,
+      "end_ms": 16596
+    },
+    {
+      "index": 40,
+      "word": "comunes",
+      "start_ms": 16596,
+      "end_ms": 17296
+    },
+    {
+      "index": 41,
+      "word": "bajó",
+      "start_ms": 17396,
+      "end_ms": 17696
+    },
+    {
+      "index": 42,
+      "word": "hasta",
+      "start_ms": 17696,
+      "end_ms": 17896
+    },
+    {
+      "index": 43,
+      "word": "el",
+      "start_ms": 17896,
+      "end_ms": 18096
+    },
+    {
+      "index": 44,
+      "word": "último",
+      "start_ms": 18096,
+      "end_ms": 18396
+    },
+    {
+      "index": 45,
+      "word": "interruptor",
+      "start_ms": 18396,
+      "end_ms": 19096
+    },
+    {
+      "index": 46,
+      "word": "escuchando",
+      "start_ms": 19180,
+      "end_ms": 19780
+    },
+    {
+      "index": 47,
+      "word": "gritos",
+      "start_ms": 19780,
+      "end_ms": 20180
+    },
+    {
+      "index": 48,
+      "word": "desesperados",
+      "start_ms": 20180,
+      "end_ms": 21080
+    },
+    {
+      "index": 49,
+      "word": "al",
+      "start_ms": 21080,
+      "end_ms": 21180
+    },
+    {
+      "index": 50,
+      "word": "otro",
+      "start_ms": 21180,
+      "end_ms": 21480
+    },
+    {
+      "index": 51,
+      "word": "lado",
+      "start_ms": 21480,
+      "end_ms": 21680
+    },
+    {
+      "index": 52,
+      "word": "del",
+      "start_ms": 21680,
+      "end_ms": 21880
+    },
+    {
+      "index": 53,
+      "word": "muro.",
+      "start_ms": 21880,
+      "end_ms": 22180
+    },
+    {
+      "index": 54,
+      "word": "Lo",
+      "start_ms": 22484,
+      "end_ms": 22584
+    },
+    {
+      "index": 55,
+      "word": "que",
+      "start_ms": 22584,
+      "end_ms": 22684
+    },
+    {
+      "index": 56,
+      "word": "no",
+      "start_ms": 22684,
+      "end_ms": 22784
+    },
+    {
+      "index": 57,
+      "word": "sabían",
+      "start_ms": 22784,
+      "end_ms": 23284
+    },
+    {
+      "index": 58,
+      "word": "es",
+      "start_ms": 23384,
+      "end_ms": 23584
+    },
+    {
+      "index": 59,
+      "word": "que",
+      "start_ms": 23584,
+      "end_ms": 23784
+    },
+    {
+      "index": 60,
+      "word": "detrás",
+      "start_ms": 23784,
+      "end_ms": 24284
+    },
+    {
+      "index": 61,
+      "word": "de",
+      "start_ms": 24284,
+      "end_ms": 24384
+    },
+    {
+      "index": 62,
+      "word": "esa",
+      "start_ms": 24384,
+      "end_ms": 24584
+    },
+    {
+      "index": 63,
+      "word": "pared",
+      "start_ms": 24584,
+      "end_ms": 25084
+    },
+    {
+      "index": 64,
+      "word": "nadie",
+      "start_ms": 25084,
+      "end_ms": 25684
+    },
+    {
+      "index": 65,
+      "word": "recibía",
+      "start_ms": 25684,
+      "end_ms": 26184
+    },
+    {
+      "index": 66,
+      "word": "corriente:",
+      "start_ms": 26184,
+      "end_ms": 26784
+    },
+    {
+      "index": 67,
+      "word": "la",
+      "start_ms": 27088,
+      "end_ms": 27288
+    },
+    {
+      "index": 68,
+      "word": "silla",
+      "start_ms": 27288,
+      "end_ms": 27488
+    },
+    {
+      "index": 69,
+      "word": "estaba",
+      "start_ms": 27488,
+      "end_ms": 27788
+    },
+    {
+      "index": 70,
+      "word": "desconectada",
+      "start_ms": 27788,
+      "end_ms": 28588
+    },
+    {
+      "index": 71,
+      "word": "y",
+      "start_ms": 28672,
+      "end_ms": 28772
+    },
+    {
+      "index": 72,
+      "word": "los",
+      "start_ms": 28772,
+      "end_ms": 28872
+    },
+    {
+      "index": 73,
+      "word": "gritos",
+      "start_ms": 28872,
+      "end_ms": 29272
+    },
+    {
+      "index": 74,
+      "word": "salían",
+      "start_ms": 29272,
+      "end_ms": 29572
+    },
+    {
+      "index": 75,
+      "word": "de",
+      "start_ms": 29572,
+      "end_ms": 29672
+    },
+    {
+      "index": 76,
+      "word": "una",
+      "start_ms": 29672,
+      "end_ms": 29872
+    },
+    {
+      "index": 77,
+      "word": "cinta",
+      "start_ms": 29872,
+      "end_ms": 30272
+    },
+    {
+      "index": 78,
+      "word": "grabada.",
+      "start_ms": 30272,
+      "end_ms": 30672
+    },
+    {
+      "index": 79,
+      "word": "Pero",
+      "start_ms": 30976,
+      "end_ms": 31176
+    },
+    {
+      "index": 80,
+      "word": "lo",
+      "start_ms": 31176,
+      "end_ms": 31226
+    },
+    {
+      "index": 81,
+      "word": "más",
+      "start_ms": 31176,
+      "end_ms": 31376
+    },
+    {
+      "index": 82,
+      "word": "inquietante",
+      "start_ms": 31376,
+      "end_ms": 32076
+    },
+    {
+      "index": 83,
+      "word": "fueron",
+      "start_ms": 32176,
+      "end_ms": 32376
+    },
+    {
+      "index": 84,
+      "word": "las",
+      "start_ms": 32376,
+      "end_ms": 32576
+    },
+    {
+      "index": 85,
+      "word": "cuatro",
+      "start_ms": 32576,
+      "end_ms": 33076
+    },
+    {
+      "index": 86,
+      "word": "frases",
+      "start_ms": 33076,
+      "end_ms": 33576
+    },
+    {
+      "index": 87,
+      "word": "que",
+      "start_ms": 33576,
+      "end_ms": 33776
+    },
+    {
+      "index": 88,
+      "word": "impidieron",
+      "start_ms": 33776,
+      "end_ms": 34376
+    },
+    {
+      "index": 89,
+      "word": "que",
+      "start_ms": 34376,
+      "end_ms": 34476
+    },
+    {
+      "index": 90,
+      "word": "se",
+      "start_ms": 34476,
+      "end_ms": 34576
+    },
+    {
+      "index": 91,
+      "word": "levantaran;",
+      "start_ms": 34576,
+      "end_ms": 35176
+    },
+    {
+      "index": 92,
+      "word": "míralas",
+      "start_ms": 35480,
+      "end_ms": 35980
+    },
+    {
+      "index": 93,
+      "word": "en",
+      "start_ms": 36080,
+      "end_ms": 36180
+    },
+    {
+      "index": 94,
+      "word": "el",
+      "start_ms": 36180,
+      "end_ms": 36280
+    },
+    {
+      "index": 95,
+      "word": "video",
+      "start_ms": 36280,
+      "end_ms": 36580
+    },
+    {
+      "index": 96,
+      "word": "relacionado.",
+      "start_ms": 36580,
+      "end_ms": 37180
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "En 1961 pagaron cuatro",
+      "start_ms": 0,
+      "end_ms": 2800,
+      "words": [
+        {
+          "index": 0,
+          "word": "En",
+          "start_ms": 0,
+          "end_ms": 200
+        },
+        {
+          "index": 1,
+          "word": "1961",
+          "start_ms": 200,
+          "end_ms": 2000
+        },
+        {
+          "index": 2,
+          "word": "pagaron",
+          "start_ms": 2000,
+          "end_ms": 2400
+        },
+        {
+          "index": 3,
+          "word": "cuatro",
+          "start_ms": 2400,
+          "end_ms": 2800
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "dólares por entrar a",
+      "start_ms": 2800,
+      "end_ms": 4000,
+      "words": [
+        {
+          "index": 4,
+          "word": "dólares",
+          "start_ms": 2800,
+          "end_ms": 3300
+        },
+        {
+          "index": 5,
+          "word": "por",
+          "start_ms": 3300,
+          "end_ms": 3500
+        },
+        {
+          "index": 6,
+          "word": "entrar",
+          "start_ms": 3500,
+          "end_ms": 3900
+        },
+        {
+          "index": 7,
+          "word": "a",
+          "start_ms": 3900,
+          "end_ms": 4000
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "este laboratorio en la",
+      "start_ms": 4000,
+      "end_ms": 5300,
+      "words": [
+        {
+          "index": 8,
+          "word": "este",
+          "start_ms": 4000,
+          "end_ms": 4300
+        },
+        {
+          "index": 9,
+          "word": "laboratorio",
+          "start_ms": 4300,
+          "end_ms": 5100
+        },
+        {
+          "index": 10,
+          "word": "en",
+          "start_ms": 5100,
+          "end_ms": 5200
+        },
+        {
+          "index": 11,
+          "word": "la",
+          "start_ms": 5200,
+          "end_ms": 5300
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Universidad de Yale.",
+      "start_ms": 5300,
+      "end_ms": 6400,
+      "words": [
+        {
+          "index": 12,
+          "word": "Universidad",
+          "start_ms": 5300,
+          "end_ms": 5900
+        },
+        {
+          "index": 13,
+          "word": "de",
+          "start_ms": 5900,
+          "end_ms": 6000
+        },
+        {
+          "index": 14,
+          "word": "Yale.",
+          "start_ms": 6000,
+          "end_ms": 6400
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Frente al voluntario había",
+      "start_ms": 6704,
+      "end_ms": 8108,
+      "words": [
+        {
+          "index": 15,
+          "word": "Frente",
+          "start_ms": 6704,
+          "end_ms": 6904
+        },
+        {
+          "index": 16,
+          "word": "al",
+          "start_ms": 6904,
+          "end_ms": 7004
+        },
+        {
+          "index": 17,
+          "word": "voluntario",
+          "start_ms": 7004,
+          "end_ms": 7704
+        },
+        {
+          "index": 18,
+          "word": "había",
+          "start_ms": 7808,
+          "end_ms": 8108
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "treinta palancas metálicas que",
+      "start_ms": 8108,
+      "end_ms": 9908,
+      "words": [
+        {
+          "index": 19,
+          "word": "treinta",
+          "start_ms": 8108,
+          "end_ms": 8508
+        },
+        {
+          "index": 20,
+          "word": "palancas",
+          "start_ms": 8508,
+          "end_ms": 9108
+        },
+        {
+          "index": 21,
+          "word": "metálicas",
+          "start_ms": 9108,
+          "end_ms": 9808
+        },
+        {
+          "index": 22,
+          "word": "que",
+          "start_ms": 9808,
+          "end_ms": 9908
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "subían hasta cuatrocientos cincuenta",
+      "start_ms": 9908,
+      "end_ms": 11708,
+      "words": [
+        {
+          "index": 23,
+          "word": "subían",
+          "start_ms": 9908,
+          "end_ms": 10308
+        },
+        {
+          "index": 24,
+          "word": "hasta",
+          "start_ms": 10308,
+          "end_ms": 10508
+        },
+        {
+          "index": 25,
+          "word": "cuatrocientos",
+          "start_ms": 10508,
+          "end_ms": 11207
+        },
+        {
+          "index": 26,
+          "word": "cincuenta",
+          "start_ms": 11217,
+          "end_ms": 11708
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "voltios,",
+      "start_ms": 11708,
+      "end_ms": 12308,
+      "words": [
+        {
+          "index": 27,
+          "word": "voltios,",
+          "start_ms": 11708,
+          "end_ms": 12308
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "marcados con peligro severo.",
+      "start_ms": 12408,
+      "end_ms": 14392,
+      "words": [
+        {
+          "index": 28,
+          "word": "marcados",
+          "start_ms": 12408,
+          "end_ms": 12908
+        },
+        {
+          "index": 29,
+          "word": "con",
+          "start_ms": 12908,
+          "end_ms": 13308
+        },
+        {
+          "index": 30,
+          "word": "peligro",
+          "start_ms": 13392,
+          "end_ms": 13892
+        },
+        {
+          "index": 31,
+          "word": "severo.",
+          "start_ms": 13892,
+          "end_ms": 14392
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "El sesenta y cinco",
+      "start_ms": 14696,
+      "end_ms": 15554,
+      "words": [
+        {
+          "index": 32,
+          "word": "El",
+          "start_ms": 14696,
+          "end_ms": 14796
+        },
+        {
+          "index": 33,
+          "word": "sesenta",
+          "start_ms": 14796,
+          "end_ms": 15200
+        },
+        {
+          "index": 34,
+          "word": "y",
+          "start_ms": 15210,
+          "end_ms": 15260
+        },
+        {
+          "index": 35,
+          "word": "cinco",
+          "start_ms": 15269,
+          "end_ms": 15554
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "por ciento de personas",
+      "start_ms": 15564,
+      "end_ms": 16596,
+      "words": [
+        {
+          "index": 36,
+          "word": "por",
+          "start_ms": 15564,
+          "end_ms": 15731
+        },
+        {
+          "index": 37,
+          "word": "ciento",
+          "start_ms": 15741,
+          "end_ms": 16096
+        },
+        {
+          "index": 38,
+          "word": "de",
+          "start_ms": 16096,
+          "end_ms": 16196
+        },
+        {
+          "index": 39,
+          "word": "personas",
+          "start_ms": 16196,
+          "end_ms": 16596
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "comunes bajó hasta el",
+      "start_ms": 16596,
+      "end_ms": 18096,
+      "words": [
+        {
+          "index": 40,
+          "word": "comunes",
+          "start_ms": 16596,
+          "end_ms": 17296
+        },
+        {
+          "index": 41,
+          "word": "bajó",
+          "start_ms": 17396,
+          "end_ms": 17696
+        },
+        {
+          "index": 42,
+          "word": "hasta",
+          "start_ms": 17696,
+          "end_ms": 17896
+        },
+        {
+          "index": 43,
+          "word": "el",
+          "start_ms": 17896,
+          "end_ms": 18096
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "último interruptor escuchando gritos",
+      "start_ms": 18096,
+      "end_ms": 20180,
+      "words": [
+        {
+          "index": 44,
+          "word": "último",
+          "start_ms": 18096,
+          "end_ms": 18396
+        },
+        {
+          "index": 45,
+          "word": "interruptor",
+          "start_ms": 18396,
+          "end_ms": 19096
+        },
+        {
+          "index": 46,
+          "word": "escuchando",
+          "start_ms": 19180,
+          "end_ms": 19780
+        },
+        {
+          "index": 47,
+          "word": "gritos",
+          "start_ms": 19780,
+          "end_ms": 20180
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "desesperados al otro lado",
+      "start_ms": 20180,
+      "end_ms": 21680,
+      "words": [
+        {
+          "index": 48,
+          "word": "desesperados",
+          "start_ms": 20180,
+          "end_ms": 21080
+        },
+        {
+          "index": 49,
+          "word": "al",
+          "start_ms": 21080,
+          "end_ms": 21180
+        },
+        {
+          "index": 50,
+          "word": "otro",
+          "start_ms": 21180,
+          "end_ms": 21480
+        },
+        {
+          "index": 51,
+          "word": "lado",
+          "start_ms": 21480,
+          "end_ms": 21680
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "del muro.",
+      "start_ms": 21680,
+      "end_ms": 22180,
+      "words": [
+        {
+          "index": 52,
+          "word": "del",
+          "start_ms": 21680,
+          "end_ms": 21880
+        },
+        {
+          "index": 53,
+          "word": "muro.",
+          "start_ms": 21880,
+          "end_ms": 22180
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "Lo que no sabían",
+      "start_ms": 22484,
+      "end_ms": 23284,
+      "words": [
+        {
+          "index": 54,
+          "word": "Lo",
+          "start_ms": 22484,
+          "end_ms": 22584
+        },
+        {
+          "index": 55,
+          "word": "que",
+          "start_ms": 22584,
+          "end_ms": 22684
+        },
+        {
+          "index": 56,
+          "word": "no",
+          "start_ms": 22684,
+          "end_ms": 22784
+        },
+        {
+          "index": 57,
+          "word": "sabían",
+          "start_ms": 22784,
+          "end_ms": 23284
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "es que detrás de",
+      "start_ms": 23384,
+      "end_ms": 24384,
+      "words": [
+        {
+          "index": 58,
+          "word": "es",
+          "start_ms": 23384,
+          "end_ms": 23584
+        },
+        {
+          "index": 59,
+          "word": "que",
+          "start_ms": 23584,
+          "end_ms": 23784
+        },
+        {
+          "index": 60,
+          "word": "detrás",
+          "start_ms": 23784,
+          "end_ms": 24284
+        },
+        {
+          "index": 61,
+          "word": "de",
+          "start_ms": 24284,
+          "end_ms": 24384
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "esa pared nadie recibía",
+      "start_ms": 24384,
+      "end_ms": 26184,
+      "words": [
+        {
+          "index": 62,
+          "word": "esa",
+          "start_ms": 24384,
+          "end_ms": 24584
+        },
+        {
+          "index": 63,
+          "word": "pared",
+          "start_ms": 24584,
+          "end_ms": 25084
+        },
+        {
+          "index": 64,
+          "word": "nadie",
+          "start_ms": 25084,
+          "end_ms": 25684
+        },
+        {
+          "index": 65,
+          "word": "recibía",
+          "start_ms": 25684,
+          "end_ms": 26184
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "corriente:",
+      "start_ms": 26184,
+      "end_ms": 26784,
+      "words": [
+        {
+          "index": 66,
+          "word": "corriente:",
+          "start_ms": 26184,
+          "end_ms": 26784
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "la silla estaba desconectada",
+      "start_ms": 27088,
+      "end_ms": 28588,
+      "words": [
+        {
+          "index": 67,
+          "word": "la",
+          "start_ms": 27088,
+          "end_ms": 27288
+        },
+        {
+          "index": 68,
+          "word": "silla",
+          "start_ms": 27288,
+          "end_ms": 27488
+        },
+        {
+          "index": 69,
+          "word": "estaba",
+          "start_ms": 27488,
+          "end_ms": 27788
+        },
+        {
+          "index": 70,
+          "word": "desconectada",
+          "start_ms": 27788,
+          "end_ms": 28588
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "y los gritos salían",
+      "start_ms": 28672,
+      "end_ms": 29572,
+      "words": [
+        {
+          "index": 71,
+          "word": "y",
+          "start_ms": 28672,
+          "end_ms": 28772
+        },
+        {
+          "index": 72,
+          "word": "los",
+          "start_ms": 28772,
+          "end_ms": 28872
+        },
+        {
+          "index": 73,
+          "word": "gritos",
+          "start_ms": 28872,
+          "end_ms": 29272
+        },
+        {
+          "index": 74,
+          "word": "salían",
+          "start_ms": 29272,
+          "end_ms": 29572
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "de una cinta grabada.",
+      "start_ms": 29572,
+      "end_ms": 30672,
+      "words": [
+        {
+          "index": 75,
+          "word": "de",
+          "start_ms": 29572,
+          "end_ms": 29672
+        },
+        {
+          "index": 76,
+          "word": "una",
+          "start_ms": 29672,
+          "end_ms": 29872
+        },
+        {
+          "index": 77,
+          "word": "cinta",
+          "start_ms": 29872,
+          "end_ms": 30272
+        },
+        {
+          "index": 78,
+          "word": "grabada.",
+          "start_ms": 30272,
+          "end_ms": 30672
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "Pero lo más inquietante",
+      "start_ms": 30976,
+      "end_ms": 32076,
+      "words": [
+        {
+          "index": 79,
+          "word": "Pero",
+          "start_ms": 30976,
+          "end_ms": 31176
+        },
+        {
+          "index": 80,
+          "word": "lo",
+          "start_ms": 31176,
+          "end_ms": 31226
+        },
+        {
+          "index": 81,
+          "word": "más",
+          "start_ms": 31176,
+          "end_ms": 31376
+        },
+        {
+          "index": 82,
+          "word": "inquietante",
+          "start_ms": 31376,
+          "end_ms": 32076
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "fueron las cuatro frases",
+      "start_ms": 32176,
+      "end_ms": 33576,
+      "words": [
+        {
+          "index": 83,
+          "word": "fueron",
+          "start_ms": 32176,
+          "end_ms": 32376
+        },
+        {
+          "index": 84,
+          "word": "las",
+          "start_ms": 32376,
+          "end_ms": 32576
+        },
+        {
+          "index": 85,
+          "word": "cuatro",
+          "start_ms": 32576,
+          "end_ms": 33076
+        },
+        {
+          "index": 86,
+          "word": "frases",
+          "start_ms": 33076,
+          "end_ms": 33576
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "que impidieron que se",
+      "start_ms": 33576,
+      "end_ms": 34576,
+      "words": [
+        {
+          "index": 87,
+          "word": "que",
+          "start_ms": 33576,
+          "end_ms": 33776
+        },
+        {
+          "index": 88,
+          "word": "impidieron",
+          "start_ms": 33776,
+          "end_ms": 34376
+        },
+        {
+          "index": 89,
+          "word": "que",
+          "start_ms": 34376,
+          "end_ms": 34476
+        },
+        {
+          "index": 90,
+          "word": "se",
+          "start_ms": 34476,
+          "end_ms": 34576
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "levantaran;",
+      "start_ms": 34576,
+      "end_ms": 35176,
+      "words": [
+        {
+          "index": 91,
+          "word": "levantaran;",
+          "start_ms": 34576,
+          "end_ms": 35176
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "míralas en el video",
+      "start_ms": 35480,
+      "end_ms": 36580,
+      "words": [
+        {
+          "index": 92,
+          "word": "míralas",
+          "start_ms": 35480,
+          "end_ms": 35980
+        },
+        {
+          "index": 93,
+          "word": "en",
+          "start_ms": 36080,
+          "end_ms": 36180
+        },
+        {
+          "index": 94,
+          "word": "el",
+          "start_ms": 36180,
+          "end_ms": 36280
+        },
+        {
+          "index": 95,
+          "word": "video",
+          "start_ms": 36280,
+          "end_ms": 36580
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "relacionado.",
+      "start_ms": 36580,
+      "end_ms": 37180,
+      "words": [
+        {
+          "index": 96,
+          "word": "relacionado.",
+          "start_ms": 36580,
+          "end_ms": 37180
+        }
+      ]
+    }
+  ]
+}

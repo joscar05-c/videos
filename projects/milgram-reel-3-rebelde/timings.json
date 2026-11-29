@@ -1,0 +1,1339 @@
+{
+  "engine": "gemini",
+  "preset": "psico-es-narrador",
+  "voice": "Charon",
+  "rate": "gemini-natural",
+  "pitch": "gemini-natural",
+  "trim_pauses": true,
+  "duration_sec": 33.81,
+  "word_count": 93,
+  "cue_count": 26,
+  "words": [
+    {
+      "index": 0,
+      "word": "Cuarenta",
+      "start_ms": 0,
+      "end_ms": 500
+    },
+    {
+      "index": 1,
+      "word": "psiquiatras",
+      "start_ms": 500,
+      "end_ms": 1100
+    },
+    {
+      "index": 2,
+      "word": "apostaron",
+      "start_ms": 1100,
+      "end_ms": 1600
+    },
+    {
+      "index": 3,
+      "word": "que",
+      "start_ms": 1600,
+      "end_ms": 1800
+    },
+    {
+      "index": 4,
+      "word": "menos",
+      "start_ms": 1800,
+      "end_ms": 2300
+    },
+    {
+      "index": 5,
+      "word": "del",
+      "start_ms": 2300,
+      "end_ms": 2500
+    },
+    {
+      "index": 6,
+      "word": "uno",
+      "start_ms": 2500,
+      "end_ms": 2715
+    },
+    {
+      "index": 7,
+      "word": "por",
+      "start_ms": 2725,
+      "end_ms": 2940
+    },
+    {
+      "index": 8,
+      "word": "ciento",
+      "start_ms": 2950,
+      "end_ms": 3400
+    },
+    {
+      "index": 9,
+      "word": "de",
+      "start_ms": 3400,
+      "end_ms": 3500
+    },
+    {
+      "index": 10,
+      "word": "personas",
+      "start_ms": 3500,
+      "end_ms": 4000
+    },
+    {
+      "index": 11,
+      "word": "normales",
+      "start_ms": 4000,
+      "end_ms": 4700
+    },
+    {
+      "index": 12,
+      "word": "llegaría",
+      "start_ms": 4700,
+      "end_ms": 5200
+    },
+    {
+      "index": 13,
+      "word": "hasta",
+      "start_ms": 5200,
+      "end_ms": 5400
+    },
+    {
+      "index": 14,
+      "word": "el",
+      "start_ms": 5400,
+      "end_ms": 5500
+    },
+    {
+      "index": 15,
+      "word": "interruptor",
+      "start_ms": 5500,
+      "end_ms": 6100
+    },
+    {
+      "index": 16,
+      "word": "final",
+      "start_ms": 6100,
+      "end_ms": 6600
+    },
+    {
+      "index": 17,
+      "word": "en",
+      "start_ms": 6600,
+      "end_ms": 6800
+    },
+    {
+      "index": 18,
+      "word": "Yale.",
+      "start_ms": 6800,
+      "end_ms": 7100
+    },
+    {
+      "index": 19,
+      "word": "Se",
+      "start_ms": 7404,
+      "end_ms": 7504
+    },
+    {
+      "index": 20,
+      "word": "equivocaron",
+      "start_ms": 7504,
+      "end_ms": 8104
+    },
+    {
+      "index": 21,
+      "word": "por",
+      "start_ms": 8104,
+      "end_ms": 8204
+    },
+    {
+      "index": 22,
+      "word": "completo:",
+      "start_ms": 8204,
+      "end_ms": 8804
+    },
+    {
+      "index": 23,
+      "word": "cuando",
+      "start_ms": 9108,
+      "end_ms": 9408
+    },
+    {
+      "index": 24,
+      "word": "estaban",
+      "start_ms": 9408,
+      "end_ms": 9708
+    },
+    {
+      "index": 25,
+      "word": "solos",
+      "start_ms": 9708,
+      "end_ms": 10108
+    },
+    {
+      "index": 26,
+      "word": "frente",
+      "start_ms": 10108,
+      "end_ms": 10408
+    },
+    {
+      "index": 27,
+      "word": "a",
+      "start_ms": 10408,
+      "end_ms": 10458
+    },
+    {
+      "index": 28,
+      "word": "la",
+      "start_ms": 10408,
+      "end_ms": 10508
+    },
+    {
+      "index": 29,
+      "word": "autoridad,",
+      "start_ms": 10508,
+      "end_ms": 11208
+    },
+    {
+      "index": 30,
+      "word": "el",
+      "start_ms": 11308,
+      "end_ms": 11508
+    },
+    {
+      "index": 31,
+      "word": "sesenta",
+      "start_ms": 11508,
+      "end_ms": 11975
+    },
+    {
+      "index": 32,
+      "word": "y",
+      "start_ms": 11985,
+      "end_ms": 12043
+    },
+    {
+      "index": 33,
+      "word": "cinco",
+      "start_ms": 12053,
+      "end_ms": 12384
+    },
+    {
+      "index": 34,
+      "word": "por",
+      "start_ms": 12394,
+      "end_ms": 12589
+    },
+    {
+      "index": 35,
+      "word": "ciento",
+      "start_ms": 12599,
+      "end_ms": 13008
+    },
+    {
+      "index": 36,
+      "word": "obedeció",
+      "start_ms": 13008,
+      "end_ms": 13608
+    },
+    {
+      "index": 37,
+      "word": "hasta",
+      "start_ms": 13608,
+      "end_ms": 13808
+    },
+    {
+      "index": 38,
+      "word": "los",
+      "start_ms": 13808,
+      "end_ms": 13908
+    },
+    {
+      "index": 39,
+      "word": "cuatrocientos",
+      "start_ms": 13908,
+      "end_ms": 14635
+    },
+    {
+      "index": 40,
+      "word": "cincuenta",
+      "start_ms": 14645,
+      "end_ms": 15145
+    },
+    {
+      "index": 41,
+      "word": "voltios.",
+      "start_ms": 15155,
+      "end_ms": 15608
+    },
+    {
+      "index": 42,
+      "word": "Pero",
+      "start_ms": 15912,
+      "end_ms": 16212
+    },
+    {
+      "index": 43,
+      "word": "ocurrió",
+      "start_ms": 16212,
+      "end_ms": 16512
+    },
+    {
+      "index": 44,
+      "word": "algo",
+      "start_ms": 16512,
+      "end_ms": 16712
+    },
+    {
+      "index": 45,
+      "word": "fascinante",
+      "start_ms": 16712,
+      "end_ms": 17612
+    },
+    {
+      "index": 46,
+      "word": "en",
+      "start_ms": 17612,
+      "end_ms": 17712
+    },
+    {
+      "index": 47,
+      "word": "otra",
+      "start_ms": 17712,
+      "end_ms": 17912
+    },
+    {
+      "index": 48,
+      "word": "variación",
+      "start_ms": 17912,
+      "end_ms": 18412
+    },
+    {
+      "index": 49,
+      "word": "del",
+      "start_ms": 18412,
+      "end_ms": 18512
+    },
+    {
+      "index": 50,
+      "word": "estudio.",
+      "start_ms": 18512,
+      "end_ms": 18912
+    },
+    {
+      "index": 51,
+      "word": "Cuando",
+      "start_ms": 19216,
+      "end_ms": 19516
+    },
+    {
+      "index": 52,
+      "word": "dos",
+      "start_ms": 19516,
+      "end_ms": 19616
+    },
+    {
+      "index": 53,
+      "word": "compañeros",
+      "start_ms": 19616,
+      "end_ms": 20216
+    },
+    {
+      "index": 54,
+      "word": "en",
+      "start_ms": 20216,
+      "end_ms": 20416
+    },
+    {
+      "index": 55,
+      "word": "la",
+      "start_ms": 20416,
+      "end_ms": 20516
+    },
+    {
+      "index": 56,
+      "word": "misma",
+      "start_ms": 20516,
+      "end_ms": 20816
+    },
+    {
+      "index": 57,
+      "word": "sala",
+      "start_ms": 20816,
+      "end_ms": 21216
+    },
+    {
+      "index": 58,
+      "word": "se",
+      "start_ms": 21316,
+      "end_ms": 21416
+    },
+    {
+      "index": 59,
+      "word": "plantaron",
+      "start_ms": 21416,
+      "end_ms": 22116
+    },
+    {
+      "index": 60,
+      "word": "y",
+      "start_ms": 22116,
+      "end_ms": 22216
+    },
+    {
+      "index": 61,
+      "word": "dijeron",
+      "start_ms": 22216,
+      "end_ms": 22616
+    },
+    {
+      "index": 62,
+      "word": "que",
+      "start_ms": 22616,
+      "end_ms": 22716
+    },
+    {
+      "index": 63,
+      "word": "no,",
+      "start_ms": 22716,
+      "end_ms": 23016
+    },
+    {
+      "index": 64,
+      "word": "el",
+      "start_ms": 23200,
+      "end_ms": 23400
+    },
+    {
+      "index": 65,
+      "word": "noventa",
+      "start_ms": 23400,
+      "end_ms": 23871
+    },
+    {
+      "index": 66,
+      "word": "por",
+      "start_ms": 23881,
+      "end_ms": 24078
+    },
+    {
+      "index": 67,
+      "word": "ciento",
+      "start_ms": 24088,
+      "end_ms": 24500
+    },
+    {
+      "index": 68,
+      "word": "de",
+      "start_ms": 24500,
+      "end_ms": 24600
+    },
+    {
+      "index": 69,
+      "word": "los",
+      "start_ms": 24600,
+      "end_ms": 24700
+    },
+    {
+      "index": 70,
+      "word": "participantes",
+      "start_ms": 24700,
+      "end_ms": 25600
+    },
+    {
+      "index": 71,
+      "word": "también",
+      "start_ms": 25600,
+      "end_ms": 26100
+    },
+    {
+      "index": 72,
+      "word": "se",
+      "start_ms": 26100,
+      "end_ms": 26200
+    },
+    {
+      "index": 73,
+      "word": "rebeló",
+      "start_ms": 26200,
+      "end_ms": 26600
+    },
+    {
+      "index": 74,
+      "word": "al",
+      "start_ms": 26600,
+      "end_ms": 26700
+    },
+    {
+      "index": 75,
+      "word": "instante.",
+      "start_ms": 26700,
+      "end_ms": 27200
+    },
+    {
+      "index": 76,
+      "word": "Basta",
+      "start_ms": 27504,
+      "end_ms": 27904
+    },
+    {
+      "index": 77,
+      "word": "una",
+      "start_ms": 27904,
+      "end_ms": 28204
+    },
+    {
+      "index": 78,
+      "word": "sola",
+      "start_ms": 28204,
+      "end_ms": 28504
+    },
+    {
+      "index": 79,
+      "word": "voz",
+      "start_ms": 28504,
+      "end_ms": 28704
+    },
+    {
+      "index": 80,
+      "word": "disidente",
+      "start_ms": 28704,
+      "end_ms": 29304
+    },
+    {
+      "index": 81,
+      "word": "para",
+      "start_ms": 29304,
+      "end_ms": 29504
+    },
+    {
+      "index": 82,
+      "word": "romper",
+      "start_ms": 29504,
+      "end_ms": 30004
+    },
+    {
+      "index": 83,
+      "word": "el",
+      "start_ms": 30004,
+      "end_ms": 30104
+    },
+    {
+      "index": 84,
+      "word": "hechizo;",
+      "start_ms": 30104,
+      "end_ms": 30504
+    },
+    {
+      "index": 85,
+      "word": "mira",
+      "start_ms": 30808,
+      "end_ms": 31008
+    },
+    {
+      "index": 86,
+      "word": "las",
+      "start_ms": 31008,
+      "end_ms": 31108
+    },
+    {
+      "index": 87,
+      "word": "diecinueve",
+      "start_ms": 31108,
+      "end_ms": 31608
+    },
+    {
+      "index": 88,
+      "word": "variaciones",
+      "start_ms": 31608,
+      "end_ms": 32308
+    },
+    {
+      "index": 89,
+      "word": "en",
+      "start_ms": 32308,
+      "end_ms": 32408
+    },
+    {
+      "index": 90,
+      "word": "el",
+      "start_ms": 32408,
+      "end_ms": 32508
+    },
+    {
+      "index": 91,
+      "word": "video",
+      "start_ms": 32508,
+      "end_ms": 32808
+    },
+    {
+      "index": 92,
+      "word": "relacionado.",
+      "start_ms": 32808,
+      "end_ms": 33408
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "Cuarenta psiquiatras apostaron que",
+      "start_ms": 0,
+      "end_ms": 1800,
+      "words": [
+        {
+          "index": 0,
+          "word": "Cuarenta",
+          "start_ms": 0,
+          "end_ms": 500
+        },
+        {
+          "index": 1,
+          "word": "psiquiatras",
+          "start_ms": 500,
+          "end_ms": 1100
+        },
+        {
+          "index": 2,
+          "word": "apostaron",
+          "start_ms": 1100,
+          "end_ms": 1600
+        },
+        {
+          "index": 3,
+          "word": "que",
+          "start_ms": 1600,
+          "end_ms": 1800
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "menos del uno por",
+      "start_ms": 1800,
+      "end_ms": 2940,
+      "words": [
+        {
+          "index": 4,
+          "word": "menos",
+          "start_ms": 1800,
+          "end_ms": 2300
+        },
+        {
+          "index": 5,
+          "word": "del",
+          "start_ms": 2300,
+          "end_ms": 2500
+        },
+        {
+          "index": 6,
+          "word": "uno",
+          "start_ms": 2500,
+          "end_ms": 2715
+        },
+        {
+          "index": 7,
+          "word": "por",
+          "start_ms": 2725,
+          "end_ms": 2940
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "ciento de personas normales",
+      "start_ms": 2950,
+      "end_ms": 4700,
+      "words": [
+        {
+          "index": 8,
+          "word": "ciento",
+          "start_ms": 2950,
+          "end_ms": 3400
+        },
+        {
+          "index": 9,
+          "word": "de",
+          "start_ms": 3400,
+          "end_ms": 3500
+        },
+        {
+          "index": 10,
+          "word": "personas",
+          "start_ms": 3500,
+          "end_ms": 4000
+        },
+        {
+          "index": 11,
+          "word": "normales",
+          "start_ms": 4000,
+          "end_ms": 4700
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "llegaría hasta el interruptor",
+      "start_ms": 4700,
+      "end_ms": 6100,
+      "words": [
+        {
+          "index": 12,
+          "word": "llegaría",
+          "start_ms": 4700,
+          "end_ms": 5200
+        },
+        {
+          "index": 13,
+          "word": "hasta",
+          "start_ms": 5200,
+          "end_ms": 5400
+        },
+        {
+          "index": 14,
+          "word": "el",
+          "start_ms": 5400,
+          "end_ms": 5500
+        },
+        {
+          "index": 15,
+          "word": "interruptor",
+          "start_ms": 5500,
+          "end_ms": 6100
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "final en Yale.",
+      "start_ms": 6100,
+      "end_ms": 7100,
+      "words": [
+        {
+          "index": 16,
+          "word": "final",
+          "start_ms": 6100,
+          "end_ms": 6600
+        },
+        {
+          "index": 17,
+          "word": "en",
+          "start_ms": 6600,
+          "end_ms": 6800
+        },
+        {
+          "index": 18,
+          "word": "Yale.",
+          "start_ms": 6800,
+          "end_ms": 7100
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Se equivocaron por completo:",
+      "start_ms": 7404,
+      "end_ms": 8804,
+      "words": [
+        {
+          "index": 19,
+          "word": "Se",
+          "start_ms": 7404,
+          "end_ms": 7504
+        },
+        {
+          "index": 20,
+          "word": "equivocaron",
+          "start_ms": 7504,
+          "end_ms": 8104
+        },
+        {
+          "index": 21,
+          "word": "por",
+          "start_ms": 8104,
+          "end_ms": 8204
+        },
+        {
+          "index": 22,
+          "word": "completo:",
+          "start_ms": 8204,
+          "end_ms": 8804
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "cuando estaban solos frente",
+      "start_ms": 9108,
+      "end_ms": 10408,
+      "words": [
+        {
+          "index": 23,
+          "word": "cuando",
+          "start_ms": 9108,
+          "end_ms": 9408
+        },
+        {
+          "index": 24,
+          "word": "estaban",
+          "start_ms": 9408,
+          "end_ms": 9708
+        },
+        {
+          "index": 25,
+          "word": "solos",
+          "start_ms": 9708,
+          "end_ms": 10108
+        },
+        {
+          "index": 26,
+          "word": "frente",
+          "start_ms": 10108,
+          "end_ms": 10408
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "a la autoridad,",
+      "start_ms": 10408,
+      "end_ms": 11208,
+      "words": [
+        {
+          "index": 27,
+          "word": "a",
+          "start_ms": 10408,
+          "end_ms": 10458
+        },
+        {
+          "index": 28,
+          "word": "la",
+          "start_ms": 10408,
+          "end_ms": 10508
+        },
+        {
+          "index": 29,
+          "word": "autoridad,",
+          "start_ms": 10508,
+          "end_ms": 11208
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "el sesenta y cinco",
+      "start_ms": 11308,
+      "end_ms": 12384,
+      "words": [
+        {
+          "index": 30,
+          "word": "el",
+          "start_ms": 11308,
+          "end_ms": 11508
+        },
+        {
+          "index": 31,
+          "word": "sesenta",
+          "start_ms": 11508,
+          "end_ms": 11975
+        },
+        {
+          "index": 32,
+          "word": "y",
+          "start_ms": 11985,
+          "end_ms": 12043
+        },
+        {
+          "index": 33,
+          "word": "cinco",
+          "start_ms": 12053,
+          "end_ms": 12384
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "por ciento obedeció hasta",
+      "start_ms": 12394,
+      "end_ms": 13808,
+      "words": [
+        {
+          "index": 34,
+          "word": "por",
+          "start_ms": 12394,
+          "end_ms": 12589
+        },
+        {
+          "index": 35,
+          "word": "ciento",
+          "start_ms": 12599,
+          "end_ms": 13008
+        },
+        {
+          "index": 36,
+          "word": "obedeció",
+          "start_ms": 13008,
+          "end_ms": 13608
+        },
+        {
+          "index": 37,
+          "word": "hasta",
+          "start_ms": 13608,
+          "end_ms": 13808
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "los cuatrocientos cincuenta voltios.",
+      "start_ms": 13808,
+      "end_ms": 15608,
+      "words": [
+        {
+          "index": 38,
+          "word": "los",
+          "start_ms": 13808,
+          "end_ms": 13908
+        },
+        {
+          "index": 39,
+          "word": "cuatrocientos",
+          "start_ms": 13908,
+          "end_ms": 14635
+        },
+        {
+          "index": 40,
+          "word": "cincuenta",
+          "start_ms": 14645,
+          "end_ms": 15145
+        },
+        {
+          "index": 41,
+          "word": "voltios.",
+          "start_ms": 15155,
+          "end_ms": 15608
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "Pero ocurrió algo fascinante",
+      "start_ms": 15912,
+      "end_ms": 17612,
+      "words": [
+        {
+          "index": 42,
+          "word": "Pero",
+          "start_ms": 15912,
+          "end_ms": 16212
+        },
+        {
+          "index": 43,
+          "word": "ocurrió",
+          "start_ms": 16212,
+          "end_ms": 16512
+        },
+        {
+          "index": 44,
+          "word": "algo",
+          "start_ms": 16512,
+          "end_ms": 16712
+        },
+        {
+          "index": 45,
+          "word": "fascinante",
+          "start_ms": 16712,
+          "end_ms": 17612
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "en otra variación del",
+      "start_ms": 17612,
+      "end_ms": 18512,
+      "words": [
+        {
+          "index": 46,
+          "word": "en",
+          "start_ms": 17612,
+          "end_ms": 17712
+        },
+        {
+          "index": 47,
+          "word": "otra",
+          "start_ms": 17712,
+          "end_ms": 17912
+        },
+        {
+          "index": 48,
+          "word": "variación",
+          "start_ms": 17912,
+          "end_ms": 18412
+        },
+        {
+          "index": 49,
+          "word": "del",
+          "start_ms": 18412,
+          "end_ms": 18512
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "estudio.",
+      "start_ms": 18512,
+      "end_ms": 18912,
+      "words": [
+        {
+          "index": 50,
+          "word": "estudio.",
+          "start_ms": 18512,
+          "end_ms": 18912
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "Cuando dos compañeros en",
+      "start_ms": 19216,
+      "end_ms": 20416,
+      "words": [
+        {
+          "index": 51,
+          "word": "Cuando",
+          "start_ms": 19216,
+          "end_ms": 19516
+        },
+        {
+          "index": 52,
+          "word": "dos",
+          "start_ms": 19516,
+          "end_ms": 19616
+        },
+        {
+          "index": 53,
+          "word": "compañeros",
+          "start_ms": 19616,
+          "end_ms": 20216
+        },
+        {
+          "index": 54,
+          "word": "en",
+          "start_ms": 20216,
+          "end_ms": 20416
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "la misma sala se",
+      "start_ms": 20416,
+      "end_ms": 21416,
+      "words": [
+        {
+          "index": 55,
+          "word": "la",
+          "start_ms": 20416,
+          "end_ms": 20516
+        },
+        {
+          "index": 56,
+          "word": "misma",
+          "start_ms": 20516,
+          "end_ms": 20816
+        },
+        {
+          "index": 57,
+          "word": "sala",
+          "start_ms": 20816,
+          "end_ms": 21216
+        },
+        {
+          "index": 58,
+          "word": "se",
+          "start_ms": 21316,
+          "end_ms": 21416
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "plantaron y dijeron que",
+      "start_ms": 21416,
+      "end_ms": 22716,
+      "words": [
+        {
+          "index": 59,
+          "word": "plantaron",
+          "start_ms": 21416,
+          "end_ms": 22116
+        },
+        {
+          "index": 60,
+          "word": "y",
+          "start_ms": 22116,
+          "end_ms": 22216
+        },
+        {
+          "index": 61,
+          "word": "dijeron",
+          "start_ms": 22216,
+          "end_ms": 22616
+        },
+        {
+          "index": 62,
+          "word": "que",
+          "start_ms": 22616,
+          "end_ms": 22716
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "no,",
+      "start_ms": 22716,
+      "end_ms": 23016,
+      "words": [
+        {
+          "index": 63,
+          "word": "no,",
+          "start_ms": 22716,
+          "end_ms": 23016
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "el noventa por ciento",
+      "start_ms": 23200,
+      "end_ms": 24500,
+      "words": [
+        {
+          "index": 64,
+          "word": "el",
+          "start_ms": 23200,
+          "end_ms": 23400
+        },
+        {
+          "index": 65,
+          "word": "noventa",
+          "start_ms": 23400,
+          "end_ms": 23871
+        },
+        {
+          "index": 66,
+          "word": "por",
+          "start_ms": 23881,
+          "end_ms": 24078
+        },
+        {
+          "index": 67,
+          "word": "ciento",
+          "start_ms": 24088,
+          "end_ms": 24500
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "de los participantes también",
+      "start_ms": 24500,
+      "end_ms": 26100,
+      "words": [
+        {
+          "index": 68,
+          "word": "de",
+          "start_ms": 24500,
+          "end_ms": 24600
+        },
+        {
+          "index": 69,
+          "word": "los",
+          "start_ms": 24600,
+          "end_ms": 24700
+        },
+        {
+          "index": 70,
+          "word": "participantes",
+          "start_ms": 24700,
+          "end_ms": 25600
+        },
+        {
+          "index": 71,
+          "word": "también",
+          "start_ms": 25600,
+          "end_ms": 26100
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "se rebeló al instante.",
+      "start_ms": 26100,
+      "end_ms": 27200,
+      "words": [
+        {
+          "index": 72,
+          "word": "se",
+          "start_ms": 26100,
+          "end_ms": 26200
+        },
+        {
+          "index": 73,
+          "word": "rebeló",
+          "start_ms": 26200,
+          "end_ms": 26600
+        },
+        {
+          "index": 74,
+          "word": "al",
+          "start_ms": 26600,
+          "end_ms": 26700
+        },
+        {
+          "index": 75,
+          "word": "instante.",
+          "start_ms": 26700,
+          "end_ms": 27200
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "Basta una sola voz",
+      "start_ms": 27504,
+      "end_ms": 28704,
+      "words": [
+        {
+          "index": 76,
+          "word": "Basta",
+          "start_ms": 27504,
+          "end_ms": 27904
+        },
+        {
+          "index": 77,
+          "word": "una",
+          "start_ms": 27904,
+          "end_ms": 28204
+        },
+        {
+          "index": 78,
+          "word": "sola",
+          "start_ms": 28204,
+          "end_ms": 28504
+        },
+        {
+          "index": 79,
+          "word": "voz",
+          "start_ms": 28504,
+          "end_ms": 28704
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "disidente para romper el",
+      "start_ms": 28704,
+      "end_ms": 30104,
+      "words": [
+        {
+          "index": 80,
+          "word": "disidente",
+          "start_ms": 28704,
+          "end_ms": 29304
+        },
+        {
+          "index": 81,
+          "word": "para",
+          "start_ms": 29304,
+          "end_ms": 29504
+        },
+        {
+          "index": 82,
+          "word": "romper",
+          "start_ms": 29504,
+          "end_ms": 30004
+        },
+        {
+          "index": 83,
+          "word": "el",
+          "start_ms": 30004,
+          "end_ms": 30104
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "hechizo;",
+      "start_ms": 30104,
+      "end_ms": 30504,
+      "words": [
+        {
+          "index": 84,
+          "word": "hechizo;",
+          "start_ms": 30104,
+          "end_ms": 30504
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "mira las diecinueve variaciones",
+      "start_ms": 30808,
+      "end_ms": 32308,
+      "words": [
+        {
+          "index": 85,
+          "word": "mira",
+          "start_ms": 30808,
+          "end_ms": 31008
+        },
+        {
+          "index": 86,
+          "word": "las",
+          "start_ms": 31008,
+          "end_ms": 31108
+        },
+        {
+          "index": 87,
+          "word": "diecinueve",
+          "start_ms": 31108,
+          "end_ms": 31608
+        },
+        {
+          "index": 88,
+          "word": "variaciones",
+          "start_ms": 31608,
+          "end_ms": 32308
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "en el video relacionado.",
+      "start_ms": 32308,
+      "end_ms": 33408,
+      "words": [
+        {
+          "index": 89,
+          "word": "en",
+          "start_ms": 32308,
+          "end_ms": 32408
+        },
+        {
+          "index": 90,
+          "word": "el",
+          "start_ms": 32408,
+          "end_ms": 32508
+        },
+        {
+          "index": 91,
+          "word": "video",
+          "start_ms": 32508,
+          "end_ms": 32808
+        },
+        {
+          "index": 92,
+          "word": "relacionado.",
+          "start_ms": 32808,
+          "end_ms": 33408
+        }
+      ]
+    }
+  ]
+}
