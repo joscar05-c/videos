@@ -7,7 +7,13 @@ description: >-
 
 # Faceless Psychology Production Pipeline
 
-Follow this 8-stage deterministic workflow for every new video in `projects/<project-slug>/`.
+Follow this 8-stage deterministic workflow with strict per-topic folder organization:
+- Long-form video + assets live in `projects/<tema-slug>/` and its renders in `renders/<tema-slug>/`.
+- Any bridge Reel/Short linked to that video lives as an independent subproject inside `projects/<tema-slug>/reels/<reel-slug>/` and its renders in `renders/<tema-slug>/reels/<reel-slug>/`.
+- Standalone Shorts live in `projects/<short-slug>/` and render into `renders/<short-slug>/`.
+Never dump `.mp4`, `.png`, or `.jpg` files directly in the root of `renders/`.
+
+Let `<proj>` be `projects/<tema-slug>` (or `projects/<tema-slug>/reels/<reel-slug>`) and `<out>` be the mirrored `renders/` subfolder: `renders/<tema-slug>` (or `renders/<tema-slug>/reels/<reel-slug>`).
 
 ## 1. Brief & Format Lock
 - Confirm **format**: `short` (`1080x1920`, 30 fps, 20–55 s) or `long` (`1920x1080`, 30 fps, 3–15 min).
@@ -49,24 +55,24 @@ Fix every error before rendering.
 ## 6. Render & FFmpeg Audio Mastering
 - Render video frames with HyperFrames:
 ```powershell
-npx hyperframes render projects/<slug> --quality standard -o projects/<slug>/raw.mp4
+npx hyperframes render <proj> --quality standard -o <proj>/raw.mp4
 ```
-- Master final MP4 into `renders/<slug>.mp4` with FFmpeg: normalize voiceover (`loudnorm=I=-14:TP=-1.5:LRA=11`) and mix optional ambient bed at `-26 dB` so narration remains crystal clear.
+- Master final MP4 into `<out>/<slug>.mp4` with FFmpeg: normalize voiceover (`loudnorm=I=-14:TP=-1.5:LRA=11`) and mix optional ambient bed at `-26 dB` so narration remains crystal clear.
 
 ## 7. Automated Quality Gate (`studio/qa_check.py`)
 ```powershell
-.venv\Scripts\python.exe studio/qa_check.py renders/<slug>.mp4 --format short
+.venv\Scripts\python.exe studio/qa_check.py <out>/<slug>.mp4 --format short
 ```
 (Use `--format long` for `1920x1080`.) Verify `qa_check.py` prints `PASS` before moving to the publishing stage.
 
 ## 8. Dual Thumbnails & Publishing Growth Kit (`studio/render_thumbnail.mjs` + `publishing-kit.md`)
 Every produced video MUST include both a `16:9` YouTube thumbnail and a dedicated `9:16` Reel/Short cover, plus a complete views/retention strategy:
-1. Generate text-free cinematic base artwork via `image-generator` in both `16:9` and `9:16`, save them to `projects/<slug>/thumbnails/bg-16x9.png` and `bg-9x16.png`, and visually inspect both via `read_file` to verify zero unwanted AI text.
-2. Author HTML/CSS/SVG overlays in `projects/<slug>/thumbnails/thumb-16x9.html` (`1280x720`, crisp 2–4 word hook, bottom-right YouTube timestamp corner `x: 1090..1280, y: 635..720` kept clear) and `projects/<slug>/thumbnails/thumb-9x16.html` (`1080x1920`, key headline + focal visual inside Instagram `1:1` profile grid `y: 420..1500` and `x: 110..970`).
-3. Render both formats locally on CPU and export safe-zone QA overlays:
+1. Generate text-free cinematic base artwork via `image-generator` in both `16:9` and `9:16`, save them to `<proj>/thumbnails/bg-16x9.png` and `bg-9x16.png`, and visually inspect both via `read_file` to verify zero unwanted AI text.
+2. Author HTML/CSS/SVG overlays in `<proj>/thumbnails/thumb-16x9.html` (`1280x720`, crisp 2–4 word hook, bottom-right YouTube timestamp corner `x: 1090..1280, y: 635..720` kept clear) and `<proj>/thumbnails/thumb-9x16.html` (`1080x1920`, key headline + focal visual inside Instagram `1:1` profile grid `y: 420..1500` and `x: 110..970`).
+3. Render both formats locally on CPU into `<out>/` and export safe-zone QA overlays:
 ```powershell
-node studio/render_thumbnail.mjs --html projects/<slug>/thumbnails/thumb-16x9.html --format youtube --out-png renders/<slug>-thumb-16x9.png --out-jpg renders/<slug>-thumb-16x9.jpg --safe-guide projects/<slug>/thumbnails/qa-safe-16x9.png; node studio/render_thumbnail.mjs --html projects/<slug>/thumbnails/thumb-9x16.html --format reel --out-png renders/<slug>-thumb-9x16.png --out-jpg renders/<slug>-thumb-9x16.jpg --safe-guide projects/<slug>/thumbnails/qa-safe-9x16.png
+node studio/render_thumbnail.mjs --html <proj>/thumbnails/thumb-16x9.html --format youtube --out-png <out>/thumb-16x9.png --out-jpg <out>/thumb-16x9.jpg --safe-guide <proj>/thumbnails/qa-safe-16x9.png; node studio/render_thumbnail.mjs --html <proj>/thumbnails/thumb-9x16.html --format reel --out-png <out>/thumb-9x16.png --out-jpg <out>/thumb-9x16.jpg --safe-guide <proj>/thumbnails/qa-safe-9x16.png
 ```
 4. Inspect both final PNGs and `qa-safe-*.png` overlays with `read_file` and verify each `.jpg` is strictly under `2 MB`.
-5. Author `projects/<slug>/publishing-kit.md` following Section 3 of `psychology-scriptwriter` (high-retention primary title + 2 A/B variants + Reel caption, SEO description + exact chapters + tags `<= 500` chars + hashtags, pinned comment, first-30s retention/Cards/End Screen plan, 2–3 Reel/Short bridge clips, and 24–48 h CTR/AVD optimization triggers).
+5. Author `<proj>/publishing-kit.md` following Section 3 of `psychology-scriptwriter` (high-retention primary title + 2 A/B variants + Reel caption, SEO description + exact chapters + tags `<= 500` chars + hashtags, pinned comment, first-30s retention/Cards/End Screen plan, 2–3 Reel/Short bridge clips, and 24–48 h CTR/AVD optimization triggers).
 6. Deliver only after `qa_check.py` prints `PASS`, both `16:9` and `9:16` thumbnails pass visual QA (`JPG < 2 MB`), and `publishing-kit.md` is complete.

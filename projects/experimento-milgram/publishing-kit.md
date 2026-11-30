@@ -1,7 +1,8 @@
 # Kit de Publicación, Miniaturas Duales y Estrategia de Vistas — El Experimento de Milgram (`1961`)
 
-- **Video maestro (`16:9`):** [experimento-milgram-completo-16x9.mp4](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-completo-16x9.mp4) (`1920×1080`, `30.0 fps`, `05:51` · `351.321 s`, `23.25 MB`, voz `gemini-3.8-flash-tts` / `Charon`)
-- **Subtítulos cerrados (`SRT`):** [subtitles-completo.srt](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram-largo/subtitles-completo.srt) (`218` cues)
+- **Video maestro (`16:9`):** [experimento-milgram-completo-16x9.mp4](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram/experimento-milgram-completo-16x9.mp4) (`1920×1080`, `30.0 fps`, `05:51` · `351.321 s`, `23.25 MB`, voz `gemini-3.8-flash-tts` / `Charon`)
+- **Subtítulos cerrados (`SRT`):** [subtitles-completo.srt](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram/subtitles-completo.srt) (`218` cues)
+- **Trilogía de Reels puente:** [reels/](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram/reels/) (`milgram-reel-1-muro`, `milgram-reel-2-maquina`, `milgram-reel-3-rebelde`)
 - **Canal / Idioma:** Psicología Conductual, Cognitiva y Social (`ES`)
 
 ---
@@ -32,8 +33,8 @@
 
 | Formato | Archivos exportados | Fuente HTML | Peso verificado | Zona segura aplicada |
 | :--- | :--- | :--- | :--- | :--- |
-| **YouTube Horizontal (`16:9` · `1280×720`)** | [experimento-milgram-thumb-16x9.jpg](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-thumb-16x9.jpg) · [PNG](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-thumb-16x9.png) | [thumb-16x9.html](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram-largo/thumbnails/thumb-16x9.html) | `98.7 KB` JPG (`q=92`, `< 2 MB`) · `955.1 KB` PNG | Texto dentro del margen 5%; esquina inferior derecha (`x: 1090..1280, y: 635..720`) libre para la insignia de duración `06:28` de YouTube |
-| **Reels / Shorts / TikTok (`9:16` · `1080×1920`)** | [experimento-milgram-thumb-9x16.jpg](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-thumb-9x16.jpg) · [PNG](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram-thumb-9x16.png) | [thumb-9x16.html](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram-largo/thumbnails/thumb-9x16.html) | `150.7 KB` JPG (`q=92`, `< 2 MB`) · `1641.7 KB` PNG | Titular (`65% PRESIONÓ 450V`) + tarjeta inferior (`¿TÚ OBEDECERÍAS? · PELIGRO XXX`) + punto focal de la mano 100% dentro del recorte de perfil `1:1` de Instagram (`y: 420..1500`) y caja segura (`x: 110..970`), sin invadir UI superior/inferior ni barra de acciones derecha |
+| **YouTube Horizontal (`16:9` · `1280×720`)** | [thumb-16x9.jpg](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram/thumb-16x9.jpg) · [PNG](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram/thumb-16x9.png) | [thumb-16x9.html](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram/thumbnails/thumb-16x9.html) | `98.7 KB` JPG (`q=92`, `< 2 MB`) · `955.1 KB` PNG | Texto dentro del margen 5%; esquina inferior derecha (`x: 1090..1280, y: 635..720`) libre para la insignia de duración `06:28` de YouTube |
+| **Reels / Shorts / TikTok (`9:16` · `1080×1920`)** | [thumb-9x16.jpg](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram/thumb-9x16.jpg) · [PNG](file:///c:/laragon/www/AI%20Videos/renders/experimento-milgram/thumb-9x16.png) | [thumb-9x16.html](file:///c:/laragon/www/AI%20Videos/projects/experimento-milgram/thumbnails/thumb-9x16.html) | `150.7 KB` JPG (`q=92`, `< 2 MB`) · `1641.7 KB` PNG | Titular (`65% PRESIONÓ 450V`) + tarjeta inferior (`¿TÚ OBEDECERÍAS? · PELIGRO XXX`) + punto focal de la mano 100% dentro del recorte de perfil `1:1` de Instagram (`y: 420..1500`) y caja segura (`x: 110..970`), sin invadir UI superior/inferior ni barra de acciones derecha |
 
 ---
 

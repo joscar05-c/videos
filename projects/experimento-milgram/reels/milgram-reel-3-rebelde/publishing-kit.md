@@ -1,9 +1,9 @@
 # Kit de Publicación y Estrategia de Vistas — Reel 3/3: *El Efecto del Primer Rebelde (65% vs. 90%)* (`milgram-reel-3-rebelde`)
 
-- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/milgram-reel-3-rebelde.mp4` (`34.6 s`)
-- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/milgram-reel-3-rebelde-thumb-16x9.png` / `.jpg` (`< 2 MB`)
-- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/milgram-reel-3-rebelde-thumb-9x16.png` / `.jpg` (`< 2 MB`)
-- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
+- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/experimento-milgram/reels/milgram-reel-3-rebelde/milgram-reel-3-rebelde.mp4` (`34.6 s`)
+- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/experimento-milgram/reels/milgram-reel-3-rebelde/thumb-16x9.png` / `.jpg` (`< 2 MB`)
+- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/experimento-milgram/reels/milgram-reel-3-rebelde/thumb-9x16.png` / `.jpg` (`< 2 MB`)
+- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
 - **Rol en la Trilogía 3D:** **Entrega 3 (+72 h — Revelación Estadística y Antídoto Social)**. Muestra con `40` figuras esculpidas en 3D cómo la apuesta de 40 psiquiatras (`< 1%`) falló (`65%` obedeció solo), pero bastaron `2` compañeros rebeldes para que el `90%` rompiera con la autoridad.
 
 ---

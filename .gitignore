@@ -12,13 +12,13 @@ vendor/
 *.pyo
 
 # Rendered outputs & temporary frame/media artifacts
-renders/*.mp4
-renders/*.mov
-renders/*.webm
-renders/*.png
-renders/*.jpg
-renders/*.jpeg
-renders/*.webp
+renders/**/*.mp4
+renders/**/*.mov
+renders/**/*.webm
+renders/**/*.png
+renders/**/*.jpg
+renders/**/*.jpeg
+renders/**/*.webp
 projects/**/thumbnails/bg-*.png
 projects/**/thumbnails/bg-*.jpg
 projects/**/thumbnails/qa-*.png

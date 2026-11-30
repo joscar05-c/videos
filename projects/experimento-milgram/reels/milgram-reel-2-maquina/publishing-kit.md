@@ -1,9 +1,9 @@
 # Kit de Publicación y Estrategia de Vistas — Reel 2/3: *Despiece 3D de la Máquina de 450V* (`milgram-reel-2-maquina`)
 
-- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/milgram-reel-2-maquina.mp4` (`36.6 s`)
-- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/milgram-reel-2-maquina-thumb-16x9.png` / `.jpg` (`< 2 MB`)
-- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/milgram-reel-2-maquina-thumb-9x16.png` / `.jpg` (`< 2 MB`)
-- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
+- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/experimento-milgram/reels/milgram-reel-2-maquina/milgram-reel-2-maquina.mp4` (`36.6 s`)
+- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/experimento-milgram/reels/milgram-reel-2-maquina/thumb-16x9.png` / `.jpg` (`< 2 MB`)
+- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/experimento-milgram/reels/milgram-reel-2-maquina/thumb-9x16.png` / `.jpg` (`< 2 MB`)
+- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
 - **Rol en la Trilogía 3D:** **Entrega 2 (+24 h — Despiece Mecánico y Trampa Cognitiva)**. Desarma en vista explotada (*Exploded View 3D*) el generador de Yale para revelar por qué su diseño de `30` pasos de `+15V` anula el freno moral humano.
 
 ---
@@ -71,7 +71,7 @@ maquina experimento de milgram,generador 450v yale 3d,compromiso escalonado psic
 - **22.2–29.4 s (Clímax Visual):** Apertura vertical en 4 capas (*Exploded View*) exponiendo el transformador fantasma en malla roja (`wireframe`) y la placa señuelo, antes de cerrarse de golpe en `00:29.4`.
 - **Cortes puente / Reposteado:**
   1. En **Instagram Stories**, compartir captura del despiece 3D con encuesta interactiva: *«¿En qué voltaje crees que para la mayoría? [150V] vs [450V]»*.
-  2. En la **pestaña Comunidad de YouTube**, publicar `renders/milgram-reel-2-maquina-thumb-16x9.jpg` enlazando al documental largo.
+  2. En la **pestaña Comunidad de YouTube**, publicar `renders/experimento-milgram/reels/milgram-reel-2-maquina/thumb-16x9.jpg` enlazando al documental largo.
 
 ### D. Protocolo de Iteración a las 24–48 Horas
 1. **Tasa de *Viewed vs. Swiped Away*:**

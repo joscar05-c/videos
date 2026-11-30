@@ -1,9 +1,9 @@
 # Kit de Publicación y Estrategia de Vistas — Reel 1/3: *El Muro Falso de Yale* (`milgram-reel-1-muro`)
 
-- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/milgram-reel-1-muro.mp4` (`38.2 s`)
-- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/milgram-reel-1-muro-thumb-16x9.png` / `.jpg` (`< 2 MB`)
-- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/milgram-reel-1-muro-thumb-9x16.png` / `.jpg` (`< 2 MB`)
-- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
+- **Archivo de video masterizado (`9:16` · `1080×1920 @ 30fps`):** `renders/experimento-milgram/reels/milgram-reel-1-muro/milgram-reel-1-muro.mp4` (`38.2 s`)
+- **Miniatura YouTube Horizontal (`16:9` · `1280×720`):** `renders/experimento-milgram/reels/milgram-reel-1-muro/thumb-16x9.png` / `.jpg` (`< 2 MB`)
+- **Portada Reels / Shorts (`9:16` · `1080×1920`):** `renders/experimento-milgram/reels/milgram-reel-1-muro/thumb-9x16.png` / `.jpg` (`< 2 MB`)
+- **Video Largo Relacionado (Puente de Tráfico):** `renders/experimento-milgram/experimento-milgram-completo-16x9.mp4` (`05:51`) — *«El Experimento Prohibido de Yale que Aterró a la Psicología»*
 - **Rol en la Trilogía 3D:** **Entrega 1 (Día 0 — Gancho Forense Espacial)**. Abre el misterio mostrando en corte arquitectónico 3D lo que ocultaba la pared divisoria del sótano de Yale en 1961.
 
 ---
@@ -58,7 +58,7 @@ experimento de milgram,stanley milgram yale 1961,el muro falso de yale,obedienci
 ## 3. Estrategia de Retención, Tráfico Cruzado e Iteración
 
 ### A. Configuración del Puente *Short → Video Largo* en YouTube Studio
-1. Sube `renders/milgram-reel-1-muro.mp4` desde escritorio en **YouTube Studio → Detalles del video**.
+1. Sube `renders/experimento-milgram/reels/milgram-reel-1-muro/milgram-reel-1-muro.mp4` desde escritorio en **YouTube Studio → Detalles del video**.
 2. En el panel derecho, haz clic en **«Video relacionado»** (*Related video*) y selecciona **`El Experimento Prohibido de Yale que Aterró a la Psicología` (`05:51`)**.
 3. Verifica que el banner blanco `▼ VIDEO RELACIONADO: EL CASO COMPLETO` (que entra en `00:34.2`) apunte visualmente hacia el enlace clicable nativo de YouTube Shorts situado encima del título del Short.
 
