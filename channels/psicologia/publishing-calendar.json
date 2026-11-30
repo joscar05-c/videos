@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "channel": "Psicología Faceless Studio",
+  "timezone": "-05:00",
+  "cadence": {
+    "timezone": "-05:00",
+    "long_weekdays": [
+      1,
+      4
+    ],
+    "long_time": "18:00",
+    "short_weekdays": [
+      0,
+      2,
+      3,
+      5,
+      6
+    ],
+    "short_time": "18:30",
+    "bridge_offsets_hours": [
+      0,
+      24,
+      72
+    ]
+  },
+  "updated_at": "2026-11-29T23:44:23-05:00",
+  "items": [
+    {
+      "id": "demo-efecto-zeigarnik-short",
+      "slug": "demo-efecto-zeigarnik-short",
+      "parent_id": null,
+      "format": "short",
+      "title": "El fallo invisible que mantiene tu mente atrapada de madrugada",
+      "title_variants": [
+        "El fallo invisible que mantiene tu mente atrapada de madrugada",
+        "Por qué no puedes soltar lo que quedó a medias (Efecto Zeigarnik)",
+        "El truco de 10 segundos para apagar pensamientos intrusivos"
+      ],
+      "description": null,
+      "tags": [],
+      "pinned_comment": null,
+      "bridge_offset_hours": null,
+      "bridge_hint": null,
+      "metadata_source": "storyboard.md (parcial)",
+      "files": {
+        "project_dir": "projects/demo-efecto-zeigarnik-short",
+        "render_dir": "renders/demo-efecto-zeigarnik-short",
+        "video_mp4": "renders/demo-efecto-zeigarnik-short/demo-efecto-zeigarnik-short.mp4",
+        "thumb_16x9_jpg": null,
+        "thumb_9x16_jpg": null,
+        "srt": "projects/demo-efecto-zeigarnik-short/subtitles.srt",
+        "publishing_kit": null
+      },
+      "media": {
+        "size_mb": 2.22,
+        "duration_sec": 26.8,
+        "width": 1080,
+        "height": 1920
+      },
+      "missing": [
+        "thumb-9x16.jpg",
+        "publishing-kit.md",
+        "seo_description"
+      ],
+      "is_ready": false,
+      "status": "draft_in_progress",
+      "scheduled_for": null,
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "efecto-spotlight-short",
+      "slug": "efecto-spotlight-short",
+      "parent_id": null,
+      "format": "short",
+      "title": "La razón científica por la que casi nadie nota tus errores",
+      "title_variants": [
+        "La razón científica por la que casi nadie nota tus errores",
+        "El experimento de la camiseta ridícula (Efecto Spotlight)",
+        "Por qué sientes que todos te miran… cuando en realidad no es así"
+      ],
+      "description": null,
+      "tags": [],
+      "pinned_comment": null,
+      "bridge_offset_hours": null,
+      "bridge_hint": null,
+      "metadata_source": "storyboard.md (parcial)",
+      "files": {
+        "project_dir": "projects/efecto-spotlight-short",
+        "render_dir": "renders/efecto-spotlight-short",
+        "video_mp4": "renders/efecto-spotlight-short/efecto-spotlight-short.mp4",
+        "thumb_16x9_jpg": null,
+        "thumb_9x16_jpg": null,
+        "srt": "projects/efecto-spotlight-short/subtitles.srt",
+        "publishing_kit": null
+      },
+      "media": {
+        "size_mb": 1.9,
+        "duration_sec": 33.8,
+        "width": 1080,
+        "height": 1920
+      },
+      "missing": [
+        "thumb-9x16.jpg",
+        "publishing-kit.md",
+        "seo_description"
+      ],
+      "is_ready": false,
+      "status": "draft_in_progress",
+      "scheduled_for": null,
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "experimento-milgram",
+      "slug": "experimento-milgram",
+      "parent_id": null,
+      "format": "long",
+      "title": "El Experimento Prohibido de Yale que Aterró a la Psicología",
+      "title_variants": [
+        "El Experimento Prohibido de Yale que Aterró a la Psicología",
+        "Por Qué Personas Normales Cruzan el Límite Sin Darse Cuenta",
+        "El Experimento de Milgram Explicado: La Trampa de la Autoridad"
+      ],
+      "description": "40 psiquiatras juraron que menos del 1% llegaría hasta el final. En realidad, el 65% presionó la descarga máxima solo porque un desconocido con bata blanca se lo pidió.\n\nDescubre paso a paso cómo funcionó el famoso Experimento de Milgram en la Universidad de Yale (1961) y los 4 mecanismos psicológicos invisibles —estado agéntico, compromiso escalonado, autoridad institucional y distancia moral— que siguen moldeando nuestra obediencia en el trabajo, en grupo y en la vida diaria sin que lo notemos.\n\n⏱️ Capítulos del documental:\n00:00 Cold Open — El Experimento de Milgram\n00:52 Capítulo I — Yale, 1961: El Anuncio y la Máquina Falsa\n02:14 Capítulo II — La Escalada y las 4 Órdenes del Protocolo\n03:34 Capítulo III — 4 Mecanismos Psicológicos de la Obediencia\n04:54 Capítulo IV — Cómo Romper el Piloto Automático (+ Asch 1951)\n\n📚 Referencias citadas:\n- Stanley Milgram (1963), \"Behavioral Study of Obedience\", Journal of Abnormal and Social Psychology.\n- Stanley Milgram (1974), \"Obedience to Authority: An Experimental View\" (19 variaciones con >700 participantes).\n- Siguiente expediente adelantado al final: Solomon Asch (1951) sobre conformidad grupal.\n\n💬 ¿En qué punto crees honestamente que tú habrías dicho \"basta\" y por qué? Te leo en los comentarios.\n🔔 Suscríbete para el Expediente #02: el experimento donde 7 extraños te hacen negar lo que ves con tus propios ojos.\n\n#Psicologia #ExperimentoDeMilgram #PsicologiaSocial #Documental",
+      "tags": [
+        "experimento de milgram",
+        "stanley milgram 1961",
+        "psicologia de la obediencia",
+        "experimentos psicologicos prohibidos",
+        "psicologia oscura",
+        "psicologia social",
+        "estado agentico",
+        "pie en la puerta",
+        "disonancia cognitiva",
+        "conformidad social",
+        "experimento yale 450v",
+        "por que obedecemos a la autoridad",
+        "documental psicologia español",
+        "solomon asch",
+        "psicologia del comportamiento"
+      ],
+      "pinned_comment": "Pregunta rápida para debatir con honestidad:\nSi hubieras entrado ese día en Yale por $4, sin saber el truco y con alguien en bata blanca repitiendo \"yo asumo toda la responsabilidad\"...\n👉 ¿En qué momento exacto te habrías levantado de la silla: 75V (primer quejido), 150V (cuando Wallace pide salir) o 300V (golpes en la pared)?",
+      "bridge_offset_hours": null,
+      "bridge_hint": null,
+      "metadata_source": "publishing-kit.md",
+      "files": {
+        "project_dir": "projects/experimento-milgram",
+        "render_dir": "renders/experimento-milgram",
+        "video_mp4": "renders/experimento-milgram/experimento-milgram-completo-16x9.mp4",
+        "thumb_16x9_jpg": "renders/experimento-milgram/thumb-16x9.jpg",
+        "thumb_9x16_jpg": "renders/experimento-milgram/thumb-9x16.jpg",
+        "srt": "projects/experimento-milgram/subtitles-completo.srt",
+        "publishing_kit": "projects/experimento-milgram/publishing-kit.md"
+      },
+      "media": {
+        "size_mb": 23.25,
+        "duration_sec": 351.32,
+        "width": 1920,
+        "height": 1080
+      },
+      "missing": [],
+      "is_ready": true,
+      "status": "scheduled_local",
+      "scheduled_for": "2026-12-01T18:00:00-05:00",
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "experimento-milgram/milgram-reel-1-muro",
+      "slug": "milgram-reel-1-muro",
+      "parent_id": "experimento-milgram",
+      "format": "short",
+      "title": "Lo que ocultaba la pared secreta del sótano de Yale (1961)",
+      "title_variants": [
+        "Lo que ocultaba la pared secreta del sótano de Yale (1961)",
+        "Los gritos de 450V en Yale jamás vinieron de un cable",
+        "Por qué nadie miró detrás de este muro en el caso Milgram"
+      ],
+      "description": "En 1961, una simple pared en el sótano de la Universidad de Yale convenció a ciudadanos comunes de aplicar 450 voltios a un desconocido.\nCuando atravesamos ese muro en esta reconstrucción forense 3D, el verdadero experimento queda al descubierto.\n\nEn el célebre estudio de obediencia a la autoridad de Stanley Milgram, los voluntarios creían escuchar a un hombre suplicar por su corazón desde la habitación contigua. En realidad, el cable estaba desconectado en el suelo y los gritos salían de una grabadora de carrete abierto mientras un investigador de bata blanca repetía cuatro órdenes frías. La víctima era ficticia, pero la obediencia humana fue inquietantemente real.\n\n👇 MIRA EL DOCUMENTAL COMPLETO (05:51) EN EL ENLACE DE «VIDEO RELACIONADO» Justo encima del título de este Short: «El Experimento Prohibido de Yale que Aterró a la Psicología».\n\n⏱️ ESTRUCTURA DEL REEL (38s):\n00:00 El sótano de Yale en 1961 y la consola de descargas\n00:08 Los gritos a través del muro y la súplica cardíaca\n00:22 Corte 3D a través de la pared: silla vacía y grabadora\n00:31 Las 4 órdenes del investigador y acceso al documental completo\n\n📚 FUENTES ACADÉMICAS:\n• Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371–378.\n• Milgram, S. (1974). Obedience to Authority: An Experimental View. Harper & Row (Yale University Archives).\n\n💬 ¿En qué momento habrías soltado tú el interruptor: a los 150V o habrías confiado en la bata blanca? Te leo en comentarios y suscríbete para las partes 2 y 3 en 3D.\n\n#psicologia #experimentodemilgram #yale #obediencia #psicologiasocial #shortspsicologia",
+      "tags": [
+        "experimento de milgram",
+        "stanley milgram yale 1961",
+        "el muro falso de yale",
+        "obediencia a la autoridad",
+        "psicologia oscura",
+        "experimentos psicologicos prohibidos",
+        "450 voltios milgram",
+        "psicologia social documental",
+        "animacion 3d psicologia",
+        "por que obedecemos a la autoridad",
+        "historia de la psicologia",
+        "experimento de yale descargas",
+        "conducta humana",
+        "documental psicologia español",
+        "trilogia milgram 3d"
+      ],
+      "pinned_comment": "Dato perturbador que casi nadie nota: a los **150 voltios**, el actor gritaba *\"¡Sáquenme de aquí, sufro del corazón!\"*… y aun así la mayoría siguió subiendo hasta **450V** solo porque el hombre de bata gris dijo *\"El experimento requiere que usted continúe\"*. ¿Crees que hoy somos más libres o más obedientes que en 1961? 👇 *(Documental completo de 6 min fijado arriba en el botón de Video Relacionado)*",
+      "bridge_offset_hours": 0,
+      "bridge_hint": "Día 0",
+      "metadata_source": "publishing-kit.md",
+      "files": {
+        "project_dir": "projects/experimento-milgram/reels/milgram-reel-1-muro",
+        "render_dir": "renders/experimento-milgram/reels/milgram-reel-1-muro",
+        "video_mp4": "renders/experimento-milgram/reels/milgram-reel-1-muro/milgram-reel-1-muro.mp4",
+        "thumb_16x9_jpg": "renders/experimento-milgram/reels/milgram-reel-1-muro/thumb-16x9.jpg",
+        "thumb_9x16_jpg": "renders/experimento-milgram/reels/milgram-reel-1-muro/thumb-9x16.jpg",
+        "srt": "projects/experimento-milgram/reels/milgram-reel-1-muro/subtitles.srt",
+        "publishing_kit": "projects/experimento-milgram/reels/milgram-reel-1-muro/publishing-kit.md"
+      },
+      "media": {
+        "size_mb": 10.18,
+        "duration_sec": 38.2,
+        "width": 1080,
+        "height": 1920
+      },
+      "missing": [],
+      "is_ready": true,
+      "status": "scheduled_local",
+      "scheduled_for": "2026-12-01T18:30:00-05:00",
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "experimento-milgram/milgram-reel-2-maquina",
+      "slug": "milgram-reel-2-maquina",
+      "parent_id": "experimento-milgram",
+      "format": "short",
+      "title": "Abrimos en 3D la máquina de 450V del experimento de Yale",
+      "title_variants": [
+        "Abrimos en 3D la máquina de 450V del experimento de Yale",
+        "La trampa de 30 interruptores que doblegó a mentes sanas",
+        "Por qué nadie empieza en 450V: el truco oculto de Milgram"
+      ],
+      "description": "Nadie entra a una sala dispuesto a accionar un interruptor letal de 450 voltios en el primer minuto.\nPero cuando abrimos en 3D el generador de Stanley Milgram, descubrimos la pieza exacta que hackeó la conciencia humana.\n\nEl panel de acero cepillado usado en la Universidad de Yale tenía 30 palancas cromadas separadas por apenas 15 voltios de diferencia: desde 15V («Descarga leve») hasta 450V («XXX»). Al desmontar su chasis en vista explotada 3D, comprobamos que jamás tuvo un transformador de alta tensión real: solo relés sonoros y luces piloto. La verdadera máquina era psicológica: la trampa del compromiso escalonado, donde justificar el paso anterior vuelve casi imposible detenerse en el siguiente.\n\n👇 DESCUBRE CÓMO ROMPER ESTA TRAMPA EN EL DOCUMENTAL COMPLETO (05:51): Toca el enlace de «VIDEO RELACIONADO» justo encima del título («El Experimento Prohibido de Yale que Aterró a la Psicología»).\n\n⏱️ ESTRUCTURA DEL REEL (36s):\n00:00 El generador de acero de Yale (Modelo 1961)\n00:10 Escalada gradual: las 30 palancas subiendo de +15V en +15V\n00:22 Vista explotada 3D: chasis hueco sin transformador real\n00:29 La trampa del compromiso escalonado en la vida moderna\n\n📚 FUENTES ACADÉMICAS:\n• Milgram, S. (1963). Behavioral Study of Obedience. Journal of Abnormal and Social Psychology, 67(4), 371–378.\n• Burger, J. M. (2009). Replicating Milgram: Would People Still Obey Today? American Psychologist, 64(1), 1–11.\n\n💬 ¿Dónde has visto usar hoy esta misma escalada de «solo un pequeño paso más» (trabajo, ventas, sectas o redes)? Déjalo en comentarios y suscríbete para la Parte 3.\n\n#psicologia #experimentodemilgram #sesgoscognitivos #compromisoescalonado #psicologiaoscura #shorts",
+      "tags": [
+        "maquina experimento de milgram",
+        "generador 450v yale 3d",
+        "compromiso escalonado psicologia",
+        "escalada de compromiso",
+        "stanley milgram explicacion",
+        "despiece 3d maquina milgram",
+        "por que la gente obedece",
+        "manipulacion gradual psicologia",
+        "experimentos psicologicos famosos",
+        "jerry burger replicacion milgram",
+        "psicologia social aplicada",
+        "trampas mentales",
+        "conducta humana documental",
+        "shorts de psicologia"
+      ],
+      "pinned_comment": "La regla de los **+15 voltios** explica casi toda manipulación moderna: si ya aceptaste el paso 14 (210V), detenerte en el paso 15 (225V) te obliga a admitir que los 14 anteriores estuvieron mal. ¿En qué situación cotidiana te costó más decir *\"hasta aquí\"* a tiempo? 👇 *(En el Video Relacionado de arriba analizamos el experimento completo minuto a minuto)*",
+      "bridge_offset_hours": 24,
+      "bridge_hint": "+24 h",
+      "metadata_source": "publishing-kit.md",
+      "files": {
+        "project_dir": "projects/experimento-milgram/reels/milgram-reel-2-maquina",
+        "render_dir": "renders/experimento-milgram/reels/milgram-reel-2-maquina",
+        "video_mp4": "renders/experimento-milgram/reels/milgram-reel-2-maquina/milgram-reel-2-maquina.mp4",
+        "thumb_16x9_jpg": "renders/experimento-milgram/reels/milgram-reel-2-maquina/thumb-16x9.jpg",
+        "thumb_9x16_jpg": "renders/experimento-milgram/reels/milgram-reel-2-maquina/thumb-9x16.jpg",
+        "srt": "projects/experimento-milgram/reels/milgram-reel-2-maquina/subtitles.srt",
+        "publishing_kit": "projects/experimento-milgram/reels/milgram-reel-2-maquina/publishing-kit.md"
+      },
+      "media": {
+        "size_mb": 16.37,
+        "duration_sec": 36.6,
+        "width": 1080,
+        "height": 1920
+      },
+      "missing": [],
+      "is_ready": true,
+      "status": "scheduled_local",
+      "scheduled_for": "2026-12-02T18:30:00-05:00",
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "experimento-milgram/milgram-reel-3-rebelde",
+      "slug": "milgram-reel-3-rebelde",
+      "parent_id": "experimento-milgram",
+      "format": "short",
+      "title": "Lo único que rompió el hechizo de obediencia en Yale",
+      "title_variants": [
+        "Lo único que rompió el hechizo de obediencia en Yale",
+        "40 psiquiatras apostaron que nadie lo haría (fallaron)",
+        "El efecto dominó cuando una sola persona dice «NO»"
+      ],
+      "description": "Antes del experimento de Yale, 40 psiquiatras apostaron que menos del 1% de personas sanas llegaría a los 450 voltios.\nSe equivocaron de extremo a extremo… hasta que Stanley Milgram probó la variación número 17.\n\nCuando el participante estaba completamente solo frente al investigador, el 65% (26 de cada 40 sujetos) obedeció hasta el final. Pero cuando Milgram colocó en la misma sala a dos compañeros que se plantaron y se negaron a continuar, ocurrió un efecto dominó inmediato: el 90% de los participantes desafió a la autoridad y abandonó la máquina. No hace falta cambiar a toda una multitud; basta una primera voz disidente para devolverle la libertad al resto.\n\n👇 MIRA LAS 19 VARIACIONES EN EL DOCUMENTAL COMPLETO (05:51): Toca el enlace «VIDEO RELACIONADO» justo encima del título («El Experimento Prohibido de Yale que Aterró a la Psicología»).\n\n⏱️ ESTRUCTURA DEL REEL (34s):\n00:00 La predicción fallida de los 40 psiquiatras (< 1%)\n00:07 Solos frente a la autoridad: el 65% obedece (26 de 40)\n00:19 Variación #17: dos compañeros se plantan y dicen «NO»\n00:23 Onda dominó 3D: el 90% se rebela al instante (36 de 40)\n\n📚 FUENTES ACADÉMICAS:\n• Milgram, S. (1965). Liberating Effects of Group Pressure. Journal of Personality and Social Psychology, 1(2), 127–134.\n• Milgram, S. (1974). Obedience to Authority: An Experimental View (Capítulo 9: Group Effects, Experimento 17).\n\n💬 ¿Alguna vez viste cambiar a todo un grupo en el trabajo o en tu familia en cuanto UNA sola persona se atrevió a hablar primero? Cuéntalo abajo y suscríbete.\n\n#psicologia #experimentodemilgram #psicologiasocial #disidencia #conductahumana #shortspsicologia",
+      "tags": [
+        "variaciones experimento de milgram",
+        "pares rebeldes milgram",
+        "40 psiquiatras milgram prediccion",
+        "65 por ciento milgram",
+        "como resistir la presion de grupo",
+        "psicologia de la rebeldia",
+        "stanley milgram experimento 17",
+        "obediencia vs disidencia",
+        "efecto domino psicologia social",
+        "valentia moral psicologia",
+        "documental milgram español",
+        "visualizacion 3d datos psicologia",
+        "conducta humana yale",
+        "shorts psicologia"
+      ],
+      "pinned_comment": "La lección más luminosa de toda la psicología social: **el miedo es contagioso, pero el coraje lo es todavía más**. Solos, 26 de 40 cedieron; con dos aliados diciendo *\"No\"*, 36 de 40 se liberaron. Comparte este Short con esa persona que nunca tiene miedo de ser la primera en hablar. 👇 *(Las 19 variaciones completas están en el Video Relacionado de arriba)*",
+      "bridge_offset_hours": 72,
+      "bridge_hint": "+72 h",
+      "metadata_source": "publishing-kit.md",
+      "files": {
+        "project_dir": "projects/experimento-milgram/reels/milgram-reel-3-rebelde",
+        "render_dir": "renders/experimento-milgram/reels/milgram-reel-3-rebelde",
+        "video_mp4": "renders/experimento-milgram/reels/milgram-reel-3-rebelde/milgram-reel-3-rebelde.mp4",
+        "thumb_16x9_jpg": "renders/experimento-milgram/reels/milgram-reel-3-rebelde/thumb-16x9.jpg",
+        "thumb_9x16_jpg": "renders/experimento-milgram/reels/milgram-reel-3-rebelde/thumb-9x16.jpg",
+        "srt": "projects/experimento-milgram/reels/milgram-reel-3-rebelde/subtitles.srt",
+        "publishing_kit": "projects/experimento-milgram/reels/milgram-reel-3-rebelde/publishing-kit.md"
+      },
+      "media": {
+        "size_mb": 16.17,
+        "duration_sec": 34.6,
+        "width": 1080,
+        "height": 1920
+      },
+      "missing": [],
+      "is_ready": true,
+      "status": "scheduled_local",
+      "scheduled_for": "2026-12-04T18:30:00-05:00",
+      "youtube": {},
+      "notes": ""
+    },
+    {
+      "id": "paradoja-evitacion-ansiedad",
+      "slug": "paradoja-evitacion-ansiedad",
+      "parent_id": null,
+      "format": "long",
+      "title": "Por Qué Tu Cerebro Castiga Cada Vez Que Huye de la Ansiedad",
+      "title_variants": [
+        "Por Qué Tu Cerebro Castiga Cada Vez Que Huye de la Ansiedad",
+        "La Trampa Mental Que Se Activa Cada Vez Que Evitas Lo Incómodo",
+        "El Experimento del Oso Blanco Que Explica Toda Tu Ansiedad"
+      ],
+      "description": "¿Por qué intentar calmarte a la fuerza o evitar lo que te incomoda termina multiplicando tu ansiedad al día siguiente?\n\nEn este documental de psicología cognitiva y neurociencia desmontamos la paradoja del control emocional: desde el famoso experimento del \"oso blanco\" de Daniel Wegner en 1987 hasta el refuerzo negativo de la evitación experiencial, el Principio del Detector de Humo de Randolph Nesse y la regla biológica de los 90 segundos. Al final descubrirás 3 ajustes concretos respaldados por la terapia de exposición y aceptación (ACT) para desactivar la falsa alarma sin fingir calma.\n\n⏱️ CAPÍTULOS\n00:00 La prueba del oso blanco (y la trampa del alivio rápido)\n00:50 El experimento de Daniel Wegner (1987) y los procesos irónicos\n02:08 Refuerzo negativo: cómo escapar construye una jaula invisible\n03:23 El Detector de Humo (Randolph Nesse) y la ola de 90 segundos\n04:42 3 ajustes científicos para romper el ciclo sin pelear contra ti\n\n📚 FUENTES Y REFERENCIAS ACADÉMICAS\n• Wegner, D. M., Schneider, D. J., Carter, S. R., & White, T. L. (1987). Paradoxical effects of thought suppression. Journal of Personality and Social Psychology, 53(1), 5–13.\n• Wegner, D. M. (1994). Ironic processes of mental control. Psychological Review, 101(1), 34–52.\n• Nesse, R. M. (2005). Natural selection and the regulation of defensive responses: A signal detection analysis of the smoke detector principle. Evolution and Human Behavior, 26(1), 88–105.\n• Lieberman, M. D., et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421–428.\n• Craske, M. G., et al. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy, 58, 10–23.\n• Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment Therapy (ACT).\n\n💬 Cuéntame abajo: ¿cuál es la situación que más has evitado últimamente buscando \"estar tranquilo\" y terminó pesándote más? Te leo en los comentarios.\n\n🔔 Suscríbete y activa la campana para el próximo episodio: ¿por qué la ansiedad espera justo a que apagues la luz a las 3:00 AM?\n\n⚠️ Nota: Este contenido es divulgación científica y educativa; no sustituye evaluación ni tratamiento psicológico o médico profesional.\n\n#Psicologia #Ansiedad #Neurociencia #PsicologiaCognitiva #SaludMental",
+      "tags": [
+        "paradoja de la ansiedad",
+        "por que vuelve la ansiedad",
+        "evitacion experiencial",
+        "experimento del oso blanco",
+        "daniel wegner 1987",
+        "teoria de procesos ironicos",
+        "refuerzo negativo ansiedad",
+        "principio del detector de humo",
+        "randolph nesse",
+        "ola de 90 segundos ansiedad",
+        "como superar la ansiedad psicologia",
+        "terapia de exposicion",
+        "aprendizaje inhibitorio",
+        "etiquetado emocional amigdala",
+        "psicologia cognitiva documental",
+        "por que evitar empeora la ansiedad",
+        "neurociencia de la ansiedad",
+        "control mental ironico"
+      ],
+      "pinned_comment": "Hagamos la prueba del minuto 0:00 aquí abajo 👇\nCuando te dije *\"no pienses en un oso blanco\"*, ¿cuántos segundos aguantaste antes de verlo?\nY si te animas: ¿qué pequeña situación incómoda vas a sostener **5 minutos más** esta semana sin sacar el teléfono ni escapar?",
+      "bridge_offset_hours": null,
+      "bridge_hint": null,
+      "metadata_source": "publishing-kit.md",
+      "files": {
+        "project_dir": "projects/paradoja-evitacion-ansiedad",
+        "render_dir": "renders/paradoja-evitacion-ansiedad",
+        "video_mp4": null,
+        "thumb_16x9_jpg": "renders/paradoja-evitacion-ansiedad/thumb-16x9.jpg",
+        "thumb_9x16_jpg": "renders/paradoja-evitacion-ansiedad/thumb-9x16.jpg",
+        "srt": null,
+        "publishing_kit": "projects/paradoja-evitacion-ansiedad/publishing-kit.md"
+      },
+      "media": {},
+      "missing": [
+        "video_mp4"
+      ],
+      "is_ready": false,
+      "status": "draft_in_progress",
+      "scheduled_for": null,
+      "youtube": {},
+      "notes": ""
+    }
+  ]
+}

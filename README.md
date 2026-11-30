@@ -61,3 +61,13 @@ npm run doctor
 npx hyperframes check projects/mi-video --json
 .venv\Scripts\python.exe studio/qa_check.py renders/mi-video.mp4 --format short
 ```
+
+### Calendario y Subida Automática a YouTube
+```powershell
+npm run cal:scan      # Detecta proyectos/renders y actualiza channels/psicologia/calendario.html
+npm run cal:plan      # Asigna fechas disponibles a los videos listos
+npm run yt:check      # Verifica conexión OAuth2 con tu canal de YouTube
+npm run yt:dry        # Simula la subida sin enviar nada ni consumir cuota
+npm run yt:upload     # Sube videos agendados como Programados (con miniatura, SEO, tags y .srt)
+npm run yt:sync       # Actualiza estados reales (programado -> publicado) y vistas desde YouTube
+```

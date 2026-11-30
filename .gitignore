@@ -6,6 +6,13 @@ vendor/
 .env.*
 !.env.example
 
+# OAuth credentials & YouTube upload tokens (NEVER commit)
+client_secret*.json
+youtube_token*.json
+*.credentials.json
+channels/**/client_secret*.json
+channels/**/youtube_token*.json
+
 # Python caches
 **/__pycache__/
 *.pyc
