@@ -1,0 +1,1155 @@
+1
+00:00:00,200 --> 00:00:01,300
+Imagina que alguien te
+
+2
+00:00:01,300 --> 00:00:03,300
+pide algo aparentemente absurdo.
+
+3
+00:00:03,604 --> 00:00:05,004
+Durante los próximos sesenta
+
+4
+00:00:05,004 --> 00:00:05,604
+segundos,
+
+5
+00:00:05,788 --> 00:00:08,388
+tienes estrictamente prohibido pensar
+
+6
+00:00:08,388 --> 00:00:09,488
+en un oso blanco.
+
+7
+00:00:09,792 --> 00:00:10,792
+Haz todo lo posible
+
+8
+00:00:10,792 --> 00:00:11,592
+por sacarlo de tu
+
+9
+00:00:11,592 --> 00:00:12,892
+cabeza ahora mismo.
+
+10
+00:00:13,196 --> 00:00:14,196
+¿Qué acaba de ocurrir?
+
+11
+00:00:14,500 --> 00:00:16,000
+En cuanto intentaste empujarlo
+
+12
+00:00:16,000 --> 00:00:16,500
+fuera,
+
+13
+00:00:16,600 --> 00:00:17,900
+apareció con más nitidez
+
+14
+00:00:17,900 --> 00:00:18,400
+que antes.
+
+15
+00:00:18,784 --> 00:00:19,584
+En psicología,
+
+16
+00:00:19,584 --> 00:00:21,084
+este pequeño experimento revela
+
+17
+00:00:21,084 --> 00:00:22,284
+la mayor paradoja de
+
+18
+00:00:22,284 --> 00:00:23,384
+la ansiedad moderna:
+
+19
+00:00:23,688 --> 00:00:24,588
+cuanto más luchas por
+
+20
+00:00:24,588 --> 00:00:26,288
+apagar una sensación incómoda,
+
+21
+00:00:26,512 --> 00:00:28,012
+más intensa y urgente
+
+22
+00:00:28,012 --> 00:00:28,912
+la vuelve tu cerebro.
+
+23
+00:00:29,216 --> 00:00:29,816
+Porque cada vez que
+
+24
+00:00:29,816 --> 00:00:31,016
+escapas de una sala,
+
+25
+00:00:31,116 --> 00:00:32,116
+miras el teléfono para
+
+26
+00:00:32,116 --> 00:00:33,316
+tapar el vacío o
+
+27
+00:00:33,316 --> 00:00:34,516
+pospones algo que te
+
+28
+00:00:34,516 --> 00:00:35,516
+acelera el pulso,
+
+29
+00:00:35,700 --> 00:00:36,400
+le envías a tu
+
+30
+00:00:36,400 --> 00:00:37,900
+sistema nervioso un mensaje
+
+31
+00:00:37,900 --> 00:00:38,600
+inequívoco:
+
+32
+00:00:38,904 --> 00:00:40,404
+había un peligro real
+
+33
+00:00:40,504 --> 00:00:41,404
+del que acabamos de
+
+34
+00:00:41,404 --> 00:00:42,104
+salvarnos.
+
+35
+00:00:42,408 --> 00:00:43,308
+Hoy veremos el estudio
+
+36
+00:00:43,308 --> 00:00:44,308
+que demostró esta trampa
+
+37
+00:00:44,308 --> 00:00:44,808
+mental,
+
+38
+00:00:44,992 --> 00:00:45,892
+por qué tu amígdala
+
+39
+00:00:45,892 --> 00:00:46,976
+premia la huida y
+
+40
+00:00:46,976 --> 00:00:48,276
+cómo desactivar el ciclo
+
+41
+00:00:48,376 --> 00:00:49,476
+sin forzar tu mente.
+
+42
+00:00:50,600 --> 00:00:52,277
+En mil novecientos ochenta
+
+43
+00:00:52,287 --> 00:00:52,800
+y siete,
+
+44
+00:00:52,800 --> 00:00:54,500
+el psicólogo social Daniel
+
+45
+00:00:54,500 --> 00:00:56,500
+Wegner diseñó un experimento
+
+46
+00:00:56,500 --> 00:00:58,300
+sencillo pero revelador.
+
+47
+00:00:58,604 --> 00:00:59,704
+Dividió a los voluntarios
+
+48
+00:00:59,704 --> 00:01:01,104
+en dos grupos dentro
+
+49
+00:01:01,104 --> 00:01:02,804
+de una habitación individual,
+
+50
+00:01:03,004 --> 00:01:03,904
+frente a una mesa
+
+51
+00:01:03,904 --> 00:01:04,704
+con una campana.
+
+52
+00:01:05,008 --> 00:01:05,808
+Al primer grupo le
+
+53
+00:01:05,808 --> 00:01:06,608
+pidió que hablara en
+
+54
+00:01:06,608 --> 00:01:07,908
+voz alta durante cinco
+
+55
+00:01:07,908 --> 00:01:09,308
+minutos pensando en lo
+
+56
+00:01:09,308 --> 00:01:10,108
+que quisiera,
+
+57
+00:01:10,208 --> 00:01:11,208
+pero con una regla
+
+58
+00:01:11,208 --> 00:01:11,808
+estricta:
+
+59
+00:01:12,112 --> 00:01:13,812
+no pensar bajo ningún
+
+60
+00:01:13,812 --> 00:01:15,112
+concepto en un oso
+
+61
+00:01:15,112 --> 00:01:15,512
+blanco.
+
+62
+00:01:15,816 --> 00:01:16,316
+Cada vez que el
+
+63
+00:01:16,316 --> 00:01:17,116
+animal se colara en
+
+64
+00:01:17,116 --> 00:01:17,716
+su mente,
+
+65
+00:01:17,816 --> 00:01:19,116
+debían tocar la campana.
+
+66
+00:01:19,420 --> 00:01:20,620
+Al segundo grupo se
+
+67
+00:01:20,620 --> 00:01:21,920
+le pidió pensar libremente
+
+68
+00:01:21,920 --> 00:01:22,720
+en el oso desde
+
+69
+00:01:22,720 --> 00:01:23,220
+el inicio.
+
+70
+00:01:23,524 --> 00:01:25,424
+El resultado sorprendió incluso
+
+71
+00:01:25,424 --> 00:01:26,524
+a los investigadores.
+
+72
+00:01:26,828 --> 00:01:28,328
+Quienes intentaban reprimir el
+
+73
+00:01:28,328 --> 00:01:30,228
+pensamiento tocaron la campana
+
+74
+00:01:30,228 --> 00:01:31,028
+más de una vez
+
+75
+00:01:31,028 --> 00:01:31,628
+por minuto.
+
+76
+00:01:31,932 --> 00:01:32,632
+Y peor aún:
+
+77
+00:01:32,932 --> 00:01:33,732
+cuando en la segunda
+
+78
+00:01:33,732 --> 00:01:34,732
+fase se les permitió
+
+79
+00:01:34,732 --> 00:01:35,632
+pensar en el oso
+
+80
+00:01:35,632 --> 00:01:37,032
+sin restricciones,
+
+81
+00:01:37,032 --> 00:01:38,532
+sufrieron un efecto rebote
+
+82
+00:01:38,532 --> 00:01:40,532
+muchísimo más intenso que
+
+83
+00:01:40,532 --> 00:01:41,532
+el grupo que nunca
+
+84
+00:01:41,532 --> 00:01:42,532
+se había censurado.
+
+85
+00:01:42,836 --> 00:01:44,136
+Wegner bautizó esto como
+
+86
+00:01:44,136 --> 00:01:44,936
+la Teoría de los
+
+87
+00:01:44,936 --> 00:01:46,136
+Procesos Irónicos.
+
+88
+00:01:46,440 --> 00:01:47,640
+Al intentar suprimir una
+
+89
+00:01:47,640 --> 00:01:49,040
+idea o una emoción,
+
+90
+00:01:49,240 --> 00:01:50,140
+tu mente activa dos
+
+91
+00:01:50,140 --> 00:01:51,440
+mecanismos simultáneos:
+
+92
+00:01:51,744 --> 00:01:52,944
+un operador consciente que
+
+93
+00:01:52,944 --> 00:01:54,144
+busca distracciones,
+
+94
+00:01:54,244 --> 00:01:56,044
+y un monitor inconsciente
+
+95
+00:01:56,044 --> 00:01:57,544
+que escanea sin descanso
+
+96
+00:01:57,644 --> 00:01:58,544
+para comprobar si el
+
+97
+00:01:58,544 --> 00:01:59,544
+miedo ya volvió.
+
+98
+00:01:59,848 --> 00:02:00,748
+Irónicamente,
+
+99
+00:02:00,748 --> 00:02:01,648
+para vigilar que no
+
+100
+00:02:01,648 --> 00:02:02,848
+sientas ansiedad,
+
+101
+00:02:02,948 --> 00:02:03,848
+tu cerebro tiene que
+
+102
+00:02:03,848 --> 00:02:05,848
+mantener la ansiedad encendida
+
+103
+00:02:05,848 --> 00:02:06,848
+en segundo plano.
+
+104
+00:02:08,000 --> 00:02:09,100
+¿Por qué un mecanismo
+
+105
+00:02:09,100 --> 00:02:11,400
+diseñado para protegernos termina
+
+106
+00:02:11,400 --> 00:02:12,300
+atrapándonos?
+
+107
+00:02:12,604 --> 00:02:13,604
+La respuesta está en
+
+108
+00:02:13,604 --> 00:02:14,504
+una ley básica del
+
+109
+00:02:14,504 --> 00:02:15,804
+aprendizaje humano:
+
+110
+00:02:15,904 --> 00:02:17,304
+el refuerzo negativo.
+
+111
+00:02:17,678 --> 00:02:18,878
+Imagina este ciclo en
+
+112
+00:02:18,878 --> 00:02:19,578
+tiempo real.
+
+113
+00:02:19,882 --> 00:02:21,182
+Aparece un disparador:
+
+114
+00:02:21,382 --> 00:02:22,982
+entrar a una reunión,
+
+115
+00:02:22,982 --> 00:02:24,582
+abrir un correo difícil
+
+116
+00:02:24,582 --> 00:02:25,682
+o sentir una opresión
+
+117
+00:02:25,682 --> 00:02:26,882
+repentina en el pecho.
+
+118
+00:02:27,186 --> 00:02:28,586
+Tu sistema nervioso interpreta
+
+119
+00:02:28,586 --> 00:02:30,086
+una posible amenaza y
+
+120
+00:02:30,086 --> 00:02:31,486
+acelera el ritmo cardíaco.
+
+121
+00:02:31,790 --> 00:02:32,790
+En ese instante,
+
+122
+00:02:32,790 --> 00:02:34,190
+buscas la salida rápida:
+
+123
+00:02:34,390 --> 00:02:35,590
+cancelas el plan,
+
+124
+00:02:35,590 --> 00:02:36,890
+te quedas en silencio,
+
+125
+00:02:36,990 --> 00:02:37,990
+o sacas el teléfono
+
+126
+00:02:37,990 --> 00:02:39,390
+para anestesiar el malestar.
+
+127
+00:02:39,744 --> 00:02:40,944
+En cuestión de minutos,
+
+128
+00:02:40,944 --> 00:02:41,944
+la tensión baja.
+
+129
+00:02:42,248 --> 00:02:43,248
+Y ahí es donde
+
+130
+00:02:43,248 --> 00:02:44,848
+ocurre la trampa invisible.
+
+131
+00:02:45,152 --> 00:02:46,252
+Al recibir ese alivio
+
+132
+00:02:46,252 --> 00:02:47,052
+inmediato,
+
+133
+00:02:47,152 --> 00:02:48,052
+tu cerebro no aprende
+
+134
+00:02:48,052 --> 00:02:49,052
+que la reunión era
+
+135
+00:02:49,052 --> 00:02:49,752
+inofensiva;
+
+136
+00:02:50,056 --> 00:02:52,356
+aprende que sobreviviste únicamente
+
+137
+00:02:52,356 --> 00:02:53,756
+gracias a que escapaste.
+
+138
+00:02:54,060 --> 00:02:54,860
+La próxima vez que
+
+139
+00:02:54,860 --> 00:02:56,460
+aparezca un escenario parecido,
+
+140
+00:02:56,560 --> 00:02:57,660
+la alarma sonará más
+
+141
+00:02:57,660 --> 00:02:58,760
+temprano y con el
+
+142
+00:02:58,760 --> 00:02:59,860
+doble de volumen para
+
+143
+00:02:59,860 --> 00:03:01,060
+obligarte a repetir la
+
+144
+00:03:01,060 --> 00:03:01,460
+huida.
+
+145
+00:03:01,764 --> 00:03:02,964
+En psicología clínica esto
+
+146
+00:03:02,964 --> 00:03:05,064
+se llama evitación experiencial.
+
+147
+00:03:05,368 --> 00:03:06,668
+Y su costo silencioso
+
+148
+00:03:06,668 --> 00:03:07,368
+no es el miedo
+
+149
+00:03:07,368 --> 00:03:07,968
+de hoy,
+
+150
+00:03:07,968 --> 00:03:08,868
+sino el tamaño de
+
+151
+00:03:08,868 --> 00:03:09,868
+tu vida mañana.
+
+152
+00:03:10,172 --> 00:03:11,372
+Primero evitas hablar en
+
+153
+00:03:11,372 --> 00:03:12,372
+un grupo grande;
+
+154
+00:03:12,472 --> 00:03:14,372
+luego evitas reuniones pequeñas;
+
+155
+00:03:14,676 --> 00:03:16,576
+después pospones llamadas simples;
+
+156
+00:03:16,880 --> 00:03:17,380
+hasta que,
+
+157
+00:03:17,480 --> 00:03:18,880
+buscando estar tranquilo a
+
+158
+00:03:18,880 --> 00:03:19,680
+toda costa,
+
+159
+00:03:19,680 --> 00:03:20,780
+tu mundo se encoge
+
+160
+00:03:20,780 --> 00:03:21,980
+dentro de una jaula
+
+161
+00:03:21,980 --> 00:03:22,580
+invisible.
+
+162
+00:03:23,700 --> 00:03:24,700
+Para entender por qué
+
+163
+00:03:24,700 --> 00:03:26,700
+cuesta tanto desobedecer esa
+
+164
+00:03:26,700 --> 00:03:27,300
+alarma,
+
+165
+00:03:27,500 --> 00:03:29,500
+conviene recordar cómo evoluciona
+
+166
+00:03:29,500 --> 00:03:31,300
+un sistema de supervivencia.
+
+167
+00:03:31,604 --> 00:03:32,604
+El médico y biólogo
+
+168
+00:03:32,604 --> 00:03:34,488
+evolutivo Randolph Nesse lo
+
+169
+00:03:34,488 --> 00:03:35,988
+formuló como el Principio
+
+170
+00:03:35,988 --> 00:03:37,288
+del Detector de Humo.
+
+171
+00:03:37,592 --> 00:03:38,992
+Un detector bien calibrado
+
+172
+00:03:38,992 --> 00:03:40,392
+suena mil veces por
+
+173
+00:03:40,392 --> 00:03:41,976
+una tostada quemada con
+
+174
+00:03:41,976 --> 00:03:42,776
+tal de no fallar
+
+175
+00:03:42,776 --> 00:03:43,676
+ni una sola vez
+
+176
+00:03:43,676 --> 00:03:45,076
+ante un incendio real.
+
+177
+00:03:45,380 --> 00:03:46,780
+Tu amígdala funciona igual:
+
+178
+00:03:47,084 --> 00:03:48,584
+mil falsas alarmas apenas
+
+179
+00:03:48,584 --> 00:03:49,684
+cuestan algo de sudor
+
+180
+00:03:49,684 --> 00:03:50,484
+y cortisol,
+
+181
+00:03:50,668 --> 00:03:51,868
+pero ignorar un peligro
+
+182
+00:03:51,868 --> 00:03:53,068
+letal cuesta la vida.
+
+183
+00:03:53,372 --> 00:03:54,972
+Por eso dispara primero
+
+184
+00:03:55,072 --> 00:03:56,372
+y comprueba después.
+
+185
+00:03:56,726 --> 00:03:57,426
+Además,
+
+186
+00:03:57,426 --> 00:03:58,626
+la descarga química aguda
+
+187
+00:03:58,626 --> 00:04:00,226
+de una emoción intensa,
+
+188
+00:04:00,326 --> 00:04:01,826
+esa oleada de adrenalina
+
+189
+00:04:01,826 --> 00:04:02,826
+que recorre tu cuerpo
+
+190
+00:04:02,826 --> 00:04:04,426
+cuando aparece un susto,
+
+191
+00:04:04,626 --> 00:04:05,926
+suele durar apenas unos
+
+192
+00:04:05,926 --> 00:04:07,126
+noventa segundos en el
+
+193
+00:04:07,126 --> 00:04:08,426
+torrente sanguíneo si no
+
+194
+00:04:08,426 --> 00:04:09,126
+la alimentas.
+
+195
+00:04:09,430 --> 00:04:10,530
+El problema rara vez
+
+196
+00:04:10,530 --> 00:04:11,530
+es la primera ola
+
+197
+00:04:11,530 --> 00:04:12,330
+biológica.
+
+198
+00:04:12,634 --> 00:04:14,134
+El verdadero problema es
+
+199
+00:04:14,134 --> 00:04:16,334
+el segundo disparo cognitivo:
+
+200
+00:04:16,638 --> 00:04:17,438
+el momento en que
+
+201
+00:04:17,438 --> 00:04:18,738
+empiezas a pelear contra
+
+202
+00:04:18,738 --> 00:04:19,588
+lo que sientes y
+
+203
+00:04:19,538 --> 00:04:20,938
+preguntas ¿y si no
+
+204
+00:04:20,938 --> 00:04:21,538
+se me quita?,
+
+205
+00:04:21,738 --> 00:04:22,238
+¿y si quedo en
+
+206
+00:04:22,238 --> 00:04:22,938
+ridículo?,
+
+207
+00:04:23,038 --> 00:04:23,838
+¿y si pierdo el
+
+208
+00:04:23,838 --> 00:04:24,838
+control aquí mismo?
+
+209
+00:04:25,142 --> 00:04:26,642
+Ese diálogo interno reactiva
+
+210
+00:04:26,642 --> 00:04:28,342
+la glándula suprarrenal una
+
+211
+00:04:28,342 --> 00:04:29,342
+y otra vez,
+
+212
+00:04:29,442 --> 00:04:31,142
+convirtiendo una señal pasajera
+
+213
+00:04:31,142 --> 00:04:32,242
+de minuto y medio
+
+214
+00:04:32,242 --> 00:04:33,442
+en horas enteras de
+
+215
+00:04:33,442 --> 00:04:34,142
+agotamiento.
+
+216
+00:04:34,446 --> 00:04:35,346
+Cuanto más tratas de
+
+217
+00:04:35,346 --> 00:04:37,346
+garantizar cero incomodidad,
+
+218
+00:04:37,446 --> 00:04:38,346
+más pruebas le das
+
+219
+00:04:38,346 --> 00:04:38,946
+a tu cerebro de
+
+220
+00:04:38,946 --> 00:04:40,346
+que la incomodidad es
+
+221
+00:04:40,346 --> 00:04:41,146
+intolerable.
+
+222
+00:04:42,300 --> 00:04:43,300
+Si pelear contra la
+
+223
+00:04:43,300 --> 00:04:45,300
+ansiedad la amplifica,
+
+224
+00:04:45,300 --> 00:04:46,800
+¿cómo se desactiva entonces
+
+225
+00:04:46,800 --> 00:04:48,400
+el circuito sin fingir
+
+226
+00:04:48,400 --> 00:04:48,700
+calma?
+
+227
+00:04:49,004 --> 00:04:50,104
+La evidencia en terapia
+
+228
+00:04:50,104 --> 00:04:51,604
+de exposición y aceptación
+
+229
+00:04:51,604 --> 00:04:53,304
+converge en tres ajustes
+
+230
+00:04:53,304 --> 00:04:53,904
+precisos.
+
+231
+00:04:54,208 --> 00:04:54,608
+Primero:
+
+232
+00:04:54,912 --> 00:04:55,912
+cambia la historia por
+
+233
+00:04:55,912 --> 00:04:56,912
+el dato sensorial.
+
+234
+00:04:57,216 --> 00:04:58,216
+En lugar de repetir
+
+235
+00:04:58,216 --> 00:04:59,016
+"me va a pasar
+
+236
+00:04:59,016 --> 00:04:59,816
+algo grave",
+
+237
+00:05:00,016 --> 00:05:01,116
+describe en silencio lo
+
+238
+00:05:01,116 --> 00:05:01,716
+físico:
+
+239
+00:05:02,020 --> 00:05:03,120
+"noto presión en el
+
+240
+00:05:03,120 --> 00:05:04,220
+pecho y las manos
+
+241
+00:05:04,220 --> 00:05:04,620
+frías".
+
+242
+00:05:04,924 --> 00:05:06,524
+Estudios de neuroimagen muestran
+
+243
+00:05:06,524 --> 00:05:07,824
+que etiquetar una sensación
+
+244
+00:05:07,824 --> 00:05:09,424
+concreta reduce de inmediato
+
+245
+00:05:09,424 --> 00:05:10,224
+la activación de la
+
+246
+00:05:10,224 --> 00:05:10,624
+amígdala.
+
+247
+00:05:10,928 --> 00:05:11,428
+Segundo:
+
+248
+00:05:11,732 --> 00:05:12,582
+aplica la regla de
+
+249
+00:05:12,532 --> 00:05:14,032
+los cinco minutos antes
+
+250
+00:05:14,032 --> 00:05:14,632
+de escapar.
+
+251
+00:05:14,936 --> 00:05:16,236
+No necesitas soportar todo
+
+252
+00:05:16,236 --> 00:05:16,736
+el día;
+
+253
+00:05:17,036 --> 00:05:18,086
+solo quédate dentro de
+
+254
+00:05:18,036 --> 00:05:19,436
+la situación incómoda unos
+
+255
+00:05:19,436 --> 00:05:20,236
+minutos más de lo
+
+256
+00:05:20,236 --> 00:05:22,036
+habitual sin buscar distracción
+
+257
+00:05:22,036 --> 00:05:23,136
+ni alivio automático.
+
+258
+00:05:23,440 --> 00:05:25,140
+Ese pequeño margen permite
+
+259
+00:05:25,140 --> 00:05:26,440
+el aprendizaje inhibitorio:
+
+260
+00:05:26,744 --> 00:05:27,744
+tu cerebro descubre por
+
+261
+00:05:27,744 --> 00:05:28,944
+experiencia propia que la
+
+262
+00:05:28,944 --> 00:05:29,744
+ola sube,
+
+263
+00:05:29,844 --> 00:05:30,794
+alcanza un techo y
+
+264
+00:05:30,744 --> 00:05:31,944
+empieza a bajar sola
+
+265
+00:05:31,944 --> 00:05:32,844
+sin que huyeras.
+
+266
+00:05:33,148 --> 00:05:33,648
+Y tercero:
+
+267
+00:05:33,952 --> 00:05:35,152
+separa tus decisiones de
+
+268
+00:05:35,152 --> 00:05:36,052
+tu estado de ánimo.
+
+269
+00:05:36,356 --> 00:05:37,306
+Actúa en dirección a
+
+270
+00:05:37,256 --> 00:05:38,156
+lo que valoras aunque
+
+271
+00:05:38,156 --> 00:05:38,956
+la luz de alerta
+
+272
+00:05:38,956 --> 00:05:40,006
+siga parpadeando en el
+
+273
+00:05:39,956 --> 00:05:40,456
+tablero.
+
+274
+00:05:40,760 --> 00:05:41,960
+Porque la calma genuina
+
+275
+00:05:41,960 --> 00:05:42,660
+no llega el día
+
+276
+00:05:42,660 --> 00:05:43,460
+en que borras para
+
+277
+00:05:43,460 --> 00:05:44,260
+siempre el miedo,
+
+278
+00:05:44,464 --> 00:05:45,364
+sino cuando tu sistema
+
+279
+00:05:45,364 --> 00:05:46,764
+nervioso comprende que ya
+
+280
+00:05:46,764 --> 00:05:48,264
+no necesitas obedecer cada
+
+281
+00:05:48,264 --> 00:05:49,864
+falsa alarma para seguir
+
+282
+00:05:49,864 --> 00:05:50,364
+a salvo.
+
+283
+00:05:50,668 --> 00:05:51,368
+¿Y qué pasa cuando
+
+284
+00:05:51,368 --> 00:05:53,268
+toda esa hipervigilancia espera
+
+285
+00:05:53,268 --> 00:05:55,068
+precisamente a que apagues
+
+286
+00:05:55,068 --> 00:05:55,768
+la luz a las
+
+287
+00:05:55,768 --> 00:05:56,668
+tres de la madrugada?
+
+288
+00:05:56,972 --> 00:05:58,356
+Eso lo analizamos en
+
+289
+00:05:58,356 --> 00:05:59,356
+el siguiente episodio.

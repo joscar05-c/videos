@@ -1,0 +1,87 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-green { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #6ee7b7; letter-spacing: 0.08em; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 10px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 48px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 24px; }
+    .headline em { font-style: italic; color: #6ee7b7; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 32px; flex: 1; align-items: start; padding-top: 16px; }
+    .proto-card {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 32px 28px; display: flex; flex-direction: column; gap: 16px;
+    }
+    .proto-card.active { border-color: #6ee7b7; }
+    .step-num {
+      font-family: "Playfair Display", serif; font-size: 56px; font-weight: 900;
+      color: #d4a359; line-height: 1;
+    }
+    .step-title {
+      font-family: "Playfair Display", serif; font-size: 32px; font-weight: 900;
+      color: #f2efe9; line-height: 1.2;
+    }
+    .step-desc { font-size: 25px; color: #d1d5db; line-height: 1.5; }
+    .step-evidence {
+      font-family: "IBM Plex Mono", monospace; font-size: 19px; color: #9ca3af;
+      padding-top: 10px; border-top: 1px solid rgba(212, 163, 89, 0.15);
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-protocol" data-width="1920" data-height="1080">
+    <div id="c4a-clip" class="clip" data-start="0" data-duration="58.0" data-track-index="0">
+      <div id="c4a-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">CAPÍTULO 04 · PROTOCOLO</span>
+          <span class="tag-green">3 AJUSTES PRECISOS</span>
+        </div>
+        <div class="kicker">TERAPIA DE EXPOSICIÓN + ACEPTACIÓN</div>
+        <h1 class="headline">¿Cómo se <em>desactiva</em> el circuito sin fingir calma?</h1>
+        <div class="cards">
+          <div id="c4a-card1" class="proto-card">
+            <div class="step-num">01</div>
+            <div class="step-title">Etiqueta Sensorial</div>
+            <div class="step-desc">Cambia la historia por el dato físico: "noto presión en el pecho y las manos frías".</div>
+            <div class="step-evidence">↓ Activación amigdalar · Neuroimagen fMRI</div>
+          </div>
+          <div id="c4a-card2" class="proto-card">
+            <div class="step-num">02</div>
+            <div class="step-title">Regla de 5 Minutos</div>
+            <div class="step-desc">Quédate dentro de la situación incómoda unos minutos más antes de escapar. Sin distracción ni alivio automático.</div>
+            <div class="step-evidence">Aprendizaje inhibitorio · La ola sube y baja sola</div>
+          </div>
+          <div id="c4a-card3" class="proto-card">
+            <div class="step-num">03</div>
+            <div class="step-title">Acción por Valores</div>
+            <div class="step-desc">Separa decisiones de estado de ánimo. Actúa hacia lo que valoras aunque la alerta siga encendida.</div>
+            <div class="step-evidence">ACT · Flexibilidad psicológica</div>
+          </div>
+        </div>
+        <div class="footer">LA CALMA NO LLEGA AL BORRAR EL MIEDO · LLEGA AL DEJAR DE OBEDECERLO</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c4a-stage", { opacity: 0.92, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    // Cards appear sequentially
+    tl.fromTo("#c4a-card1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 5.0);
+    tl.fromTo("#c4a-card2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 22.0);
+    tl.fromTo("#c4a-card3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 40.0);
+    // Highlight active card borders
+    tl.to("#c4a-card1", { borderColor: "#6ee7b7", duration: 0.4 }, 5.7);
+    tl.to("#c4a-card1", { borderColor: "rgba(212,163,89,0.22)", duration: 0.4 }, 21.5);
+    tl.to("#c4a-card2", { borderColor: "#6ee7b7", duration: 0.4 }, 22.7);
+    tl.to("#c4a-card2", { borderColor: "rgba(212,163,89,0.22)", duration: 0.4 }, 39.5);
+    tl.to("#c4a-card3", { borderColor: "#6ee7b7", duration: 0.4 }, 40.7);
+    tl.to("#c4a-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 57.8);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-protocol"] = tl;
+  </script>
+</template>

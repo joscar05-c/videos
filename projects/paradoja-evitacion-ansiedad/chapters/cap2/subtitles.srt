@@ -1,0 +1,231 @@
+1
+00:00:00,000 --> 00:00:01,100
+¿Por qué un mecanismo
+
+2
+00:00:01,100 --> 00:00:03,400
+diseñado para protegernos termina
+
+3
+00:00:03,400 --> 00:00:04,300
+atrapándonos?
+
+4
+00:00:04,604 --> 00:00:05,604
+La respuesta está en
+
+5
+00:00:05,604 --> 00:00:06,504
+una ley básica del
+
+6
+00:00:06,504 --> 00:00:07,804
+aprendizaje humano:
+
+7
+00:00:07,904 --> 00:00:09,304
+el refuerzo negativo.
+
+8
+00:00:09,678 --> 00:00:10,878
+Imagina este ciclo en
+
+9
+00:00:10,878 --> 00:00:11,578
+tiempo real.
+
+10
+00:00:11,882 --> 00:00:13,182
+Aparece un disparador:
+
+11
+00:00:13,382 --> 00:00:14,982
+entrar a una reunión,
+
+12
+00:00:14,982 --> 00:00:16,582
+abrir un correo difícil
+
+13
+00:00:16,582 --> 00:00:17,682
+o sentir una opresión
+
+14
+00:00:17,682 --> 00:00:18,882
+repentina en el pecho.
+
+15
+00:00:19,186 --> 00:00:20,586
+Tu sistema nervioso interpreta
+
+16
+00:00:20,586 --> 00:00:22,086
+una posible amenaza y
+
+17
+00:00:22,086 --> 00:00:23,486
+acelera el ritmo cardíaco.
+
+18
+00:00:23,790 --> 00:00:24,790
+En ese instante,
+
+19
+00:00:24,790 --> 00:00:26,190
+buscas la salida rápida:
+
+20
+00:00:26,390 --> 00:00:27,590
+cancelas el plan,
+
+21
+00:00:27,590 --> 00:00:28,890
+te quedas en silencio,
+
+22
+00:00:28,990 --> 00:00:29,990
+o sacas el teléfono
+
+23
+00:00:29,990 --> 00:00:31,390
+para anestesiar el malestar.
+
+24
+00:00:31,744 --> 00:00:32,944
+En cuestión de minutos,
+
+25
+00:00:32,944 --> 00:00:33,944
+la tensión baja.
+
+26
+00:00:34,248 --> 00:00:35,248
+Y ahí es donde
+
+27
+00:00:35,248 --> 00:00:36,848
+ocurre la trampa invisible.
+
+28
+00:00:37,152 --> 00:00:38,252
+Al recibir ese alivio
+
+29
+00:00:38,252 --> 00:00:39,052
+inmediato,
+
+30
+00:00:39,152 --> 00:00:40,052
+tu cerebro no aprende
+
+31
+00:00:40,052 --> 00:00:41,052
+que la reunión era
+
+32
+00:00:41,052 --> 00:00:41,752
+inofensiva;
+
+33
+00:00:42,056 --> 00:00:44,356
+aprende que sobreviviste únicamente
+
+34
+00:00:44,356 --> 00:00:45,756
+gracias a que escapaste.
+
+35
+00:00:46,060 --> 00:00:46,860
+La próxima vez que
+
+36
+00:00:46,860 --> 00:00:48,460
+aparezca un escenario parecido,
+
+37
+00:00:48,560 --> 00:00:49,660
+la alarma sonará más
+
+38
+00:00:49,660 --> 00:00:50,760
+temprano y con el
+
+39
+00:00:50,760 --> 00:00:51,860
+doble de volumen para
+
+40
+00:00:51,860 --> 00:00:53,060
+obligarte a repetir la
+
+41
+00:00:53,060 --> 00:00:53,460
+huida.
+
+42
+00:00:53,764 --> 00:00:54,964
+En psicología clínica esto
+
+43
+00:00:54,964 --> 00:00:57,064
+se llama evitación experiencial.
+
+44
+00:00:57,368 --> 00:00:58,668
+Y su costo silencioso
+
+45
+00:00:58,668 --> 00:00:59,368
+no es el miedo
+
+46
+00:00:59,368 --> 00:00:59,968
+de hoy,
+
+47
+00:00:59,968 --> 00:01:00,868
+sino el tamaño de
+
+48
+00:01:00,868 --> 00:01:01,868
+tu vida mañana.
+
+49
+00:01:02,172 --> 00:01:03,372
+Primero evitas hablar en
+
+50
+00:01:03,372 --> 00:01:04,372
+un grupo grande;
+
+51
+00:01:04,472 --> 00:01:06,372
+luego evitas reuniones pequeñas;
+
+52
+00:01:06,676 --> 00:01:08,576
+después pospones llamadas simples;
+
+53
+00:01:08,880 --> 00:01:09,380
+hasta que,
+
+54
+00:01:09,480 --> 00:01:10,880
+buscando estar tranquilo a
+
+55
+00:01:10,880 --> 00:01:11,680
+toda costa,
+
+56
+00:01:11,680 --> 00:01:12,780
+tu mundo se encoge
+
+57
+00:01:12,780 --> 00:01:13,980
+dentro de una jaula
+
+58
+00:01:13,980 --> 00:01:14,580
+invisible.

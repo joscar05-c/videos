@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 24px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 56px; font-weight: 900; line-height: 1.12; color: #f2efe9; text-align: center; max-width: 1200px; margin-bottom: 32px; }
+    .headline em { font-style: italic; color: #d4a359; }
+    .divider { width: 160px; height: 2px; background: #d4a359; margin-bottom: 32px; }
+    .subhead { font-family: "Inter", sans-serif; font-size: 32px; color: #d1d5db; text-align: center; max-width: 1000px; line-height: 1.5; margin-bottom: 32px; }
+    .teaser-box {
+      padding: 20px 36px; border-radius: 10px; background: rgba(201, 59, 59, 0.1);
+      border: 1px solid rgba(201, 59, 59, 0.4);
+      font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #fca5a5;
+      text-align: center;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 22px; color: #9ca3af; letter-spacing: 0.06em; margin-top: 32px; }
+  </style>
+  <div id="root" data-composition-id="scene-closing" data-width="1920" data-height="1080">
+    <div id="c4b-clip" class="clip" data-start="0" data-duration="20.3" data-track-index="0">
+      <div id="c4b-stage" class="stage">
+        <div id="c4b-kicker" class="kicker">REFLEXIÓN FINAL</div>
+        <h1 id="c4b-headline" class="headline">La calma genuina no llega el día en que borras para siempre el miedo, sino cuando comprendes que ya no necesitas <em>obedecer</em> cada falsa alarma</h1>
+        <div id="c4b-divider" class="divider"></div>
+        <p id="c4b-subhead" class="subhead">Tu sistema nervioso puede aprender que sigues a salvo incluso cuando la alarma suena.</p>
+        <div id="c4b-teaser" class="teaser-box">
+          PRÓXIMO EPISODIO → ¿Qué pasa cuando la hipervigilancia espera a las 3 AM?
+        </div>
+        <div class="footer">SUSCRÍBETE · ACTIVA LA CAMPANA · COMPARTE CON ALGUIEN QUE LO NECESITE</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c4b-stage", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "power3.out" }, 0);
+    tl.fromTo("#c4b-headline", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.7, ease: "power3.out" }, 0.5);
+    tl.fromTo("#c4b-divider", { scaleX: 0, transformOrigin: "center" }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, 4.0);
+    tl.fromTo("#c4b-subhead", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 6.0);
+    tl.fromTo("#c4b-teaser", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 12.0);
+    tl.to("#c4b-stage", { opacity: 0, duration: 0.5, ease: "power2.in" }, 19.8);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-closing"] = tl;
+  </script>
+</template>

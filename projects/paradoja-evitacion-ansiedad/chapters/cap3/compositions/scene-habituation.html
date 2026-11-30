@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; flex: 1; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 50px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .desc { font-size: 27px; color: #d1d5db; line-height: 1.5; }
+    .quote-box {
+      margin-top: 18px; padding: 16px 24px; background: rgba(201, 59, 59, 0.1);
+      border-left: 5px solid #c93b3b; border-radius: 8px; font-size: 25px; color: #fca5a5; line-height: 1.4;
+      font-style: italic;
+    }
+    .chart-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 32px; display: flex; align-items: center; justify-content: center;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-habituation" data-width="1920" data-height="1080">
+    <div id="c3c-clip" class="clip" data-start="0" data-duration="26.0" data-track-index="0">
+      <div id="c3c-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">SEGUNDO DISPARO</span>
+          <span class="tag-red">RUMIACIÓN COGNITIVA</span>
+        </div>
+        <div class="body-grid">
+          <div>
+            <div class="kicker">EL VERDADERO PROBLEMA</div>
+            <h1 class="headline">El <em>segundo disparo</em> cognitivo</h1>
+            <p class="desc">El problema rara vez es la primera ola biológica. Es el momento en que empiezas a pelear contra lo que sientes.</p>
+            <div id="c3c-quote" class="quote-box">
+              "¿Y si no se me quita? ¿Y si quedo en ridículo? ¿Y si pierdo el control aquí mismo?"
+            </div>
+            <p class="desc" style="margin-top: 14px;">Ese diálogo reactiva la glándula suprarrenal una y otra vez, convirtiendo 90 segundos en horas de agotamiento.</p>
+          </div>
+          <div class="chart-wrap">
+            <svg width="680" height="480" viewBox="0 0 680 480">
+              <!-- Axes -->
+              <line x1="80" y1="400" x2="640" y2="400" stroke="#9ca3af" stroke-width="2" />
+              <line x1="80" y1="400" x2="80" y2="40" stroke="#9ca3af" stroke-width="2" />
+              <!-- Natural wave (green - what should happen) -->
+              <path id="c3c-natural" d="M100,370 C150,370 200,100 240,100 C280,100 320,250 380,320 C420,360 500,380 600,384" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-dasharray="800" stroke-dashoffset="800" opacity="0.8" />
+              <text id="c3c-lbl-nat" x="540" y="360" fill="#6ee7b7" font-family="IBM Plex Mono" font-size="18" opacity="0">SIN RUMIACIÓN</text>
+              <!-- Rumination wave (red - what actually happens) -->
+              <path id="c3c-rumination" d="M100,370 C150,370 200,100 240,100 C260,100 270,160 290,180 C310,160 320,100 340,90 C360,80 370,140 390,170 C410,140 420,90 440,80 C460,70 480,140 510,180 C530,140 550,100 570,90 C590,80 600,100 620,110" fill="none" stroke="#c93b3b" stroke-width="3" stroke-dasharray="1200" stroke-dashoffset="1200" />
+              <text id="c3c-lbl-rum" x="560" y="80" fill="#c93b3b" font-family="IBM Plex Mono" font-size="18" opacity="0">CON RUMIACIÓN</text>
+              <!-- Time labels -->
+              <text x="240" y="430" fill="#9ca3af" font-family="IBM Plex Mono" font-size="16" text-anchor="middle">90s</text>
+              <text x="560" y="430" fill="#9ca3af" font-family="IBM Plex Mono" font-size="16" text-anchor="middle">HORAS</text>
+            </svg>
+          </div>
+        </div>
+        <div class="footer">CUANTO MÁS GARANTIZAS CERO INCOMODIDAD · MÁS PRUEBAS DE QUE ES INTOLERABLE</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3c-stage", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+    // Natural curve draws first
+    tl.fromTo("#c3c-natural", { strokeDashoffset: 800 }, { strokeDashoffset: 0, duration: 4.0, ease: "power2.inOut" }, 2.0);
+    tl.fromTo("#c3c-lbl-nat", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 5.5);
+    // Quote appears
+    tl.fromTo("#c3c-quote", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 7.0);
+    // Rumination curve overdraws
+    tl.fromTo("#c3c-rumination", { strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: 6.0, ease: "power2.inOut" }, 10.0);
+    tl.fromTo("#c3c-lbl-rum", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 15.0);
+    tl.to("#c3c-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 25.8);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-habituation"] = tl;
+  </script>
+</template>

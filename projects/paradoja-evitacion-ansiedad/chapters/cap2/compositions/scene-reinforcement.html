@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; flex: 1; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 54px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .desc { font-size: 28px; color: #d1d5db; line-height: 1.5; }
+    .chart-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 32px; display: flex; align-items: center; justify-content: center;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+    .pill-warn {
+      display: inline-block; margin-top: 18px; padding: 10px 22px; border-radius: 8px;
+      background: rgba(201, 59, 59, 0.14); border: 1px solid #c93b3b;
+      font-family: "IBM Plex Mono", monospace; font-size: 26px; font-weight: 600; color: #fca5a5;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-reinforcement" data-width="1920" data-height="1080">
+    <div id="c2b-clip" class="clip" data-start="0" data-duration="25.6" data-track-index="0">
+      <div id="c2b-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">TRAMPA INVISIBLE</span>
+          <span class="tag-red">ALIVIO ≠ SEGURIDAD</span>
+        </div>
+        <div class="body-grid">
+          <div>
+            <div class="kicker">LO QUE TU CEREBRO APRENDE</div>
+            <h1 class="headline">No aprende que era <em>inofensivo</em></h1>
+            <p class="desc">Aprende que sobreviviste únicamente gracias a que escapaste. La próxima vez la alarma sonará más temprano y con el doble de volumen.</p>
+            <div id="c2b-pill" class="pill-warn">ALARMA ×2 · UMBRAL ↓50%</div>
+          </div>
+          <div class="chart-wrap">
+            <svg width="680" height="520" viewBox="0 0 680 520">
+              <!-- Axes -->
+              <line x1="80" y1="440" x2="640" y2="440" stroke="#9ca3af" stroke-width="2" />
+              <line x1="80" y1="440" x2="80" y2="40" stroke="#9ca3af" stroke-width="2" />
+              <text x="360" y="490" fill="#9ca3af" font-family="IBM Plex Mono" font-size="22" text-anchor="middle">TIEMPO →</text>
+              <text x="40" y="240" fill="#9ca3af" font-family="IBM Plex Mono" font-size="22" text-anchor="middle" transform="rotate(-90 40 240)">ANSIEDAD</text>
+              <!-- First spike (smaller) -->
+              <path id="c2b-curve1" d="M120,400 C160,400 180,120 220,120 C260,120 280,350 320,370" fill="none" stroke="#d4a359" stroke-width="4" stroke-dasharray="600" stroke-dashoffset="600" />
+              <!-- Escape dip -->
+              <path id="c2b-dip" d="M320,370 L340,420 L360,420" fill="none" stroke="#6ee7b7" stroke-width="4" stroke-dasharray="200" stroke-dashoffset="200" />
+              <!-- Second spike (taller, earlier) -->
+              <path id="c2b-curve2" d="M360,420 C390,420 400,60 440,60 C480,60 500,340 540,360" fill="none" stroke="#c93b3b" stroke-width="4" stroke-dasharray="600" stroke-dashoffset="600" />
+              <!-- Labels -->
+              <text id="c2b-lbl1" x="220" y="104" fill="#d4a359" font-family="IBM Plex Mono" font-size="20" text-anchor="middle" opacity="0">1ª ALARMA</text>
+              <text id="c2b-lbl2" x="345" y="460" fill="#6ee7b7" font-family="IBM Plex Mono" font-size="20" text-anchor="middle" opacity="0">ESCAPE</text>
+              <text id="c2b-lbl3" x="440" y="44" fill="#f87171" font-family="IBM Plex Mono" font-size="20" text-anchor="middle" opacity="0">2ª ALARMA ×2</text>
+            </svg>
+          </div>
+        </div>
+        <div class="footer">CUANTO MÁS HUYES, MÁS TEMPRANO Y FUERTE SUENA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2b-stage", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+    // First curve draws
+    tl.fromTo("#c2b-curve1", { strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 3.5, ease: "power2.inOut" }, 2.0);
+    tl.fromTo("#c2b-lbl1", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.4 }, 4.0);
+    // Escape dip
+    tl.fromTo("#c2b-dip", { strokeDashoffset: 200 }, { strokeDashoffset: 0, duration: 1.5, ease: "power2.inOut" }, 7.0);
+    tl.fromTo("#c2b-lbl2", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.4 }, 8.0);
+    // Second curve draws (bigger)
+    tl.fromTo("#c2b-curve2", { strokeDashoffset: 600 }, { strokeDashoffset: 0, duration: 3.5, ease: "power2.inOut" }, 12.0);
+    tl.fromTo("#c2b-lbl3", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.4 }, 14.5);
+    // Pill appears
+    tl.fromTo("#c2b-pill", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 18.0);
+    tl.to("#c2b-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 25.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-reinforcement"] = tl;
+  </script>
+</template>

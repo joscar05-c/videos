@@ -1,0 +1,61 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #d4a359; }
+    .main-grid { display: grid; grid-template-columns: 640px 880px; gap: 48px; align-items: center; }
+    .stat-card { background: #0a0b0e; border-left: 8px solid #c93b3b; border-radius: 10px; padding: 34px; display: flex; flex-direction: column; gap: 18px; }
+    .big-num { font-family: "Inter", sans-serif; font-size: 96px; font-weight: 900; color: #c93b3b; line-height: 0.92; }
+    .stat-h { font-family: "Playfair Display", serif; font-size: 40px; font-weight: 700; color: #f2efe9; }
+    .stat-p { font-size: 28px; color: #cbd5e1; line-height: 1.42; }
+    .chart-box { background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.24); border-radius: 12px; padding: 26px 32px; }
+  </style>
+  <div id="root" data-composition-id="scene-rebound" data-width="1920" data-height="1080">
+    <div id="c1b-clip" class="clip" data-start="0" data-duration="19.3" data-track-index="0">
+      <div id="c1b-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">EL DESCUBRIMIENTO DE WEGNER</span>
+          <span class="mono" style="color:#c93b3b;">EFECTO REBOTE POST-SUPRESIÓN</span>
+        </div>
+        <div class="main-grid">
+          <div class="stat-card">
+            <div class="big-num">&gt; 1 / min</div>
+            <div class="stat-h">Intrusiones bajo prohibición</div>
+            <p class="stat-p">Al liberar la regla en la Fase 2, el grupo reprimido pensó mucho más en el oso que el grupo libre.</p>
+          </div>
+          <div class="chart-box">
+            <svg width="810" height="440" viewBox="0 0 810 440">
+              <line x1="80" y1="360" x2="770" y2="360" stroke="#475569" stroke-width="2" />
+              <line x1="80" y1="60" x2="80" y2="360" stroke="#475569" stroke-width="2" />
+              <line x1="425" y1="60" x2="425" y2="360" stroke="#d4a359" stroke-width="2" stroke-dasharray="8 8" />
+              <text x="150" y="405" fill="#9ca3af" font-family="IBM Plex Mono" font-size="24">FASE 1: SUPRESIÓN</text>
+              <text x="465" y="405" fill="#d4a359" font-family="IBM Plex Mono" font-size="24">FASE 2: LIBRE EXPRESIÓN</text>
+              <!-- Control group (emerald steady moderate line) -->
+              <path id="c1b-ctrl" d="M80,260 L250,245 L425,255 L600,268 L760,282" fill="none" stroke="#10b981" stroke-width="5" stroke-dasharray="780" stroke-dashoffset="780" />
+              <!-- Rebound group (spiking upward in Phase 2) -->
+              <path id="c1b-reb" d="M80,225 L245,205 L425,195 L535,98 L655,82 L760,104" fill="none" stroke="#c93b3b" stroke-width="7" stroke-dasharray="900" stroke-dashoffset="900" />
+              <text x="485" y="68" fill="#fca5a5" font-family="IBM Plex Mono" font-size="26" font-weight="700">EFECTO REBOTE ▲</text>
+              <text x="530" y="318" fill="#34d399" font-family="IBM Plex Mono" font-size="24">SIN CENSURA PREVIA</text>
+            </svg>
+          </div>
+        </div>
+        <div class="mono" style="color:#9ca3af;">CUANTO MÁS CENSURAS UN PENSAMIENTO, CON MÁS FUERZA REGRESA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c1b-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo("#c1b-ctrl", { strokeDashoffset: 780 }, { strokeDashoffset: 0, duration: 2.2, ease: "power2.out" }, 3.2);
+    tl.fromTo("#c1b-reb", { strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 2.8, ease: "power2.out" }, 9.5);
+    tl.to("#c1b-stage", { opacity: 0.16, duration: 0.16, ease: "power2.in" }, 19.1);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-rebound"] = tl;
+  </script>
+</template>

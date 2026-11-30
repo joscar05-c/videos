@@ -1,0 +1,86 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; flex: 1; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 54px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .desc { font-size: 28px; color: #d1d5db; line-height: 1.5; }
+    .author { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #d4a359; margin-top: 18px; }
+    .card-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 36px; display: flex; flex-direction: column; align-items: center; gap: 28px;
+    }
+    .stat-row { display: flex; gap: 32px; align-items: center; }
+    .stat-box {
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.3); border-radius: 10px;
+      padding: 22px 28px; text-align: center; min-width: 260px;
+    }
+    .stat-num { font-family: "Playfair Display", serif; font-size: 56px; font-weight: 900; }
+    .stat-num.gold { color: #d4a359; }
+    .stat-num.red { color: #c93b3b; }
+    .stat-label { font-family: "IBM Plex Mono", monospace; font-size: 20px; color: #9ca3af; letter-spacing: 0.08em; margin-top: 6px; }
+    .vs { font-family: "Playfair Display", serif; font-size: 42px; color: #9ca3af; }
+    .insight-box {
+      padding: 16px 24px; background: rgba(201, 59, 59, 0.1); border-left: 5px solid #c93b3b;
+      border-radius: 8px; font-size: 25px; color: #d1d5db; line-height: 1.4; max-width: 580px;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-smoke" data-width="1920" data-height="1080">
+    <div id="c3a-clip" class="clip" data-start="0" data-duration="32.7" data-track-index="0">
+      <div id="c3a-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">CAPÍTULO 03 · LA BIOLOGÍA</span>
+          <span class="tag-red">DETECTOR DE HUMO</span>
+        </div>
+        <div class="body-grid">
+          <div>
+            <div class="kicker">PRINCIPIO EVOLUTIVO</div>
+            <h1 class="headline">El Principio del <em>Detector de Humo</em></h1>
+            <p class="desc">Un detector bien calibrado suena mil veces por una tostada quemada con tal de no fallar ni una sola vez ante un incendio real.</p>
+            <p class="desc" style="margin-top: 14px;">Tu amígdala funciona igual: dispara primero y comprueba después.</p>
+            <div class="author">— RANDOLPH NESSE · BIOLOGÍA EVOLUTIVA</div>
+          </div>
+          <div class="card-wrap">
+            <div class="stat-row">
+              <div id="c3a-s1" class="stat-box">
+                <div class="stat-num gold">1,000</div>
+                <div class="stat-label">FALSAS ALARMAS</div>
+              </div>
+              <div class="vs">vs</div>
+              <div id="c3a-s2" class="stat-box">
+                <div class="stat-num red">1</div>
+                <div class="stat-label">PELIGRO REAL</div>
+              </div>
+            </div>
+            <div id="c3a-insight" class="insight-box">
+              Mil falsas alarmas cuestan sudor y cortisol.<br/>
+              Ignorar un peligro letal cuesta la vida.
+            </div>
+          </div>
+        </div>
+        <div class="footer">DISPARA PRIMERO · COMPRUEBA DESPUÉS</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3a-stage", { opacity: 0.92, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    tl.fromTo("#c3a-s1", { opacity: 0, scale: 0.85, transformOrigin: "center" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)" }, 8.0);
+    tl.fromTo("#c3a-s2", { opacity: 0, scale: 0.85, transformOrigin: "center" }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)" }, 11.0);
+    tl.fromTo("#c3a-insight", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 20.0);
+    tl.to("#c3a-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 32.5);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-smoke"] = tl;
+  </script>
+</template>

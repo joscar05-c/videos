@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap-3.14.2.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: #0a0b0e; }
+      #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+      .bg-noir { position: absolute; inset: 0; z-index: 0; background: radial-gradient(circle at 50% 42%, #181b24 0%, #0a0b0e 76%); }
+      .grid-noir {
+        position: absolute; inset: 0; z-index: 0;
+        background-image: linear-gradient(rgba(212, 163, 89, 0.04) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(212, 163, 89, 0.04) 1px, transparent 1px);
+        background-size: 64px 64px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="77.4" data-fps="30" data-width="1920" data-height="1080">
+      <div class="bg-noir" data-layout-ignore></div>
+      <div class="grid-noir" data-layout-ignore></div>
+
+      <div id="scene-wegner" data-composition-id="scene-wegner" data-composition-src="compositions/scene-wegner.html" data-start="0.0" data-duration="33.0" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="scene-rebound" data-composition-id="scene-rebound" data-composition-src="compositions/scene-rebound.html" data-start="33.0" data-duration="19.3" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="scene-ironic" data-composition-id="scene-ironic" data-composition-src="compositions/scene-ironic.html" data-start="52.3" data-duration="25.1" data-track-index="0" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="77.4" data-track-index="1" data-track-kind="captions" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <audio id="voiceover" class="clip" src="assets/voice.mp3" data-start="0.2" data-duration="76.66" data-track-index="2" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

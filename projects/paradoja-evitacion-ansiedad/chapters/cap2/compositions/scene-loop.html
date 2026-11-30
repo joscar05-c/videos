@@ -1,0 +1,92 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-area { display: flex; align-items: center; justify-content: center; flex: 1; gap: 48px; }
+    .info-col { max-width: 580px; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 56px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .desc { font-size: 29px; color: #d1d5db; line-height: 1.5; }
+    .cycle-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 28px; display: flex; align-items: center; justify-content: center;
+    }
+    /* Cycle nodes */
+    .node { font-family: "IBM Plex Mono", monospace; font-size: 22px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+    .node-gold { fill: #d4a359; }
+    .node-red  { fill: #f87171; }
+    .node-bone { fill: #f2efe9; }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-loop" data-width="1920" data-height="1080">
+    <div id="c2a-clip" class="clip" data-start="0" data-duration="31.4" data-track-index="0">
+      <div id="c2a-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">CAPÍTULO 02 · LA TRAMPA</span>
+          <span class="tag-red">REFUERZO NEGATIVO</span>
+        </div>
+        <div class="body-area">
+          <div class="info-col">
+            <div class="kicker">CICLO EN TIEMPO REAL</div>
+            <h1 class="headline">¿Por qué un mecanismo de <em>protección</em> termina atrapándote?</h1>
+            <p class="desc">Tu sistema nervioso interpreta una amenaza, acelera el ritmo cardíaco. Buscas la salida rápida. La tensión baja... y ahí empieza la trampa.</p>
+          </div>
+          <div class="cycle-wrap">
+            <svg width="680" height="560" viewBox="0 0 680 560">
+              <!-- Outer orbit ring -->
+              <circle cx="340" cy="280" r="210" fill="none" stroke="rgba(212,163,89,0.14)" stroke-width="2" />
+              <!-- Connecting arcs (animated) -->
+              <path id="c2a-arc1" d="M340,70 A210,210 0 0,1 550,280" fill="none" stroke="#d4a359" stroke-width="3" stroke-dasharray="660" stroke-dashoffset="660" />
+              <path id="c2a-arc2" d="M550,280 A210,210 0 0,1 340,490" fill="none" stroke="#c93b3b" stroke-width="3" stroke-dasharray="660" stroke-dashoffset="660" />
+              <path id="c2a-arc3" d="M340,490 A210,210 0 0,1 130,280" fill="none" stroke="#6ee7b7" stroke-width="3" stroke-dasharray="660" stroke-dashoffset="660" />
+              <path id="c2a-arc4" d="M130,280 A210,210 0 0,1 340,70" fill="none" stroke="#c93b3b" stroke-width="3" stroke-dasharray="660" stroke-dashoffset="660" stroke-opacity="0.7" />
+              <!-- Node circles -->
+              <circle id="c2a-n1" cx="340" cy="70" r="52" fill="#12141b" stroke="#d4a359" stroke-width="3" />
+              <circle id="c2a-n2" cx="550" cy="280" r="52" fill="#12141b" stroke="#f2efe9" stroke-width="2" />
+              <circle id="c2a-n3" cx="340" cy="490" r="52" fill="#12141b" stroke="#6ee7b7" stroke-width="3" />
+              <circle id="c2a-n4" cx="130" cy="280" r="52" fill="#12141b" stroke="#c93b3b" stroke-width="3" />
+              <!-- Node labels -->
+              <text x="340" y="65" class="node node-gold">DISPARA-</text>
+              <text x="340" y="85" class="node node-gold">DOR</text>
+              <text x="550" y="275" class="node node-bone">ACTIVA-</text>
+              <text x="550" y="295" class="node node-bone">CIÓN</text>
+              <text x="340" y="485" class="node" fill="#6ee7b7">ESCAPE</text>
+              <text x="340" y="505" class="node" fill="#6ee7b7">RÁPIDO</text>
+              <text x="130" y="275" class="node node-red">ALARMA</text>
+              <text x="130" y="295" class="node node-red">×2</text>
+              <!-- Animated pulse -->
+              <circle id="c2a-pulse" cx="340" cy="70" r="52" fill="none" stroke="#d4a359" stroke-width="2" opacity="0" />
+            </svg>
+          </div>
+        </div>
+        <div class="footer">LEY DEL APRENDIZAJE · REFUERZO NEGATIVO = REPETICIÓN</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2a-stage", { opacity: 0.92, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 0);
+    // Cycle arcs draw in sequentially
+    tl.fromTo("#c2a-arc1", { strokeDashoffset: 660 }, { strokeDashoffset: 0, duration: 2.2, ease: "power2.inOut" }, 3.0);
+    tl.fromTo("#c2a-n2", { scale: 0.5, opacity: 0, transformOrigin: "550px 280px" }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 5.0);
+    tl.fromTo("#c2a-arc2", { strokeDashoffset: 660 }, { strokeDashoffset: 0, duration: 2.2, ease: "power2.inOut" }, 9.5);
+    tl.fromTo("#c2a-n3", { scale: 0.5, opacity: 0, transformOrigin: "340px 490px" }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 11.5);
+    tl.fromTo("#c2a-arc3", { strokeDashoffset: 660 }, { strokeDashoffset: 0, duration: 2.0, ease: "power2.inOut" }, 19.0);
+    tl.fromTo("#c2a-n4", { scale: 0.5, opacity: 0, transformOrigin: "130px 280px" }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.5)" }, 20.8);
+    tl.fromTo("#c2a-arc4", { strokeDashoffset: 660 }, { strokeDashoffset: 0, duration: 2.0, ease: "power2.inOut" }, 24.0);
+    // Pulse on trigger node at end
+    tl.fromTo("#c2a-pulse", { scale: 1, opacity: 0.8, transformOrigin: "340px 70px" }, { scale: 2.2, opacity: 0, duration: 1.4, ease: "power2.out" }, 27.0);
+    tl.to("#c2a-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 31.2);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-loop"] = tl;
+  </script>
+</template>

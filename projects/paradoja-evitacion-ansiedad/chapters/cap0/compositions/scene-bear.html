@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-grid { display: grid; grid-template-columns: 820px 680px; gap: 56px; align-items: center; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 16px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 74px; font-weight: 900; line-height: 1.04; color: #f2efe9; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .rule-box {
+      margin-top: 28px; padding: 20px 26px; background: #0a0b0e;
+      border-left: 6px solid #d4a359; border-radius: 8px; font-size: 30px; color: #d1d5db; line-height: 1.4;
+    }
+    .rebound-pill {
+      margin-top: 20px; display: inline-block; padding: 12px 24px; border-radius: 8px;
+      background: rgba(201, 59, 59, 0.16); border: 1px solid #c93b3b;
+      font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #fca5a5;
+    }
+    .viz-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 24px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-bear" data-width="1920" data-height="1080">
+    <div id="c0a-clip" class="clip" data-start="0" data-duration="18.6" data-track-index="0">
+      <div id="c0a-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">PRUEBA EN VIVO · 60 SEGUNDOS</span>
+          <span class="tag-red">PROHIBICIÓN COGNITIVA</span>
+        </div>
+        <div class="body-grid">
+          <div>
+            <div class="kicker">INSTRUCCIÓN DEL EXPERIMENTO</div>
+            <h1 class="headline">No pienses en un <em>oso blanco</em></h1>
+            <div id="c0a-rule" class="rule-box">Haz todo lo posible por sacarlo de tu cabeza ahora mismo.</div>
+            <div id="c0a-rebound" class="rebound-pill">REBOTE: APARECIÓ CON MÁS NITIDEZ</div>
+          </div>
+          <div class="viz-wrap">
+            <svg width="620" height="440" viewBox="0 0 620 440">
+              <circle cx="310" cy="220" r="185" fill="none" stroke="rgba(212,163,89,0.22)" stroke-width="2" />
+              <circle id="c0a-ring1" cx="310" cy="220" r="145" fill="none" stroke="#c93b3b" stroke-width="3" stroke-dasharray="10 8" />
+              <circle id="c0a-ring2" cx="310" cy="220" r="108" fill="rgba(242,239,233,0.06)" stroke="#f2efe9" stroke-width="2" />
+              <!-- Stylized Bear Silhouette -->
+              <path id="c0a-bear" d="M225,245 C225,215 245,190 278,185 C286,162 308,154 328,162 C338,150 358,152 365,164 C382,168 398,184 396,204 C394,218 380,224 368,224 L368,274 L344,274 L344,244 L302,244 L302,274 L276,274 L276,246 L252,246 L252,274 L228,274 Z" fill="#f2efe9" />
+              <line id="c0a-slash" x1="175" y1="355" x2="445" y2="85" stroke="#c93b3b" stroke-width="12" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+        <div class="mono" style="color:#9ca3af; font-size:28px;">SUPRIMIR UNA IMAGEN OBLIGA AL CEREBRO A BUSCARLA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c0a-stage", { opacity: 0.92, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#c0a-slash", { opacity: 0 }, { opacity: 0.92, duration: 0.45, ease: "power3.out" }, 5.8);
+    tl.fromTo("#c0a-ring1", { scale: 0.88, opacity: 0.25, transformOrigin: "310px 220px" }, { scale: 1.04, opacity: 1, duration: 0.8, ease: "power2.out" }, 13.0);
+    tl.fromTo("#c0a-rebound", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 13.2);
+    tl.fromTo("#c0a-bear", { scale: 0.95, transformOrigin: "310px 220px" }, { scale: 1.12, duration: 0.7, ease: "power3.out" }, 14.5);
+    tl.to("#c0a-stage", { opacity: 0.16, duration: 0.16, ease: "power2.in" }, 18.4);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-bear"] = tl;
+  </script>
+</template>

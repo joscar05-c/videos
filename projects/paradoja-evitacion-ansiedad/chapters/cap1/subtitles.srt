@@ -1,0 +1,247 @@
+1
+00:00:00,000 --> 00:00:01,677
+En mil novecientos ochenta
+
+2
+00:00:01,687 --> 00:00:02,200
+y siete,
+
+3
+00:00:02,200 --> 00:00:03,900
+el psicólogo social Daniel
+
+4
+00:00:03,900 --> 00:00:05,900
+Wegner diseñó un experimento
+
+5
+00:00:05,900 --> 00:00:07,700
+sencillo pero revelador.
+
+6
+00:00:08,004 --> 00:00:09,104
+Dividió a los voluntarios
+
+7
+00:00:09,104 --> 00:00:10,504
+en dos grupos dentro
+
+8
+00:00:10,504 --> 00:00:12,204
+de una habitación individual,
+
+9
+00:00:12,404 --> 00:00:13,304
+frente a una mesa
+
+10
+00:00:13,304 --> 00:00:14,104
+con una campana.
+
+11
+00:00:14,408 --> 00:00:15,208
+Al primer grupo le
+
+12
+00:00:15,208 --> 00:00:16,008
+pidió que hablara en
+
+13
+00:00:16,008 --> 00:00:17,308
+voz alta durante cinco
+
+14
+00:00:17,308 --> 00:00:18,708
+minutos pensando en lo
+
+15
+00:00:18,708 --> 00:00:19,508
+que quisiera,
+
+16
+00:00:19,608 --> 00:00:20,608
+pero con una regla
+
+17
+00:00:20,608 --> 00:00:21,208
+estricta:
+
+18
+00:00:21,512 --> 00:00:23,212
+no pensar bajo ningún
+
+19
+00:00:23,212 --> 00:00:24,512
+concepto en un oso
+
+20
+00:00:24,512 --> 00:00:24,912
+blanco.
+
+21
+00:00:25,216 --> 00:00:25,716
+Cada vez que el
+
+22
+00:00:25,716 --> 00:00:26,516
+animal se colara en
+
+23
+00:00:26,516 --> 00:00:27,116
+su mente,
+
+24
+00:00:27,216 --> 00:00:28,516
+debían tocar la campana.
+
+25
+00:00:28,820 --> 00:00:30,020
+Al segundo grupo se
+
+26
+00:00:30,020 --> 00:00:31,320
+le pidió pensar libremente
+
+27
+00:00:31,320 --> 00:00:32,120
+en el oso desde
+
+28
+00:00:32,120 --> 00:00:32,620
+el inicio.
+
+29
+00:00:32,924 --> 00:00:34,824
+El resultado sorprendió incluso
+
+30
+00:00:34,824 --> 00:00:35,924
+a los investigadores.
+
+31
+00:00:36,228 --> 00:00:37,728
+Quienes intentaban reprimir el
+
+32
+00:00:37,728 --> 00:00:39,628
+pensamiento tocaron la campana
+
+33
+00:00:39,628 --> 00:00:40,428
+más de una vez
+
+34
+00:00:40,428 --> 00:00:41,028
+por minuto.
+
+35
+00:00:41,332 --> 00:00:42,032
+Y peor aún:
+
+36
+00:00:42,332 --> 00:00:43,132
+cuando en la segunda
+
+37
+00:00:43,132 --> 00:00:44,132
+fase se les permitió
+
+38
+00:00:44,132 --> 00:00:45,032
+pensar en el oso
+
+39
+00:00:45,032 --> 00:00:46,432
+sin restricciones,
+
+40
+00:00:46,432 --> 00:00:47,932
+sufrieron un efecto rebote
+
+41
+00:00:47,932 --> 00:00:49,932
+muchísimo más intenso que
+
+42
+00:00:49,932 --> 00:00:50,932
+el grupo que nunca
+
+43
+00:00:50,932 --> 00:00:51,932
+se había censurado.
+
+44
+00:00:52,236 --> 00:00:53,536
+Wegner bautizó esto como
+
+45
+00:00:53,536 --> 00:00:54,336
+la Teoría de los
+
+46
+00:00:54,336 --> 00:00:55,536
+Procesos Irónicos.
+
+47
+00:00:55,840 --> 00:00:57,040
+Al intentar suprimir una
+
+48
+00:00:57,040 --> 00:00:58,440
+idea o una emoción,
+
+49
+00:00:58,640 --> 00:00:59,540
+tu mente activa dos
+
+50
+00:00:59,540 --> 00:01:00,840
+mecanismos simultáneos:
+
+51
+00:01:01,144 --> 00:01:02,344
+un operador consciente que
+
+52
+00:01:02,344 --> 00:01:03,544
+busca distracciones,
+
+53
+00:01:03,644 --> 00:01:05,444
+y un monitor inconsciente
+
+54
+00:01:05,444 --> 00:01:06,944
+que escanea sin descanso
+
+55
+00:01:07,044 --> 00:01:07,944
+para comprobar si el
+
+56
+00:01:07,944 --> 00:01:08,944
+miedo ya volvió.
+
+57
+00:01:09,248 --> 00:01:10,148
+Irónicamente,
+
+58
+00:01:10,148 --> 00:01:11,048
+para vigilar que no
+
+59
+00:01:11,048 --> 00:01:12,248
+sientas ansiedad,
+
+60
+00:01:12,348 --> 00:01:13,248
+tu cerebro tiene que
+
+61
+00:01:13,248 --> 00:01:15,248
+mantener la ansiedad encendida
+
+62
+00:01:15,248 --> 00:01:16,248
+en segundo plano.

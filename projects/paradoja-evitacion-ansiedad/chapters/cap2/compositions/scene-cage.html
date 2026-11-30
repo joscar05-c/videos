@@ -1,0 +1,86 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-area { display: flex; align-items: center; justify-content: center; flex: 1; gap: 56px; }
+    .info-col { max-width: 580px; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 54px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .steps { list-style: none; padding: 0; }
+    .steps li {
+      font-size: 27px; color: #d1d5db; line-height: 1.6; padding: 8px 0 8px 32px;
+      border-left: 3px solid rgba(212, 163, 89, 0.3); margin-bottom: 8px;
+    }
+    .steps li strong { color: #d4a359; }
+    .cage-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 32px; display: flex; align-items: center; justify-content: center;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-cage" data-width="1920" data-height="1080">
+    <div id="c2c-clip" class="clip" data-start="0" data-duration="18.7" data-track-index="0">
+      <div id="c2c-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">EVITACIÓN EXPERIENCIAL</span>
+          <span class="tag-red">COSTO SILENCIOSO</span>
+        </div>
+        <div class="body-area">
+          <div class="info-col">
+            <div class="kicker">TU MUNDO SE ENCOGE</div>
+            <h1 class="headline">La jaula <em>invisible</em></h1>
+            <ul class="steps">
+              <li id="c2c-s1"><strong>1.</strong> Evitas hablar en un grupo grande</li>
+              <li id="c2c-s2"><strong>2.</strong> Luego evitas reuniones pequeñas</li>
+              <li id="c2c-s3"><strong>3.</strong> Después pospones llamadas simples</li>
+              <li id="c2c-s4"><strong>4.</strong> Tu mundo se reduce a una jaula</li>
+            </ul>
+          </div>
+          <div class="cage-wrap">
+            <svg width="560" height="560" viewBox="0 0 560 560">
+              <!-- Concentric rings that shrink -->
+              <circle id="c2c-r1" cx="280" cy="280" r="240" fill="none" stroke="rgba(212,163,89,0.18)" stroke-width="2" stroke-dasharray="6 6" />
+              <circle id="c2c-r2" cx="280" cy="280" r="180" fill="none" stroke="rgba(212,163,89,0.28)" stroke-width="2" stroke-dasharray="6 6" />
+              <circle id="c2c-r3" cx="280" cy="280" r="120" fill="none" stroke="#d4a359" stroke-width="3" stroke-dasharray="6 6" />
+              <circle id="c2c-r4" cx="280" cy="280" r="60" fill="rgba(201,59,59,0.12)" stroke="#c93b3b" stroke-width="4" />
+              <!-- Human silhouette in center -->
+              <circle cx="280" cy="260" r="18" fill="#f2efe9" />
+              <rect x="268" y="282" width="24" height="38" rx="6" fill="#f2efe9" />
+              <!-- Label -->
+              <text id="c2c-label" x="280" y="380" fill="#c93b3b" font-family="IBM Plex Mono" font-size="24" font-weight="600" text-anchor="middle" opacity="0">JAULA INVISIBLE</text>
+            </svg>
+          </div>
+        </div>
+        <div class="footer">BUSCANDO TRANQUILIDAD A TODA COSTA · EL MUNDO SE ENCOGE</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c2c-stage", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+    // Steps appear sequentially
+    tl.fromTo("#c2c-s1", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 1.5);
+    tl.fromTo("#c2c-s2", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 4.0);
+    tl.fromTo("#c2c-s3", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 7.0);
+    tl.fromTo("#c2c-s4", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 10.0);
+    // Rings shrink inward
+    tl.fromTo("#c2c-r1", { scale: 1, transformOrigin: "280px 280px" }, { scale: 0.75, duration: 4.0, ease: "power2.inOut" }, 3.0);
+    tl.fromTo("#c2c-r2", { scale: 1, transformOrigin: "280px 280px" }, { scale: 0.75, duration: 4.0, ease: "power2.inOut" }, 5.0);
+    tl.fromTo("#c2c-r3", { scale: 1, transformOrigin: "280px 280px" }, { scale: 0.72, duration: 4.0, ease: "power2.inOut" }, 7.0);
+    // Red cage pulses
+    tl.fromTo("#c2c-r4", { scale: 1, opacity: 0.5, transformOrigin: "280px 280px" }, { scale: 1.1, opacity: 1, duration: 1.0, ease: "power2.out", yoyo: true, repeat: 2 }, 11.0);
+    tl.fromTo("#c2c-label", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5 }, 13.0);
+    tl.to("#c2c-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 18.5);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-cage"] = tl;
+  </script>
+</template>

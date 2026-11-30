@@ -1,0 +1,68 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .flow { display: grid; grid-template-columns: 490px 80px 490px 80px 490px; align-items: center; gap: 8px; }
+    .node {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.3); border-radius: 12px;
+      padding: 30px; min-height: 360px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .node-danger { border: 2px solid #c93b3b; background: rgba(201, 59, 59, 0.1); }
+    .n-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #d4a359; }
+    .n-title { font-family: "Playfair Display", serif; font-size: 42px; font-weight: 700; line-height: 1.1; color: #f2efe9; }
+    .n-list { font-size: 28px; color: #cbd5e1; line-height: 1.45; }
+    .arrow { font-family: "IBM Plex Mono", monospace; font-size: 46px; font-weight: 700; color: #d4a359; text-align: center; }
+    .bottom-alert {
+      background: #eae4d3; color: #14171d; border-left: 10px solid #c93b3b;
+      padding: 18px 28px; border-radius: 8px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-paradox" data-width="1920" data-height="1080">
+    <div id="c0b-clip" class="clip" data-start="0" data-duration="23.7" data-track-index="0">
+      <div id="c0b-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">LA PARADOJA CENTRAL DE LA ANSIEDAD</span>
+          <span class="mono" style="color:#c93b3b;">EVITACIÓN → CONFIRMACIÓN</span>
+        </div>
+        <div class="flow">
+          <div id="c0b-n1" class="node">
+            <div class="n-tag">01 · IMPULSO</div>
+            <div class="n-title">Luchas por apagar el síntoma</div>
+            <div class="n-list">Buscas eliminar de golpe cualquier incomodidad física o mental.</div>
+          </div>
+          <div class="arrow">→</div>
+          <div id="c0b-n2" class="node">
+            <div class="n-tag">02 · ESCAPE</div>
+            <div class="n-title">Huyes o anestesias el momento</div>
+            <div class="n-list">Sales de la sala, miras el teléfono o pospones la tarea.</div>
+          </div>
+          <div class="arrow">→</div>
+          <div id="c0b-n3" class="node node-danger">
+            <div class="n-tag" style="color:#fca5a5;">03 · MENSAJE BIOLÓGICO</div>
+            <div class="n-title" style="color:#f87171;">Había un peligro real</div>
+            <div class="n-list">Tu amígdala registra que te salvaste gracias a escapar.</div>
+          </div>
+        </div>
+        <div id="c0b-alert" class="bottom-alert">LEY NEURAL: CUANTO MÁS EVITAS LA SEÑAL, MÁS URGENTE LA VUELVE TU CEREBRO</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c0b-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.38, ease: "power3.out" }, 0);
+    tl.fromTo("#c0b-n1", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 4.5);
+    tl.fromTo("#c0b-n2", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 10.6);
+    tl.fromTo("#c0b-n3", { opacity: 0, scale: 0.94 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 16.8);
+    tl.fromTo("#c0b-alert", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 18.2);
+    tl.to("#c0b-stage", { opacity: 0.16, duration: 0.16, ease: "power2.in" }, 23.5);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-paradox"] = tl;
+  </script>
+</template>

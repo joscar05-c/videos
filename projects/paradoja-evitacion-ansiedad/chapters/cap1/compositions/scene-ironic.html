@@ -1,0 +1,62 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.1em; color: #d4a359; }
+    .engines { display: grid; grid-template-columns: 760px 760px; gap: 48px; align-items: stretch; }
+    .eng {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.3); border-radius: 12px;
+      padding: 34px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+    }
+    .eng-mon { border: 2px solid #c93b3b; background: rgba(201, 59, 59, 0.08); }
+    .e-tag { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700; color: #d4a359; }
+    .e-title { font-family: "Playfair Display", serif; font-size: 46px; font-weight: 900; color: #f2efe9; }
+    .e-body { font-size: 29px; color: #cbd5e1; line-height: 1.4; }
+    .pill { padding: 14px 20px; border-radius: 8px; background: #12141b; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #9ca3af; }
+    .thesis-bar {
+      background: #eae4d3; color: #14171d; border-left: 10px solid #d4a359; padding: 18px 28px;
+      border-radius: 8px; font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 700;
+    }
+  </style>
+  <div id="root" data-composition-id="scene-ironic" data-width="1920" data-height="1080">
+    <div id="c1c-clip" class="clip" data-start="0" data-duration="25.1" data-track-index="0">
+      <div id="c1c-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">TEORÍA DE LOS PROCESOS IRÓNICOS</span>
+          <span class="mono" style="color:#9ca3af;">2 SISTEMAS SIMULTÁNEOS</span>
+        </div>
+        <div class="engines">
+          <div id="c1c-op" class="eng">
+            <div class="e-tag">SISTEMA 1 · OPERADOR CONSCIENTE</div>
+            <div class="e-title">Busca distracciones activas</div>
+            <p class="e-body">Consume atención y energía; cuando estás estresado o cansado, se debilita primero.</p>
+            <div class="pill">LENTO · SE FATIGA CON EL ESTRÉS</div>
+          </div>
+          <div id="c1c-mon" class="eng eng-mon">
+            <div class="e-tag" style="color:#fca5a5;">SISTEMA 2 · MONITOR IRÓNICO</div>
+            <div class="e-title" style="color:#f87171;">Escanea si el miedo volvió</div>
+            <p class="e-body">Corre en piloto automático revisando sin descanso: «¿todavía siento ansiedad? ¿ya se fue?»</p>
+            <div class="pill" style="color:#fca5a5; border:1px solid #c93b3b;">AUTOMÁTICO · MANTIENE LA SEÑAL ACTIVA</div>
+          </div>
+        </div>
+        <div id="c1c-thesis" class="thesis-bar">PARA VIGILAR QUE NO SIENTAS ANSIEDAD, TU CEREBRO DEBE MANTENERLA ENCENDIDA</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c1c-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.38, ease: "power3.out" }, 0);
+    tl.fromTo("#c1c-op", { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 8.6);
+    tl.fromTo("#c1c-mon", { opacity: 0, scale: 0.95 }, { opacity: 1, scale: 1, duration: 0.5, ease: "power3.out" }, 11.4);
+    tl.fromTo("#c1c-thesis", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 17.0);
+    tl.to("#c1c-stage", { opacity: 0.16, duration: 0.16, ease: "power2.in" }, 24.9);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-ironic"] = tl;
+  </script>
+</template>

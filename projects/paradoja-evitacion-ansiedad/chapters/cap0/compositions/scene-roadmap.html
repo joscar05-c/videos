@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 52px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 28px; color: #d4a359; letter-spacing: 0.12em; }
+    .title { font-family: "Playfair Display", serif; font-size: 64px; font-weight: 900; color: #f2efe9; margin-top: 8px; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .card {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.35); border-top: 6px solid #d4a359;
+      border-radius: 10px; padding: 32px; display: flex; flex-direction: column; gap: 14px;
+    }
+    .c-num { font-family: "IBM Plex Mono", monospace; font-size: 32px; font-weight: 700; color: #d4a359; }
+    .c-h { font-family: "Playfair Display", serif; font-size: 38px; font-weight: 700; color: #f2efe9; line-height: 1.12; }
+    .c-p { font-size: 28px; color: #9ca3af; line-height: 1.38; }
+  </style>
+  <div id="root" data-composition-id="scene-roadmap" data-width="1920" data-height="1080">
+    <div id="c0c-clip" class="clip" data-start="0" data-duration="8.1" data-track-index="0">
+      <div id="c0c-stage" class="stage">
+        <div>
+          <div class="kicker">RUTA DEL DOCUMENTAL</div>
+          <div class="title">Cómo Desactivar el Ciclo Sin Forzar Tu Mente</div>
+        </div>
+        <div class="cards">
+          <div id="c0c-1" class="card">
+            <div class="c-num">01 · HARVARD 1987</div>
+            <div class="c-h">El Experimento del Oso Blanco</div>
+            <div class="c-p">Por qué el monitoreo inconsciente sabotea la supresión.</div>
+          </div>
+          <div id="c0c-2" class="card" style="border-top-color:#c93b3b;">
+            <div class="c-num" style="color:#c93b3b;">02 · AMÍGDALA</div>
+            <div class="c-h">El Premio Oculto de la Huida</div>
+            <div class="c-p">Cómo el refuerzo negativo encoge tu vida cada semana.</div>
+          </div>
+          <div id="c0c-3" class="card" style="border-top-color:#10b981;">
+            <div class="c-num" style="color:#10b981;">03 · PROTOCOLO</div>
+            <div class="c-h">3 Ajustes Basados en Evidencia</div>
+            <div class="c-p">De la oleada de 90 segundos al aprendizaje inhibitorio.</div>
+          </div>
+        </div>
+        <div class="kicker" style="color:#9ca3af;">CAPÍTULO I A CONTINUACIÓN →</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c0c-stage", { opacity: 0.9, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0);
+    tl.fromTo(["#c0c-1", "#c0c-2", "#c0c-3"], { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.4, stagger: 1.5, ease: "power3.out" }, 0.3);
+    tl.to("#c0c-stage", { opacity: 0.16, duration: 0.16, ease: "power2.in" }, 7.9);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-roadmap"] = tl;
+  </script>
+</template>

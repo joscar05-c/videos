@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; color: #f2efe9; overflow: hidden; }
+    .stage {
+      position: absolute; left: 110px; top: 58px; width: 1700px; height: 804px;
+      background: #12141b; border: 1px solid rgba(212, 163, 89, 0.28); border-radius: 14px;
+      padding: 46px 64px; display: flex; flex-direction: column; justify-content: space-between;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, 0.55);
+    }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(212, 163, 89, 0.18); padding-bottom: 18px; }
+    .mono { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; letter-spacing: 0.12em; color: #d4a359; }
+    .tag-red { font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600; color: #c93b3b; letter-spacing: 0.08em; }
+    .body-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; flex: 1; }
+    .kicker { font-family: "IBM Plex Mono", monospace; font-size: 26px; color: #9ca3af; letter-spacing: 0.08em; margin-bottom: 14px; }
+    .headline { font-family: "Playfair Display", serif; font-size: 52px; font-weight: 900; line-height: 1.08; color: #f2efe9; margin-bottom: 20px; }
+    .headline em { font-style: italic; color: #c93b3b; }
+    .desc { font-size: 27px; color: #d1d5db; line-height: 1.5; }
+    .time-pill {
+      display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 8px;
+      background: rgba(212, 163, 89, 0.12); border: 1px solid #d4a359;
+      font-family: "IBM Plex Mono", monospace; font-size: 32px; font-weight: 700; color: #d4a359;
+    }
+    .chart-wrap {
+      background: #0a0b0e; border: 1px solid rgba(212, 163, 89, 0.22); border-radius: 12px;
+      padding: 32px; display: flex; align-items: center; justify-content: center;
+    }
+    .footer { font-family: "IBM Plex Mono", monospace; font-size: 24px; color: #9ca3af; letter-spacing: 0.06em; }
+  </style>
+  <div id="root" data-composition-id="scene-wave" data-width="1920" data-height="1080">
+    <div id="c3b-clip" class="clip" data-start="0" data-duration="19.8" data-track-index="0">
+      <div id="c3b-stage" class="stage">
+        <div class="hdr">
+          <span class="mono">OLEADA QUÍMICA AGUDA</span>
+          <span class="tag-red">90 SEGUNDOS</span>
+        </div>
+        <div class="body-grid">
+          <div>
+            <div class="kicker">ADRENALINA EN SANGRE</div>
+            <h1 class="headline">La ola dura apenas <em>90 segundos</em></h1>
+            <p class="desc">La descarga química aguda — adrenalina recorriendo tu cuerpo — suele durar apenas unos noventa segundos en el torrente sanguíneo si no la alimentas.</p>
+            <div id="c3b-pill" class="time-pill">≈ 90 s · SI NO LA ALIMENTAS</div>
+          </div>
+          <div class="chart-wrap">
+            <svg width="680" height="480" viewBox="0 0 680 480">
+              <!-- Axes -->
+              <line x1="80" y1="400" x2="640" y2="400" stroke="#9ca3af" stroke-width="2" />
+              <line x1="80" y1="400" x2="80" y2="40" stroke="#9ca3af" stroke-width="2" />
+              <text x="360" y="450" fill="#9ca3af" font-family="IBM Plex Mono" font-size="20" text-anchor="middle">SEGUNDOS →</text>
+              <text x="40" y="220" fill="#9ca3af" font-family="IBM Plex Mono" font-size="20" text-anchor="middle" transform="rotate(-90 40 220)">INTENSIDAD</text>
+              <!-- 90s markers -->
+              <line x1="380" y1="400" x2="380" y2="50" stroke="rgba(212,163,89,0.2)" stroke-width="1" stroke-dasharray="6 4" />
+              <text x="380" y="430" fill="#d4a359" font-family="IBM Plex Mono" font-size="18" text-anchor="middle">90s</text>
+              <!-- Natural wave curve -->
+              <path id="c3b-wave" d="M100,380 C140,380 180,80 240,80 C300,80 340,200 380,280 C420,340 480,370 560,380 L620,384" fill="none" stroke="#d4a359" stroke-width="4" stroke-dasharray="900" stroke-dashoffset="900" />
+              <!-- Peak marker -->
+              <circle id="c3b-peak" cx="240" cy="80" r="8" fill="#d4a359" opacity="0" />
+              <text id="c3b-peak-lbl" x="240" y="58" fill="#d4a359" font-family="IBM Plex Mono" font-size="20" font-weight="600" text-anchor="middle" opacity="0">PICO</text>
+              <!-- Descent label -->
+              <text id="c3b-desc-lbl" x="490" y="340" fill="#6ee7b7" font-family="IBM Plex Mono" font-size="20" text-anchor="middle" opacity="0">DESCENSO NATURAL</text>
+            </svg>
+          </div>
+        </div>
+        <div class="footer">JILL BOLTE TAYLOR · LA EMOCIÓN PURA TIENE FECHA DE CADUCIDAD</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c3b-stage", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 0);
+    tl.fromTo("#c3b-wave", { strokeDashoffset: 900 }, { strokeDashoffset: 0, duration: 5.0, ease: "power2.inOut" }, 2.0);
+    tl.fromTo("#c3b-peak", { opacity: 0, scale: 0.5, transformOrigin: "240px 80px" }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 5.0);
+    tl.fromTo("#c3b-peak-lbl", { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.4 }, 5.2);
+    tl.fromTo("#c3b-desc-lbl", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.4 }, 10.0);
+    tl.fromTo("#c3b-pill", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, 12.0);
+    tl.to("#c3b-stage", { opacity: 0.14, duration: 0.18, ease: "power2.in" }, 19.6);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["scene-wave"] = tl;
+  </script>
+</template>
