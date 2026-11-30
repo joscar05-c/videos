@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portada Reel / Short 9:16 — reel-alivio-inmediato</title>
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("/__fonts__/Inter-700.woff2") format("woff2");
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("/__fonts__/JetBrainsMono-700.woff2") format("woff2");
+      font-weight: 700;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1920px;
+      overflow: hidden;
+      background: #0a0b0e;
+      font-family: "Inter", sans-serif;
+    }
+    .canvas { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    .bg-art {
+      position: absolute;
+      inset: 0;
+      width: 1080px;
+      height: 1920px;
+      object-fit: cover;
+      object-position: center center;
+    }
+    .scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(10, 11, 14, 0.94) 0%,
+        rgba(10, 11, 14, 0.86) 28%,
+        rgba(10, 11, 14, 0.22) 45%,
+        rgba(10, 11, 14, 0.14) 70%,
+        rgba(10, 11, 14, 0.88) 100%
+      );
+    }
+    .top-core {
+      position: absolute;
+      left: 118px;
+      top: 448px;
+      width: 820px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .badge {
+      padding: 8px 18px;
+      background: rgba(18, 20, 27, 0.94);
+      border: 1px solid rgba(212, 163, 89, 0.58);
+      border-radius: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 24px;
+      letter-spacing: 0.12em;
+      color: #d4a359;
+      margin-bottom: 14px;
+    }
+    .hero-top {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 102px;
+      line-height: 0.92;
+      letter-spacing: -0.04em;
+      color: #f2efe9;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.96);
+    }
+    .hero-bot {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 112px;
+      line-height: 0.9;
+      letter-spacing: -0.04em;
+      color: #ef4444;
+      margin-top: 8px;
+      text-shadow: 0 14px 36px rgba(0, 0, 0, 0.96), 0 0 46px rgba(239, 68, 68, 0.38);
+    }
+    .bottom-dossier {
+      position: absolute;
+      left: 118px;
+      top: 1372px;
+      width: 744px;
+      padding: 18px 24px;
+      background: #eae4d3;
+      color: #14171d;
+      border-left: 11px solid #c93b3b;
+      border-radius: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: 0.04em;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.9);
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-art" src="bg-9x16.jpg" alt="" />
+    <div class="scrim"></div>
+    <div class="top-core">
+      <div class="badge">REFUERZO NEGATIVO</div>
+      <div class="hero-top">ESCAPAR</div>
+      <div class="hero-bot">TE ENCIERRA</div>
+    </div>
+    <div class="bottom-dossier">ALARMA ×2 · JAULA INVISIBLE</div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/gsap-3.14.2.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0a0b0e; font-family: "Inter", sans-serif; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+      #stage-3d { position: absolute; inset: 0; z-index: 0; }
+      #stage-3d canvas { width: 1080px; height: 1920px; display: block; }
+      .hud-card {
+        position: absolute; left: 120px; top: 296px; width: 660px;
+        background: rgba(14, 17, 23, 0.92);
+        border: 1px solid rgba(212, 163, 89, 0.28);
+        border-left: 6px solid #d4a359;
+        border-radius: 10px; padding: 18px 24px; z-index: 3;
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.6);
+      }
+      .hud-kicker {
+        font-family: "IBM Plex Mono", monospace; font-size: 28px; font-weight: 600;
+        color: #d4a359; letter-spacing: 0.06em;
+      }
+      .hud-title {
+        font-family: "Playfair Display", serif; font-size: 44px; font-weight: 700;
+        color: #f2efe9; line-height: 1.08; margin-top: 6px;
+      }
+      .cta-pill {
+        position: absolute; left: 120px; top: 966px; width: 660px;
+        background: #eae4d3; color: #16181d;
+        border-left: 8px solid #c93b3b; border-radius: 8px;
+        padding: 14px 22px; font-family: "IBM Plex Mono", monospace;
+        font-size: 28px; font-weight: 700; text-align: center;
+        z-index: 4; opacity: 0;
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.6);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="38.5" data-fps="30" data-width="1080" data-height="1920">
+      <section id="stage-3d" class="clip" data-start="0" data-duration="38.5" data-track-index="0" data-layout-ignore></section>
+
+      <div id="hud-wrap" class="clip" data-start="0" data-duration="38.5" data-track-index="1" style="z-index: 3">
+        <div id="hud-card" class="hud-card">
+          <div id="hud-kicker" class="hud-kicker">BIOLOGÍA DE LA ANSIEDAD</div>
+          <div id="hud-title" class="hud-title">La ola química dura 90 segundos</div>
+        </div>
+        <div id="cta-pill" class="cta-pill">▼ VIDEO RELACIONADO: REGLA 5 MIN</div>
+      </div>
+
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="38.5" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <audio id="voiceover" class="clip" src="assets/voice.mp3" data-start="0.2" data-duration="37.738" data-track-index="3" data-volume="1"></audio>
+    </div>
+
+    <script type="module">
+      import { createScene3D } from "./assets/scene3d.js";
+
+      const DURATION = 38.5;
+      const stageEl = document.getElementById("stage-3d");
+      const render3D = createScene3D(stageEl, {
+        secondShotStart: 20.5,
+        calmStart: 32.0,
+        duration: DURATION,
+      });
+
+      const hudKicker = document.getElementById("hud-kicker");
+      const hudTitle = document.getElementById("hud-title");
+      const hudCard = document.getElementById("hud-card");
+
+      function updateHudText(t) {
+        if (t < 11.5) {
+          hudKicker.textContent = "RANDOLPH NESSE · DETECTOR DE HUMO";
+          hudTitle.textContent = "1,000 falsas alarmas vs 1 peligro";
+          hudCard.style.borderLeftColor = "#d4a359";
+        } else if (t < 20.5) {
+          hudKicker.textContent = "OLEADA DE ADRENALINA";
+          hudTitle.textContent = "90 segundos si no la alimentas";
+          hudCard.style.borderLeftColor = "#6ee7b7";
+        } else {
+          hudKicker.textContent = "SEGUNDO DISPARO COGNITIVO";
+          hudTitle.textContent = "Pelearla la convierte en horas";
+          hudCard.style.borderLeftColor = "#ef4444";
+        }
+      }
+
+      const state = { time: 0 };
+      const tl = gsap.timeline({ paused: true });
+      tl.to(state, {
+        time: DURATION,
+        duration: DURATION,
+        ease: "none",
+        onUpdate: () => {
+          render3D(state.time);
+          updateHudText(state.time);
+        },
+      }, 0);
+      tl.fromTo("#hud-card", { opacity: 0.92, y: -8 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0);
+      tl.fromTo("#cta-pill", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power3.out" }, 32.2);
+
+      render3D(0);
+      updateHudText(0);
+
+      window.addEventListener("hf-seek", (event) => {
+        if (typeof event.detail?.time === "number") {
+          const clamped = Math.max(0, Math.min(DURATION, event.detail.time));
+          tl.totalTime(clamped, true);
+          render3D(clamped);
+          updateHudText(clamped);
+        }
+      });
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

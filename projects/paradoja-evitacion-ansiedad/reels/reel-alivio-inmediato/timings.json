@@ -1,0 +1,1627 @@
+{
+  "engine": "edge",
+  "preset": "psico-es-grave",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+2%",
+  "pitch": "-2Hz",
+  "trim_pauses": true,
+  "duration_sec": 37.274,
+  "word_count": 115,
+  "cue_count": 29,
+  "words": [
+    {
+      "index": 0,
+      "word": "El",
+      "start_ms": 99,
+      "end_ms": 295
+    },
+    {
+      "index": 1,
+      "word": "alivio",
+      "start_ms": 307,
+      "end_ms": 601
+    },
+    {
+      "index": 2,
+      "word": "inmediato",
+      "start_ms": 614,
+      "end_ms": 1128
+    },
+    {
+      "index": 3,
+      "word": "es",
+      "start_ms": 1141,
+      "end_ms": 1275
+    },
+    {
+      "index": 4,
+      "word": "la",
+      "start_ms": 1288,
+      "end_ms": 1386
+    },
+    {
+      "index": 5,
+      "word": "trampa",
+      "start_ms": 1398,
+      "end_ms": 1766
+    },
+    {
+      "index": 6,
+      "word": "más",
+      "start_ms": 1778,
+      "end_ms": 2035
+    },
+    {
+      "index": 7,
+      "word": "cara",
+      "start_ms": 2048,
+      "end_ms": 2293
+    },
+    {
+      "index": 8,
+      "word": "de",
+      "start_ms": 2305,
+      "end_ms": 2440
+    },
+    {
+      "index": 9,
+      "word": "tu",
+      "start_ms": 2452,
+      "end_ms": 2562
+    },
+    {
+      "index": 10,
+      "word": "cerebro",
+      "start_ms": 2574,
+      "end_ms": 3089
+    },
+    {
+      "index": 11,
+      "word": "Piénsalo",
+      "start_ms": 3178,
+      "end_ms": 3754
+    },
+    {
+      "index": 12,
+      "word": "aparece",
+      "start_ms": 3847,
+      "end_ms": 4350
+    },
+    {
+      "index": 13,
+      "word": "una",
+      "start_ms": 4362,
+      "end_ms": 4558
+    },
+    {
+      "index": 14,
+      "word": "reunión",
+      "start_ms": 4570,
+      "end_ms": 4975
+    },
+    {
+      "index": 15,
+      "word": "difícil",
+      "start_ms": 4987,
+      "end_ms": 5502
+    },
+    {
+      "index": 16,
+      "word": "o",
+      "start_ms": 5514,
+      "end_ms": 5564
+    },
+    {
+      "index": 17,
+      "word": "un",
+      "start_ms": 5563,
+      "end_ms": 5710
+    },
+    {
+      "index": 18,
+      "word": "nudo",
+      "start_ms": 5722,
+      "end_ms": 5943
+    },
+    {
+      "index": 19,
+      "word": "en",
+      "start_ms": 5955,
+      "end_ms": 6029
+    },
+    {
+      "index": 20,
+      "word": "el",
+      "start_ms": 6041,
+      "end_ms": 6164
+    },
+    {
+      "index": 21,
+      "word": "pecho",
+      "start_ms": 6176,
+      "end_ms": 6568
+    },
+    {
+      "index": 22,
+      "word": "cancelas",
+      "start_ms": 6652,
+      "end_ms": 7191
+    },
+    {
+      "index": 23,
+      "word": "el",
+      "start_ms": 7203,
+      "end_ms": 7326
+    },
+    {
+      "index": 24,
+      "word": "plan",
+      "start_ms": 7338,
+      "end_ms": 7571
+    },
+    {
+      "index": 25,
+      "word": "o",
+      "start_ms": 7583,
+      "end_ms": 7633
+    },
+    {
+      "index": 26,
+      "word": "sacas",
+      "start_ms": 7644,
+      "end_ms": 8073
+    },
+    {
+      "index": 27,
+      "word": "el",
+      "start_ms": 8085,
+      "end_ms": 8183
+    },
+    {
+      "index": 28,
+      "word": "teléfono",
+      "start_ms": 8196,
+      "end_ms": 8735
+    },
+    {
+      "index": 29,
+      "word": "y",
+      "start_ms": 8821,
+      "end_ms": 8931
+    },
+    {
+      "index": 30,
+      "word": "en",
+      "start_ms": 8943,
+      "end_ms": 9041
+    },
+    {
+      "index": 31,
+      "word": "minutos",
+      "start_ms": 9054,
+      "end_ms": 9544
+    },
+    {
+      "index": 32,
+      "word": "la",
+      "start_ms": 9556,
+      "end_ms": 9654
+    },
+    {
+      "index": 33,
+      "word": "tensión",
+      "start_ms": 9666,
+      "end_ms": 10108
+    },
+    {
+      "index": 34,
+      "word": "baja",
+      "start_ms": 10120,
+      "end_ms": 10500
+    },
+    {
+      "index": 35,
+      "word": "Sientes",
+      "start_ms": 10589,
+      "end_ms": 11129
+    },
+    {
+      "index": 36,
+      "word": "que",
+      "start_ms": 11141,
+      "end_ms": 11239
+    },
+    {
+      "index": 37,
+      "word": "ganaste",
+      "start_ms": 11251,
+      "end_ms": 11778
+    },
+    {
+      "index": 38,
+      "word": "Pero",
+      "start_ms": 11868,
+      "end_ms": 12064
+    },
+    {
+      "index": 39,
+      "word": "en",
+      "start_ms": 12076,
+      "end_ms": 12149
+    },
+    {
+      "index": 40,
+      "word": "realidad",
+      "start_ms": 12162,
+      "end_ms": 12591
+    },
+    {
+      "index": 41,
+      "word": "acabas",
+      "start_ms": 12603,
+      "end_ms": 13007
+    },
+    {
+      "index": 42,
+      "word": "de",
+      "start_ms": 13020,
+      "end_ms": 13081
+    },
+    {
+      "index": 43,
+      "word": "activar",
+      "start_ms": 13093,
+      "end_ms": 13485
+    },
+    {
+      "index": 44,
+      "word": "el",
+      "start_ms": 13498,
+      "end_ms": 13583
+    },
+    {
+      "index": 45,
+      "word": "refuerzo",
+      "start_ms": 13596,
+      "end_ms": 14061
+    },
+    {
+      "index": 46,
+      "word": "negativo",
+      "start_ms": 14074,
+      "end_ms": 14662
+    },
+    {
+      "index": 47,
+      "word": "Tu",
+      "start_ms": 14751,
+      "end_ms": 14874
+    },
+    {
+      "index": 48,
+      "word": "cerebro",
+      "start_ms": 14886,
+      "end_ms": 15278
+    },
+    {
+      "index": 49,
+      "word": "no",
+      "start_ms": 15291,
+      "end_ms": 15462
+    },
+    {
+      "index": 50,
+      "word": "aprende",
+      "start_ms": 15474,
+      "end_ms": 15867
+    },
+    {
+      "index": 51,
+      "word": "que",
+      "start_ms": 15879,
+      "end_ms": 16001
+    },
+    {
+      "index": 52,
+      "word": "la",
+      "start_ms": 16014,
+      "end_ms": 16087
+    },
+    {
+      "index": 53,
+      "word": "situación",
+      "start_ms": 16099,
+      "end_ms": 16602
+    },
+    {
+      "index": 54,
+      "word": "era",
+      "start_ms": 16614,
+      "end_ms": 16773
+    },
+    {
+      "index": 55,
+      "word": "segura",
+      "start_ms": 16786,
+      "end_ms": 17215
+    },
+    {
+      "index": 56,
+      "word": "aprende",
+      "start_ms": 17325,
+      "end_ms": 17742
+    },
+    {
+      "index": 57,
+      "word": "que",
+      "start_ms": 17754,
+      "end_ms": 17852
+    },
+    {
+      "index": 58,
+      "word": "sobreviviste",
+      "start_ms": 17864,
+      "end_ms": 18538
+    },
+    {
+      "index": 59,
+      "word": "únicamente",
+      "start_ms": 18550,
+      "end_ms": 19200
+    },
+    {
+      "index": 60,
+      "word": "gracias",
+      "start_ms": 19212,
+      "end_ms": 19702
+    },
+    {
+      "index": 61,
+      "word": "a",
+      "start_ms": 19715,
+      "end_ms": 19788
+    },
+    {
+      "index": 62,
+      "word": "que",
+      "start_ms": 19800,
+      "end_ms": 19935
+    },
+    {
+      "index": 63,
+      "word": "escapaste",
+      "start_ms": 19948,
+      "end_ms": 20634
+    },
+    {
+      "index": 64,
+      "word": "Por",
+      "start_ms": 20723,
+      "end_ms": 20883
+    },
+    {
+      "index": 65,
+      "word": "eso",
+      "start_ms": 20895,
+      "end_ms": 21091
+    },
+    {
+      "index": 66,
+      "word": "la",
+      "start_ms": 21103,
+      "end_ms": 21201
+    },
+    {
+      "index": 67,
+      "word": "próxima",
+      "start_ms": 21214,
+      "end_ms": 21618
+    },
+    {
+      "index": 68,
+      "word": "vez",
+      "start_ms": 21630,
+      "end_ms": 21875
+    },
+    {
+      "index": 69,
+      "word": "la",
+      "start_ms": 21888,
+      "end_ms": 21973
+    },
+    {
+      "index": 70,
+      "word": "alarma",
+      "start_ms": 21986,
+      "end_ms": 22329
+    },
+    {
+      "index": 71,
+      "word": "sonará",
+      "start_ms": 22341,
+      "end_ms": 22794
+    },
+    {
+      "index": 72,
+      "word": "antes",
+      "start_ms": 22807,
+      "end_ms": 23187
+    },
+    {
+      "index": 73,
+      "word": "y",
+      "start_ms": 23199,
+      "end_ms": 23272
+    },
+    {
+      "index": 74,
+      "word": "con",
+      "start_ms": 23285,
+      "end_ms": 23468
+    },
+    {
+      "index": 75,
+      "word": "el",
+      "start_ms": 23481,
+      "end_ms": 23603
+    },
+    {
+      "index": 76,
+      "word": "doble",
+      "start_ms": 23616,
+      "end_ms": 23885
+    },
+    {
+      "index": 77,
+      "word": "de",
+      "start_ms": 23897,
+      "end_ms": 23983
+    },
+    {
+      "index": 78,
+      "word": "volumen",
+      "start_ms": 23995,
+      "end_ms": 24486
+    },
+    {
+      "index": 79,
+      "word": "Primero",
+      "start_ms": 24575,
+      "end_ms": 24931
+    },
+    {
+      "index": 80,
+      "word": "evitas",
+      "start_ms": 24943,
+      "end_ms": 25335
+    },
+    {
+      "index": 81,
+      "word": "un",
+      "start_ms": 25347,
+      "end_ms": 25458
+    },
+    {
+      "index": 82,
+      "word": "grupo",
+      "start_ms": 25470,
+      "end_ms": 25764
+    },
+    {
+      "index": 83,
+      "word": "grande",
+      "start_ms": 25776,
+      "end_ms": 26156
+    },
+    {
+      "index": 84,
+      "word": "luego",
+      "start_ms": 26251,
+      "end_ms": 26484
+    },
+    {
+      "index": 85,
+      "word": "una",
+      "start_ms": 26496,
+      "end_ms": 26704
+    },
+    {
+      "index": 86,
+      "word": "llamada",
+      "start_ms": 26717,
+      "end_ms": 27097
+    },
+    {
+      "index": 87,
+      "word": "simple",
+      "start_ms": 27109,
+      "end_ms": 27550
+    },
+    {
+      "index": 88,
+      "word": "hasta",
+      "start_ms": 27637,
+      "end_ms": 27894
+    },
+    {
+      "index": 89,
+      "word": "que",
+      "start_ms": 27906,
+      "end_ms": 28017
+    },
+    {
+      "index": 90,
+      "word": "buscando",
+      "start_ms": 28029,
+      "end_ms": 28482
+    },
+    {
+      "index": 91,
+      "word": "tranquilidad",
+      "start_ms": 28495,
+      "end_ms": 29107
+    },
+    {
+      "index": 92,
+      "word": "a",
+      "start_ms": 29120,
+      "end_ms": 29170
+    },
+    {
+      "index": 93,
+      "word": "toda",
+      "start_ms": 29181,
+      "end_ms": 29475
+    },
+    {
+      "index": 94,
+      "word": "costa",
+      "start_ms": 29487,
+      "end_ms": 29830
+    },
+    {
+      "index": 95,
+      "word": "terminas",
+      "start_ms": 29843,
+      "end_ms": 30321
+    },
+    {
+      "index": 96,
+      "word": "viviendo",
+      "start_ms": 30333,
+      "end_ms": 30762
+    },
+    {
+      "index": 97,
+      "word": "dentro",
+      "start_ms": 30774,
+      "end_ms": 31105
+    },
+    {
+      "index": 98,
+      "word": "de",
+      "start_ms": 31117,
+      "end_ms": 31227
+    },
+    {
+      "index": 99,
+      "word": "una",
+      "start_ms": 31240,
+      "end_ms": 31460
+    },
+    {
+      "index": 100,
+      "word": "jaula",
+      "start_ms": 31473,
+      "end_ms": 31816
+    },
+    {
+      "index": 101,
+      "word": "invisible",
+      "start_ms": 31828,
+      "end_ms": 32441
+    },
+    {
+      "index": 102,
+      "word": "En",
+      "start_ms": 32530,
+      "end_ms": 32702
+    },
+    {
+      "index": 103,
+      "word": "el",
+      "start_ms": 32714,
+      "end_ms": 32812
+    },
+    {
+      "index": 104,
+      "word": "video",
+      "start_ms": 32824,
+      "end_ms": 33131
+    },
+    {
+      "index": 105,
+      "word": "relacionado",
+      "start_ms": 33143,
+      "end_ms": 33793
+    },
+    {
+      "index": 106,
+      "word": "te",
+      "start_ms": 33805,
+      "end_ms": 33915
+    },
+    {
+      "index": 107,
+      "word": "explico",
+      "start_ms": 33927,
+      "end_ms": 34393
+    },
+    {
+      "index": 108,
+      "word": "cómo",
+      "start_ms": 34405,
+      "end_ms": 34650
+    },
+    {
+      "index": 109,
+      "word": "romper",
+      "start_ms": 34663,
+      "end_ms": 35043
+    },
+    {
+      "index": 110,
+      "word": "este",
+      "start_ms": 35055,
+      "end_ms": 35275
+    },
+    {
+      "index": 111,
+      "word": "bucle",
+      "start_ms": 35288,
+      "end_ms": 35619
+    },
+    {
+      "index": 112,
+      "word": "paso",
+      "start_ms": 35631,
+      "end_ms": 35937
+    },
+    {
+      "index": 113,
+      "word": "a",
+      "start_ms": 35949,
+      "end_ms": 35999
+    },
+    {
+      "index": 114,
+      "word": "paso",
+      "start_ms": 35998,
+      "end_ms": 36403
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "El alivio inmediato es",
+      "start_ms": 99,
+      "end_ms": 1275,
+      "words": [
+        {
+          "index": 0,
+          "word": "El",
+          "start_ms": 99,
+          "end_ms": 295
+        },
+        {
+          "index": 1,
+          "word": "alivio",
+          "start_ms": 307,
+          "end_ms": 601
+        },
+        {
+          "index": 2,
+          "word": "inmediato",
+          "start_ms": 614,
+          "end_ms": 1128
+        },
+        {
+          "index": 3,
+          "word": "es",
+          "start_ms": 1141,
+          "end_ms": 1275
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "la trampa más cara",
+      "start_ms": 1288,
+      "end_ms": 2293,
+      "words": [
+        {
+          "index": 4,
+          "word": "la",
+          "start_ms": 1288,
+          "end_ms": 1386
+        },
+        {
+          "index": 5,
+          "word": "trampa",
+          "start_ms": 1398,
+          "end_ms": 1766
+        },
+        {
+          "index": 6,
+          "word": "más",
+          "start_ms": 1778,
+          "end_ms": 2035
+        },
+        {
+          "index": 7,
+          "word": "cara",
+          "start_ms": 2048,
+          "end_ms": 2293
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "de tu cerebro Piénsalo",
+      "start_ms": 2305,
+      "end_ms": 3754,
+      "words": [
+        {
+          "index": 8,
+          "word": "de",
+          "start_ms": 2305,
+          "end_ms": 2440
+        },
+        {
+          "index": 9,
+          "word": "tu",
+          "start_ms": 2452,
+          "end_ms": 2562
+        },
+        {
+          "index": 10,
+          "word": "cerebro",
+          "start_ms": 2574,
+          "end_ms": 3089
+        },
+        {
+          "index": 11,
+          "word": "Piénsalo",
+          "start_ms": 3178,
+          "end_ms": 3754
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "aparece una reunión difícil",
+      "start_ms": 3847,
+      "end_ms": 5502,
+      "words": [
+        {
+          "index": 12,
+          "word": "aparece",
+          "start_ms": 3847,
+          "end_ms": 4350
+        },
+        {
+          "index": 13,
+          "word": "una",
+          "start_ms": 4362,
+          "end_ms": 4558
+        },
+        {
+          "index": 14,
+          "word": "reunión",
+          "start_ms": 4570,
+          "end_ms": 4975
+        },
+        {
+          "index": 15,
+          "word": "difícil",
+          "start_ms": 4987,
+          "end_ms": 5502
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "o un nudo en",
+      "start_ms": 5514,
+      "end_ms": 6029,
+      "words": [
+        {
+          "index": 16,
+          "word": "o",
+          "start_ms": 5514,
+          "end_ms": 5564
+        },
+        {
+          "index": 17,
+          "word": "un",
+          "start_ms": 5563,
+          "end_ms": 5710
+        },
+        {
+          "index": 18,
+          "word": "nudo",
+          "start_ms": 5722,
+          "end_ms": 5943
+        },
+        {
+          "index": 19,
+          "word": "en",
+          "start_ms": 5955,
+          "end_ms": 6029
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "el pecho cancelas el",
+      "start_ms": 6041,
+      "end_ms": 7326,
+      "words": [
+        {
+          "index": 20,
+          "word": "el",
+          "start_ms": 6041,
+          "end_ms": 6164
+        },
+        {
+          "index": 21,
+          "word": "pecho",
+          "start_ms": 6176,
+          "end_ms": 6568
+        },
+        {
+          "index": 22,
+          "word": "cancelas",
+          "start_ms": 6652,
+          "end_ms": 7191
+        },
+        {
+          "index": 23,
+          "word": "el",
+          "start_ms": 7203,
+          "end_ms": 7326
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "plan o sacas el",
+      "start_ms": 7338,
+      "end_ms": 8183,
+      "words": [
+        {
+          "index": 24,
+          "word": "plan",
+          "start_ms": 7338,
+          "end_ms": 7571
+        },
+        {
+          "index": 25,
+          "word": "o",
+          "start_ms": 7583,
+          "end_ms": 7633
+        },
+        {
+          "index": 26,
+          "word": "sacas",
+          "start_ms": 7644,
+          "end_ms": 8073
+        },
+        {
+          "index": 27,
+          "word": "el",
+          "start_ms": 8085,
+          "end_ms": 8183
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "teléfono y en minutos",
+      "start_ms": 8196,
+      "end_ms": 9544,
+      "words": [
+        {
+          "index": 28,
+          "word": "teléfono",
+          "start_ms": 8196,
+          "end_ms": 8735
+        },
+        {
+          "index": 29,
+          "word": "y",
+          "start_ms": 8821,
+          "end_ms": 8931
+        },
+        {
+          "index": 30,
+          "word": "en",
+          "start_ms": 8943,
+          "end_ms": 9041
+        },
+        {
+          "index": 31,
+          "word": "minutos",
+          "start_ms": 9054,
+          "end_ms": 9544
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "la tensión baja Sientes",
+      "start_ms": 9556,
+      "end_ms": 11129,
+      "words": [
+        {
+          "index": 32,
+          "word": "la",
+          "start_ms": 9556,
+          "end_ms": 9654
+        },
+        {
+          "index": 33,
+          "word": "tensión",
+          "start_ms": 9666,
+          "end_ms": 10108
+        },
+        {
+          "index": 34,
+          "word": "baja",
+          "start_ms": 10120,
+          "end_ms": 10500
+        },
+        {
+          "index": 35,
+          "word": "Sientes",
+          "start_ms": 10589,
+          "end_ms": 11129
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "que ganaste Pero en",
+      "start_ms": 11141,
+      "end_ms": 12149,
+      "words": [
+        {
+          "index": 36,
+          "word": "que",
+          "start_ms": 11141,
+          "end_ms": 11239
+        },
+        {
+          "index": 37,
+          "word": "ganaste",
+          "start_ms": 11251,
+          "end_ms": 11778
+        },
+        {
+          "index": 38,
+          "word": "Pero",
+          "start_ms": 11868,
+          "end_ms": 12064
+        },
+        {
+          "index": 39,
+          "word": "en",
+          "start_ms": 12076,
+          "end_ms": 12149
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "realidad acabas de activar",
+      "start_ms": 12162,
+      "end_ms": 13485,
+      "words": [
+        {
+          "index": 40,
+          "word": "realidad",
+          "start_ms": 12162,
+          "end_ms": 12591
+        },
+        {
+          "index": 41,
+          "word": "acabas",
+          "start_ms": 12603,
+          "end_ms": 13007
+        },
+        {
+          "index": 42,
+          "word": "de",
+          "start_ms": 13020,
+          "end_ms": 13081
+        },
+        {
+          "index": 43,
+          "word": "activar",
+          "start_ms": 13093,
+          "end_ms": 13485
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "el refuerzo negativo Tu",
+      "start_ms": 13498,
+      "end_ms": 14874,
+      "words": [
+        {
+          "index": 44,
+          "word": "el",
+          "start_ms": 13498,
+          "end_ms": 13583
+        },
+        {
+          "index": 45,
+          "word": "refuerzo",
+          "start_ms": 13596,
+          "end_ms": 14061
+        },
+        {
+          "index": 46,
+          "word": "negativo",
+          "start_ms": 14074,
+          "end_ms": 14662
+        },
+        {
+          "index": 47,
+          "word": "Tu",
+          "start_ms": 14751,
+          "end_ms": 14874
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "cerebro no aprende que",
+      "start_ms": 14886,
+      "end_ms": 16001,
+      "words": [
+        {
+          "index": 48,
+          "word": "cerebro",
+          "start_ms": 14886,
+          "end_ms": 15278
+        },
+        {
+          "index": 49,
+          "word": "no",
+          "start_ms": 15291,
+          "end_ms": 15462
+        },
+        {
+          "index": 50,
+          "word": "aprende",
+          "start_ms": 15474,
+          "end_ms": 15867
+        },
+        {
+          "index": 51,
+          "word": "que",
+          "start_ms": 15879,
+          "end_ms": 16001
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "la situación era segura",
+      "start_ms": 16014,
+      "end_ms": 17215,
+      "words": [
+        {
+          "index": 52,
+          "word": "la",
+          "start_ms": 16014,
+          "end_ms": 16087
+        },
+        {
+          "index": 53,
+          "word": "situación",
+          "start_ms": 16099,
+          "end_ms": 16602
+        },
+        {
+          "index": 54,
+          "word": "era",
+          "start_ms": 16614,
+          "end_ms": 16773
+        },
+        {
+          "index": 55,
+          "word": "segura",
+          "start_ms": 16786,
+          "end_ms": 17215
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "aprende que sobreviviste únicamente",
+      "start_ms": 17325,
+      "end_ms": 19200,
+      "words": [
+        {
+          "index": 56,
+          "word": "aprende",
+          "start_ms": 17325,
+          "end_ms": 17742
+        },
+        {
+          "index": 57,
+          "word": "que",
+          "start_ms": 17754,
+          "end_ms": 17852
+        },
+        {
+          "index": 58,
+          "word": "sobreviviste",
+          "start_ms": 17864,
+          "end_ms": 18538
+        },
+        {
+          "index": 59,
+          "word": "únicamente",
+          "start_ms": 18550,
+          "end_ms": 19200
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "gracias a que escapaste",
+      "start_ms": 19212,
+      "end_ms": 20634,
+      "words": [
+        {
+          "index": 60,
+          "word": "gracias",
+          "start_ms": 19212,
+          "end_ms": 19702
+        },
+        {
+          "index": 61,
+          "word": "a",
+          "start_ms": 19715,
+          "end_ms": 19788
+        },
+        {
+          "index": 62,
+          "word": "que",
+          "start_ms": 19800,
+          "end_ms": 19935
+        },
+        {
+          "index": 63,
+          "word": "escapaste",
+          "start_ms": 19948,
+          "end_ms": 20634
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "Por eso la próxima",
+      "start_ms": 20723,
+      "end_ms": 21618,
+      "words": [
+        {
+          "index": 64,
+          "word": "Por",
+          "start_ms": 20723,
+          "end_ms": 20883
+        },
+        {
+          "index": 65,
+          "word": "eso",
+          "start_ms": 20895,
+          "end_ms": 21091
+        },
+        {
+          "index": 66,
+          "word": "la",
+          "start_ms": 21103,
+          "end_ms": 21201
+        },
+        {
+          "index": 67,
+          "word": "próxima",
+          "start_ms": 21214,
+          "end_ms": 21618
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "vez la alarma sonará",
+      "start_ms": 21630,
+      "end_ms": 22794,
+      "words": [
+        {
+          "index": 68,
+          "word": "vez",
+          "start_ms": 21630,
+          "end_ms": 21875
+        },
+        {
+          "index": 69,
+          "word": "la",
+          "start_ms": 21888,
+          "end_ms": 21973
+        },
+        {
+          "index": 70,
+          "word": "alarma",
+          "start_ms": 21986,
+          "end_ms": 22329
+        },
+        {
+          "index": 71,
+          "word": "sonará",
+          "start_ms": 22341,
+          "end_ms": 22794
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "antes y con el",
+      "start_ms": 22807,
+      "end_ms": 23603,
+      "words": [
+        {
+          "index": 72,
+          "word": "antes",
+          "start_ms": 22807,
+          "end_ms": 23187
+        },
+        {
+          "index": 73,
+          "word": "y",
+          "start_ms": 23199,
+          "end_ms": 23272
+        },
+        {
+          "index": 74,
+          "word": "con",
+          "start_ms": 23285,
+          "end_ms": 23468
+        },
+        {
+          "index": 75,
+          "word": "el",
+          "start_ms": 23481,
+          "end_ms": 23603
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "doble de volumen Primero",
+      "start_ms": 23616,
+      "end_ms": 24931,
+      "words": [
+        {
+          "index": 76,
+          "word": "doble",
+          "start_ms": 23616,
+          "end_ms": 23885
+        },
+        {
+          "index": 77,
+          "word": "de",
+          "start_ms": 23897,
+          "end_ms": 23983
+        },
+        {
+          "index": 78,
+          "word": "volumen",
+          "start_ms": 23995,
+          "end_ms": 24486
+        },
+        {
+          "index": 79,
+          "word": "Primero",
+          "start_ms": 24575,
+          "end_ms": 24931
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "evitas un grupo grande",
+      "start_ms": 24943,
+      "end_ms": 26156,
+      "words": [
+        {
+          "index": 80,
+          "word": "evitas",
+          "start_ms": 24943,
+          "end_ms": 25335
+        },
+        {
+          "index": 81,
+          "word": "un",
+          "start_ms": 25347,
+          "end_ms": 25458
+        },
+        {
+          "index": 82,
+          "word": "grupo",
+          "start_ms": 25470,
+          "end_ms": 25764
+        },
+        {
+          "index": 83,
+          "word": "grande",
+          "start_ms": 25776,
+          "end_ms": 26156
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "luego una llamada simple",
+      "start_ms": 26251,
+      "end_ms": 27550,
+      "words": [
+        {
+          "index": 84,
+          "word": "luego",
+          "start_ms": 26251,
+          "end_ms": 26484
+        },
+        {
+          "index": 85,
+          "word": "una",
+          "start_ms": 26496,
+          "end_ms": 26704
+        },
+        {
+          "index": 86,
+          "word": "llamada",
+          "start_ms": 26717,
+          "end_ms": 27097
+        },
+        {
+          "index": 87,
+          "word": "simple",
+          "start_ms": 27109,
+          "end_ms": 27550
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "hasta que buscando tranquilidad",
+      "start_ms": 27637,
+      "end_ms": 29107,
+      "words": [
+        {
+          "index": 88,
+          "word": "hasta",
+          "start_ms": 27637,
+          "end_ms": 27894
+        },
+        {
+          "index": 89,
+          "word": "que",
+          "start_ms": 27906,
+          "end_ms": 28017
+        },
+        {
+          "index": 90,
+          "word": "buscando",
+          "start_ms": 28029,
+          "end_ms": 28482
+        },
+        {
+          "index": 91,
+          "word": "tranquilidad",
+          "start_ms": 28495,
+          "end_ms": 29107
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "a toda costa terminas",
+      "start_ms": 29120,
+      "end_ms": 30321,
+      "words": [
+        {
+          "index": 92,
+          "word": "a",
+          "start_ms": 29120,
+          "end_ms": 29170
+        },
+        {
+          "index": 93,
+          "word": "toda",
+          "start_ms": 29181,
+          "end_ms": 29475
+        },
+        {
+          "index": 94,
+          "word": "costa",
+          "start_ms": 29487,
+          "end_ms": 29830
+        },
+        {
+          "index": 95,
+          "word": "terminas",
+          "start_ms": 29843,
+          "end_ms": 30321
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "viviendo dentro de una",
+      "start_ms": 30333,
+      "end_ms": 31460,
+      "words": [
+        {
+          "index": 96,
+          "word": "viviendo",
+          "start_ms": 30333,
+          "end_ms": 30762
+        },
+        {
+          "index": 97,
+          "word": "dentro",
+          "start_ms": 30774,
+          "end_ms": 31105
+        },
+        {
+          "index": 98,
+          "word": "de",
+          "start_ms": 31117,
+          "end_ms": 31227
+        },
+        {
+          "index": 99,
+          "word": "una",
+          "start_ms": 31240,
+          "end_ms": 31460
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "jaula invisible En el",
+      "start_ms": 31473,
+      "end_ms": 32812,
+      "words": [
+        {
+          "index": 100,
+          "word": "jaula",
+          "start_ms": 31473,
+          "end_ms": 31816
+        },
+        {
+          "index": 101,
+          "word": "invisible",
+          "start_ms": 31828,
+          "end_ms": 32441
+        },
+        {
+          "index": 102,
+          "word": "En",
+          "start_ms": 32530,
+          "end_ms": 32702
+        },
+        {
+          "index": 103,
+          "word": "el",
+          "start_ms": 32714,
+          "end_ms": 32812
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "video relacionado te explico",
+      "start_ms": 32824,
+      "end_ms": 34393,
+      "words": [
+        {
+          "index": 104,
+          "word": "video",
+          "start_ms": 32824,
+          "end_ms": 33131
+        },
+        {
+          "index": 105,
+          "word": "relacionado",
+          "start_ms": 33143,
+          "end_ms": 33793
+        },
+        {
+          "index": 106,
+          "word": "te",
+          "start_ms": 33805,
+          "end_ms": 33915
+        },
+        {
+          "index": 107,
+          "word": "explico",
+          "start_ms": 33927,
+          "end_ms": 34393
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "cómo romper este bucle",
+      "start_ms": 34405,
+      "end_ms": 35619,
+      "words": [
+        {
+          "index": 108,
+          "word": "cómo",
+          "start_ms": 34405,
+          "end_ms": 34650
+        },
+        {
+          "index": 109,
+          "word": "romper",
+          "start_ms": 34663,
+          "end_ms": 35043
+        },
+        {
+          "index": 110,
+          "word": "este",
+          "start_ms": 35055,
+          "end_ms": 35275
+        },
+        {
+          "index": 111,
+          "word": "bucle",
+          "start_ms": 35288,
+          "end_ms": 35619
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "paso a paso",
+      "start_ms": 35631,
+      "end_ms": 36403,
+      "words": [
+        {
+          "index": 112,
+          "word": "paso",
+          "start_ms": 35631,
+          "end_ms": 35937
+        },
+        {
+          "index": 113,
+          "word": "a",
+          "start_ms": 35949,
+          "end_ms": 35999
+        },
+        {
+          "index": 114,
+          "word": "paso",
+          "start_ms": 35998,
+          "end_ms": 36403
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1715 @@
+{
+  "engine": "edge",
+  "preset": "psico-es-grave",
+  "voice": "es-MX-JorgeNeural",
+  "rate": "+2%",
+  "pitch": "-2Hz",
+  "trim_pauses": true,
+  "duration_sec": 37.738,
+  "word_count": 121,
+  "cue_count": 31,
+  "words": [
+    {
+      "index": 0,
+      "word": "La",
+      "start_ms": 99,
+      "end_ms": 246
+    },
+    {
+      "index": 1,
+      "word": "descarga",
+      "start_ms": 258,
+      "end_ms": 761
+    },
+    {
+      "index": 2,
+      "word": "química",
+      "start_ms": 773,
+      "end_ms": 1202
+    },
+    {
+      "index": 3,
+      "word": "de",
+      "start_ms": 1214,
+      "end_ms": 1337
+    },
+    {
+      "index": 4,
+      "word": "la",
+      "start_ms": 1349,
+      "end_ms": 1423
+    },
+    {
+      "index": 5,
+      "word": "ansiedad",
+      "start_ms": 1435,
+      "end_ms": 1900
+    },
+    {
+      "index": 6,
+      "word": "dura",
+      "start_ms": 1913,
+      "end_ms": 2146
+    },
+    {
+      "index": 7,
+      "word": "apenas",
+      "start_ms": 2158,
+      "end_ms": 2562
+    },
+    {
+      "index": 8,
+      "word": "noventa",
+      "start_ms": 2574,
+      "end_ms": 2967
+    },
+    {
+      "index": 9,
+      "word": "segundos",
+      "start_ms": 2979,
+      "end_ms": 3481
+    },
+    {
+      "index": 10,
+      "word": "en",
+      "start_ms": 3494,
+      "end_ms": 3604
+    },
+    {
+      "index": 11,
+      "word": "tu",
+      "start_ms": 3616,
+      "end_ms": 3714
+    },
+    {
+      "index": 12,
+      "word": "sangre",
+      "start_ms": 3726,
+      "end_ms": 4180
+    },
+    {
+      "index": 13,
+      "word": "Entonces",
+      "start_ms": 4268,
+      "end_ms": 4942
+    },
+    {
+      "index": 14,
+      "word": "por",
+      "start_ms": 5029,
+      "end_ms": 5189
+    },
+    {
+      "index": 15,
+      "word": "qué",
+      "start_ms": 5201,
+      "end_ms": 5336
+    },
+    {
+      "index": 16,
+      "word": "a",
+      "start_ms": 5348,
+      "end_ms": 5398
+    },
+    {
+      "index": 17,
+      "word": "veces",
+      "start_ms": 5409,
+      "end_ms": 5765
+    },
+    {
+      "index": 18,
+      "word": "te",
+      "start_ms": 5777,
+      "end_ms": 5850
+    },
+    {
+      "index": 19,
+      "word": "agota",
+      "start_ms": 5863,
+      "end_ms": 6181
+    },
+    {
+      "index": 20,
+      "word": "durante",
+      "start_ms": 6194,
+      "end_ms": 6586
+    },
+    {
+      "index": 21,
+      "word": "horas",
+      "start_ms": 6598,
+      "end_ms": 6892
+    },
+    {
+      "index": 22,
+      "word": "enteras",
+      "start_ms": 6904,
+      "end_ms": 7517
+    },
+    {
+      "index": 23,
+      "word": "Según",
+      "start_ms": 7607,
+      "end_ms": 8011
+    },
+    {
+      "index": 24,
+      "word": "el",
+      "start_ms": 8023,
+      "end_ms": 8121
+    },
+    {
+      "index": 25,
+      "word": "Principio",
+      "start_ms": 8134,
+      "end_ms": 8636
+    },
+    {
+      "index": 26,
+      "word": "del",
+      "start_ms": 8648,
+      "end_ms": 8783
+    },
+    {
+      "index": 27,
+      "word": "Detector",
+      "start_ms": 8795,
+      "end_ms": 9261
+    },
+    {
+      "index": 28,
+      "word": "de",
+      "start_ms": 9273,
+      "end_ms": 9384
+    },
+    {
+      "index": 29,
+      "word": "Humo",
+      "start_ms": 9396,
+      "end_ms": 9629
+    },
+    {
+      "index": 30,
+      "word": "de",
+      "start_ms": 9641,
+      "end_ms": 9739
+    },
+    {
+      "index": 31,
+      "word": "Randolph",
+      "start_ms": 9751,
+      "end_ms": 10205
+    },
+    {
+      "index": 32,
+      "word": "Nesse",
+      "start_ms": 10217,
+      "end_ms": 10585
+    },
+    {
+      "index": 33,
+      "word": "tu",
+      "start_ms": 10680,
+      "end_ms": 10779
+    },
+    {
+      "index": 34,
+      "word": "amígdala",
+      "start_ms": 10791,
+      "end_ms": 11293
+    },
+    {
+      "index": 35,
+      "word": "prefiere",
+      "start_ms": 11306,
+      "end_ms": 11710
+    },
+    {
+      "index": 36,
+      "word": "disparar",
+      "start_ms": 11722,
+      "end_ms": 12212
+    },
+    {
+      "index": 37,
+      "word": "mil",
+      "start_ms": 12225,
+      "end_ms": 12433
+    },
+    {
+      "index": 38,
+      "word": "falsas",
+      "start_ms": 12445,
+      "end_ms": 12874
+    },
+    {
+      "index": 39,
+      "word": "alarmas",
+      "start_ms": 12886,
+      "end_ms": 13389
+    },
+    {
+      "index": 40,
+      "word": "antes",
+      "start_ms": 13401,
+      "end_ms": 13756
+    },
+    {
+      "index": 41,
+      "word": "que",
+      "start_ms": 13769,
+      "end_ms": 13891
+    },
+    {
+      "index": 42,
+      "word": "ignorar",
+      "start_ms": 13904,
+      "end_ms": 14357
+    },
+    {
+      "index": 43,
+      "word": "un",
+      "start_ms": 14369,
+      "end_ms": 14492
+    },
+    {
+      "index": 44,
+      "word": "solo",
+      "start_ms": 14504,
+      "end_ms": 14810
+    },
+    {
+      "index": 45,
+      "word": "peligro",
+      "start_ms": 14823,
+      "end_ms": 15276
+    },
+    {
+      "index": 46,
+      "word": "real",
+      "start_ms": 15288,
+      "end_ms": 15693
+    },
+    {
+      "index": 47,
+      "word": "Esa",
+      "start_ms": 15785,
+      "end_ms": 16066
+    },
+    {
+      "index": 48,
+      "word": "primera",
+      "start_ms": 16079,
+      "end_ms": 16446
+    },
+    {
+      "index": 49,
+      "word": "oleada",
+      "start_ms": 16459,
+      "end_ms": 16790
+    },
+    {
+      "index": 50,
+      "word": "de",
+      "start_ms": 16802,
+      "end_ms": 16912
+    },
+    {
+      "index": 51,
+      "word": "adrenalina",
+      "start_ms": 16924,
+      "end_ms": 17525
+    },
+    {
+      "index": 52,
+      "word": "sube",
+      "start_ms": 17537,
+      "end_ms": 17880
+    },
+    {
+      "index": 53,
+      "word": "y",
+      "start_ms": 17892,
+      "end_ms": 17990
+    },
+    {
+      "index": 54,
+      "word": "cae",
+      "start_ms": 18003,
+      "end_ms": 18285
+    },
+    {
+      "index": 55,
+      "word": "en",
+      "start_ms": 18297,
+      "end_ms": 18395
+    },
+    {
+      "index": 56,
+      "word": "minuto",
+      "start_ms": 18407,
+      "end_ms": 18836
+    },
+    {
+      "index": 57,
+      "word": "y",
+      "start_ms": 18848,
+      "end_ms": 18922
+    },
+    {
+      "index": 58,
+      "word": "medio",
+      "start_ms": 18934,
+      "end_ms": 19277
+    },
+    {
+      "index": 59,
+      "word": "si",
+      "start_ms": 19290,
+      "end_ms": 19461
+    },
+    {
+      "index": 60,
+      "word": "no",
+      "start_ms": 19473,
+      "end_ms": 19657
+    },
+    {
+      "index": 61,
+      "word": "la",
+      "start_ms": 19669,
+      "end_ms": 19780
+    },
+    {
+      "index": 62,
+      "word": "alimentas",
+      "start_ms": 19792,
+      "end_ms": 20490
+    },
+    {
+      "index": 63,
+      "word": "El",
+      "start_ms": 20580,
+      "end_ms": 20764
+    },
+    {
+      "index": 64,
+      "word": "verdadero",
+      "start_ms": 20776,
+      "end_ms": 21279
+    },
+    {
+      "index": 65,
+      "word": "problema",
+      "start_ms": 21291,
+      "end_ms": 21732
+    },
+    {
+      "index": 66,
+      "word": "es",
+      "start_ms": 21744,
+      "end_ms": 21879
+    },
+    {
+      "index": 67,
+      "word": "el",
+      "start_ms": 21891,
+      "end_ms": 21977
+    },
+    {
+      "index": 68,
+      "word": "segundo",
+      "start_ms": 21989,
+      "end_ms": 22369
+    },
+    {
+      "index": 69,
+      "word": "disparo",
+      "start_ms": 22382,
+      "end_ms": 22859
+    },
+    {
+      "index": 70,
+      "word": "cuando",
+      "start_ms": 22948,
+      "end_ms": 23168
+    },
+    {
+      "index": 71,
+      "word": "empiezas",
+      "start_ms": 23180,
+      "end_ms": 23658
+    },
+    {
+      "index": 72,
+      "word": "a",
+      "start_ms": 23671,
+      "end_ms": 23721
+    },
+    {
+      "index": 73,
+      "word": "pelear",
+      "start_ms": 23732,
+      "end_ms": 24100
+    },
+    {
+      "index": 74,
+      "word": "contra",
+      "start_ms": 24112,
+      "end_ms": 24406
+    },
+    {
+      "index": 75,
+      "word": "lo",
+      "start_ms": 24418,
+      "end_ms": 24516
+    },
+    {
+      "index": 76,
+      "word": "que",
+      "start_ms": 24528,
+      "end_ms": 24639
+    },
+    {
+      "index": 77,
+      "word": "sientes",
+      "start_ms": 24651,
+      "end_ms": 25104
+    },
+    {
+      "index": 78,
+      "word": "y",
+      "start_ms": 25117,
+      "end_ms": 25167
+    },
+    {
+      "index": 79,
+      "word": "preguntas",
+      "start_ms": 25178,
+      "end_ms": 25742
+    },
+    {
+      "index": 80,
+      "word": "y",
+      "start_ms": 25754,
+      "end_ms": 25815
+    },
+    {
+      "index": 81,
+      "word": "si",
+      "start_ms": 25828,
+      "end_ms": 25975
+    },
+    {
+      "index": 82,
+      "word": "no",
+      "start_ms": 25987,
+      "end_ms": 26134
+    },
+    {
+      "index": 83,
+      "word": "se",
+      "start_ms": 26146,
+      "end_ms": 26269
+    },
+    {
+      "index": 84,
+      "word": "me",
+      "start_ms": 26281,
+      "end_ms": 26391
+    },
+    {
+      "index": 85,
+      "word": "quita",
+      "start_ms": 26404,
+      "end_ms": 26783
+    },
+    {
+      "index": 86,
+      "word": "y",
+      "start_ms": 26872,
+      "end_ms": 26946
+    },
+    {
+      "index": 87,
+      "word": "si",
+      "start_ms": 26958,
+      "end_ms": 27105
+    },
+    {
+      "index": 88,
+      "word": "pierdo",
+      "start_ms": 27118,
+      "end_ms": 27461
+    },
+    {
+      "index": 89,
+      "word": "el",
+      "start_ms": 27473,
+      "end_ms": 27547
+    },
+    {
+      "index": 90,
+      "word": "control",
+      "start_ms": 27559,
+      "end_ms": 28037
+    },
+    {
+      "index": 91,
+      "word": "Ese",
+      "start_ms": 28126,
+      "end_ms": 28396
+    },
+    {
+      "index": 92,
+      "word": "diálogo",
+      "start_ms": 28408,
+      "end_ms": 28849
+    },
+    {
+      "index": 93,
+      "word": "vuelve",
+      "start_ms": 28862,
+      "end_ms": 29143
+    },
+    {
+      "index": 94,
+      "word": "a",
+      "start_ms": 29156,
+      "end_ms": 29206
+    },
+    {
+      "index": 95,
+      "word": "presionar",
+      "start_ms": 29205,
+      "end_ms": 29670
+    },
+    {
+      "index": 96,
+      "word": "el",
+      "start_ms": 29683,
+      "end_ms": 29768
+    },
+    {
+      "index": 97,
+      "word": "botón",
+      "start_ms": 29781,
+      "end_ms": 30087
+    },
+    {
+      "index": 98,
+      "word": "de",
+      "start_ms": 30099,
+      "end_ms": 30185
+    },
+    {
+      "index": 99,
+      "word": "pánico",
+      "start_ms": 30197,
+      "end_ms": 30626
+    },
+    {
+      "index": 100,
+      "word": "una",
+      "start_ms": 30639,
+      "end_ms": 30908
+    },
+    {
+      "index": 101,
+      "word": "y",
+      "start_ms": 30920,
+      "end_ms": 31043
+    },
+    {
+      "index": 102,
+      "word": "otra",
+      "start_ms": 31055,
+      "end_ms": 31276
+    },
+    {
+      "index": 103,
+      "word": "vez",
+      "start_ms": 31288,
+      "end_ms": 31680
+    },
+    {
+      "index": 104,
+      "word": "Si",
+      "start_ms": 31770,
+      "end_ms": 32015
+    },
+    {
+      "index": 105,
+      "word": "quieres",
+      "start_ms": 32027,
+      "end_ms": 32358
+    },
+    {
+      "index": 106,
+      "word": "conocer",
+      "start_ms": 32370,
+      "end_ms": 32799
+    },
+    {
+      "index": 107,
+      "word": "la",
+      "start_ms": 32811,
+      "end_ms": 32909
+    },
+    {
+      "index": 108,
+      "word": "regla",
+      "start_ms": 32922,
+      "end_ms": 33240
+    },
+    {
+      "index": 109,
+      "word": "de",
+      "start_ms": 33253,
+      "end_ms": 33363
+    },
+    {
+      "index": 110,
+      "word": "los",
+      "start_ms": 33375,
+      "end_ms": 33498
+    },
+    {
+      "index": 111,
+      "word": "cinco",
+      "start_ms": 33510,
+      "end_ms": 33792
+    },
+    {
+      "index": 112,
+      "word": "minutos",
+      "start_ms": 33804,
+      "end_ms": 34258
+    },
+    {
+      "index": 113,
+      "word": "que",
+      "start_ms": 34270,
+      "end_ms": 34368
+    },
+    {
+      "index": 114,
+      "word": "apaga",
+      "start_ms": 34380,
+      "end_ms": 34711
+    },
+    {
+      "index": 115,
+      "word": "este",
+      "start_ms": 34723,
+      "end_ms": 34932
+    },
+    {
+      "index": 116,
+      "word": "ciclo",
+      "start_ms": 34944,
+      "end_ms": 35348
+    },
+    {
+      "index": 117,
+      "word": "toca",
+      "start_ms": 35434,
+      "end_ms": 35679
+    },
+    {
+      "index": 118,
+      "word": "el",
+      "start_ms": 35691,
+      "end_ms": 35765
+    },
+    {
+      "index": 119,
+      "word": "video",
+      "start_ms": 35777,
+      "end_ms": 36108
+    },
+    {
+      "index": 120,
+      "word": "relacionado",
+      "start_ms": 36120,
+      "end_ms": 36868
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "La descarga química de",
+      "start_ms": 99,
+      "end_ms": 1337,
+      "words": [
+        {
+          "index": 0,
+          "word": "La",
+          "start_ms": 99,
+          "end_ms": 246
+        },
+        {
+          "index": 1,
+          "word": "descarga",
+          "start_ms": 258,
+          "end_ms": 761
+        },
+        {
+          "index": 2,
+          "word": "química",
+          "start_ms": 773,
+          "end_ms": 1202
+        },
+        {
+          "index": 3,
+          "word": "de",
+          "start_ms": 1214,
+          "end_ms": 1337
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "la ansiedad dura apenas",
+      "start_ms": 1349,
+      "end_ms": 2562,
+      "words": [
+        {
+          "index": 4,
+          "word": "la",
+          "start_ms": 1349,
+          "end_ms": 1423
+        },
+        {
+          "index": 5,
+          "word": "ansiedad",
+          "start_ms": 1435,
+          "end_ms": 1900
+        },
+        {
+          "index": 6,
+          "word": "dura",
+          "start_ms": 1913,
+          "end_ms": 2146
+        },
+        {
+          "index": 7,
+          "word": "apenas",
+          "start_ms": 2158,
+          "end_ms": 2562
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "noventa segundos en tu",
+      "start_ms": 2574,
+      "end_ms": 3714,
+      "words": [
+        {
+          "index": 8,
+          "word": "noventa",
+          "start_ms": 2574,
+          "end_ms": 2967
+        },
+        {
+          "index": 9,
+          "word": "segundos",
+          "start_ms": 2979,
+          "end_ms": 3481
+        },
+        {
+          "index": 10,
+          "word": "en",
+          "start_ms": 3494,
+          "end_ms": 3604
+        },
+        {
+          "index": 11,
+          "word": "tu",
+          "start_ms": 3616,
+          "end_ms": 3714
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "sangre Entonces por qué",
+      "start_ms": 3726,
+      "end_ms": 5336,
+      "words": [
+        {
+          "index": 12,
+          "word": "sangre",
+          "start_ms": 3726,
+          "end_ms": 4180
+        },
+        {
+          "index": 13,
+          "word": "Entonces",
+          "start_ms": 4268,
+          "end_ms": 4942
+        },
+        {
+          "index": 14,
+          "word": "por",
+          "start_ms": 5029,
+          "end_ms": 5189
+        },
+        {
+          "index": 15,
+          "word": "qué",
+          "start_ms": 5201,
+          "end_ms": 5336
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "a veces te agota",
+      "start_ms": 5348,
+      "end_ms": 6181,
+      "words": [
+        {
+          "index": 16,
+          "word": "a",
+          "start_ms": 5348,
+          "end_ms": 5398
+        },
+        {
+          "index": 17,
+          "word": "veces",
+          "start_ms": 5409,
+          "end_ms": 5765
+        },
+        {
+          "index": 18,
+          "word": "te",
+          "start_ms": 5777,
+          "end_ms": 5850
+        },
+        {
+          "index": 19,
+          "word": "agota",
+          "start_ms": 5863,
+          "end_ms": 6181
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "durante horas enteras Según",
+      "start_ms": 6194,
+      "end_ms": 8011,
+      "words": [
+        {
+          "index": 20,
+          "word": "durante",
+          "start_ms": 6194,
+          "end_ms": 6586
+        },
+        {
+          "index": 21,
+          "word": "horas",
+          "start_ms": 6598,
+          "end_ms": 6892
+        },
+        {
+          "index": 22,
+          "word": "enteras",
+          "start_ms": 6904,
+          "end_ms": 7517
+        },
+        {
+          "index": 23,
+          "word": "Según",
+          "start_ms": 7607,
+          "end_ms": 8011
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "el Principio del Detector",
+      "start_ms": 8023,
+      "end_ms": 9261,
+      "words": [
+        {
+          "index": 24,
+          "word": "el",
+          "start_ms": 8023,
+          "end_ms": 8121
+        },
+        {
+          "index": 25,
+          "word": "Principio",
+          "start_ms": 8134,
+          "end_ms": 8636
+        },
+        {
+          "index": 26,
+          "word": "del",
+          "start_ms": 8648,
+          "end_ms": 8783
+        },
+        {
+          "index": 27,
+          "word": "Detector",
+          "start_ms": 8795,
+          "end_ms": 9261
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "de Humo de Randolph",
+      "start_ms": 9273,
+      "end_ms": 10205,
+      "words": [
+        {
+          "index": 28,
+          "word": "de",
+          "start_ms": 9273,
+          "end_ms": 9384
+        },
+        {
+          "index": 29,
+          "word": "Humo",
+          "start_ms": 9396,
+          "end_ms": 9629
+        },
+        {
+          "index": 30,
+          "word": "de",
+          "start_ms": 9641,
+          "end_ms": 9739
+        },
+        {
+          "index": 31,
+          "word": "Randolph",
+          "start_ms": 9751,
+          "end_ms": 10205
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Nesse tu amígdala prefiere",
+      "start_ms": 10217,
+      "end_ms": 11710,
+      "words": [
+        {
+          "index": 32,
+          "word": "Nesse",
+          "start_ms": 10217,
+          "end_ms": 10585
+        },
+        {
+          "index": 33,
+          "word": "tu",
+          "start_ms": 10680,
+          "end_ms": 10779
+        },
+        {
+          "index": 34,
+          "word": "amígdala",
+          "start_ms": 10791,
+          "end_ms": 11293
+        },
+        {
+          "index": 35,
+          "word": "prefiere",
+          "start_ms": 11306,
+          "end_ms": 11710
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "disparar mil falsas alarmas",
+      "start_ms": 11722,
+      "end_ms": 13389,
+      "words": [
+        {
+          "index": 36,
+          "word": "disparar",
+          "start_ms": 11722,
+          "end_ms": 12212
+        },
+        {
+          "index": 37,
+          "word": "mil",
+          "start_ms": 12225,
+          "end_ms": 12433
+        },
+        {
+          "index": 38,
+          "word": "falsas",
+          "start_ms": 12445,
+          "end_ms": 12874
+        },
+        {
+          "index": 39,
+          "word": "alarmas",
+          "start_ms": 12886,
+          "end_ms": 13389
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "antes que ignorar un",
+      "start_ms": 13401,
+      "end_ms": 14492,
+      "words": [
+        {
+          "index": 40,
+          "word": "antes",
+          "start_ms": 13401,
+          "end_ms": 13756
+        },
+        {
+          "index": 41,
+          "word": "que",
+          "start_ms": 13769,
+          "end_ms": 13891
+        },
+        {
+          "index": 42,
+          "word": "ignorar",
+          "start_ms": 13904,
+          "end_ms": 14357
+        },
+        {
+          "index": 43,
+          "word": "un",
+          "start_ms": 14369,
+          "end_ms": 14492
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "text": "solo peligro real Esa",
+      "start_ms": 14504,
+      "end_ms": 16066,
+      "words": [
+        {
+          "index": 44,
+          "word": "solo",
+          "start_ms": 14504,
+          "end_ms": 14810
+        },
+        {
+          "index": 45,
+          "word": "peligro",
+          "start_ms": 14823,
+          "end_ms": 15276
+        },
+        {
+          "index": 46,
+          "word": "real",
+          "start_ms": 15288,
+          "end_ms": 15693
+        },
+        {
+          "index": 47,
+          "word": "Esa",
+          "start_ms": 15785,
+          "end_ms": 16066
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "text": "primera oleada de adrenalina",
+      "start_ms": 16079,
+      "end_ms": 17525,
+      "words": [
+        {
+          "index": 48,
+          "word": "primera",
+          "start_ms": 16079,
+          "end_ms": 16446
+        },
+        {
+          "index": 49,
+          "word": "oleada",
+          "start_ms": 16459,
+          "end_ms": 16790
+        },
+        {
+          "index": 50,
+          "word": "de",
+          "start_ms": 16802,
+          "end_ms": 16912
+        },
+        {
+          "index": 51,
+          "word": "adrenalina",
+          "start_ms": 16924,
+          "end_ms": 17525
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "text": "sube y cae en",
+      "start_ms": 17537,
+      "end_ms": 18395,
+      "words": [
+        {
+          "index": 52,
+          "word": "sube",
+          "start_ms": 17537,
+          "end_ms": 17880
+        },
+        {
+          "index": 53,
+          "word": "y",
+          "start_ms": 17892,
+          "end_ms": 17990
+        },
+        {
+          "index": 54,
+          "word": "cae",
+          "start_ms": 18003,
+          "end_ms": 18285
+        },
+        {
+          "index": 55,
+          "word": "en",
+          "start_ms": 18297,
+          "end_ms": 18395
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "text": "minuto y medio si",
+      "start_ms": 18407,
+      "end_ms": 19461,
+      "words": [
+        {
+          "index": 56,
+          "word": "minuto",
+          "start_ms": 18407,
+          "end_ms": 18836
+        },
+        {
+          "index": 57,
+          "word": "y",
+          "start_ms": 18848,
+          "end_ms": 18922
+        },
+        {
+          "index": 58,
+          "word": "medio",
+          "start_ms": 18934,
+          "end_ms": 19277
+        },
+        {
+          "index": 59,
+          "word": "si",
+          "start_ms": 19290,
+          "end_ms": 19461
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "text": "no la alimentas El",
+      "start_ms": 19473,
+      "end_ms": 20764,
+      "words": [
+        {
+          "index": 60,
+          "word": "no",
+          "start_ms": 19473,
+          "end_ms": 19657
+        },
+        {
+          "index": 61,
+          "word": "la",
+          "start_ms": 19669,
+          "end_ms": 19780
+        },
+        {
+          "index": 62,
+          "word": "alimentas",
+          "start_ms": 19792,
+          "end_ms": 20490
+        },
+        {
+          "index": 63,
+          "word": "El",
+          "start_ms": 20580,
+          "end_ms": 20764
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "text": "verdadero problema es el",
+      "start_ms": 20776,
+      "end_ms": 21977,
+      "words": [
+        {
+          "index": 64,
+          "word": "verdadero",
+          "start_ms": 20776,
+          "end_ms": 21279
+        },
+        {
+          "index": 65,
+          "word": "problema",
+          "start_ms": 21291,
+          "end_ms": 21732
+        },
+        {
+          "index": 66,
+          "word": "es",
+          "start_ms": 21744,
+          "end_ms": 21879
+        },
+        {
+          "index": 67,
+          "word": "el",
+          "start_ms": 21891,
+          "end_ms": 21977
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "text": "segundo disparo cuando empiezas",
+      "start_ms": 21989,
+      "end_ms": 23658,
+      "words": [
+        {
+          "index": 68,
+          "word": "segundo",
+          "start_ms": 21989,
+          "end_ms": 22369
+        },
+        {
+          "index": 69,
+          "word": "disparo",
+          "start_ms": 22382,
+          "end_ms": 22859
+        },
+        {
+          "index": 70,
+          "word": "cuando",
+          "start_ms": 22948,
+          "end_ms": 23168
+        },
+        {
+          "index": 71,
+          "word": "empiezas",
+          "start_ms": 23180,
+          "end_ms": 23658
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "text": "a pelear contra lo",
+      "start_ms": 23671,
+      "end_ms": 24516,
+      "words": [
+        {
+          "index": 72,
+          "word": "a",
+          "start_ms": 23671,
+          "end_ms": 23721
+        },
+        {
+          "index": 73,
+          "word": "pelear",
+          "start_ms": 23732,
+          "end_ms": 24100
+        },
+        {
+          "index": 74,
+          "word": "contra",
+          "start_ms": 24112,
+          "end_ms": 24406
+        },
+        {
+          "index": 75,
+          "word": "lo",
+          "start_ms": 24418,
+          "end_ms": 24516
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "text": "que sientes y preguntas",
+      "start_ms": 24528,
+      "end_ms": 25742,
+      "words": [
+        {
+          "index": 76,
+          "word": "que",
+          "start_ms": 24528,
+          "end_ms": 24639
+        },
+        {
+          "index": 77,
+          "word": "sientes",
+          "start_ms": 24651,
+          "end_ms": 25104
+        },
+        {
+          "index": 78,
+          "word": "y",
+          "start_ms": 25117,
+          "end_ms": 25167
+        },
+        {
+          "index": 79,
+          "word": "preguntas",
+          "start_ms": 25178,
+          "end_ms": 25742
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "text": "y si no se",
+      "start_ms": 25754,
+      "end_ms": 26269,
+      "words": [
+        {
+          "index": 80,
+          "word": "y",
+          "start_ms": 25754,
+          "end_ms": 25815
+        },
+        {
+          "index": 81,
+          "word": "si",
+          "start_ms": 25828,
+          "end_ms": 25975
+        },
+        {
+          "index": 82,
+          "word": "no",
+          "start_ms": 25987,
+          "end_ms": 26134
+        },
+        {
+          "index": 83,
+          "word": "se",
+          "start_ms": 26146,
+          "end_ms": 26269
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "text": "me quita y si",
+      "start_ms": 26281,
+      "end_ms": 27105,
+      "words": [
+        {
+          "index": 84,
+          "word": "me",
+          "start_ms": 26281,
+          "end_ms": 26391
+        },
+        {
+          "index": 85,
+          "word": "quita",
+          "start_ms": 26404,
+          "end_ms": 26783
+        },
+        {
+          "index": 86,
+          "word": "y",
+          "start_ms": 26872,
+          "end_ms": 26946
+        },
+        {
+          "index": 87,
+          "word": "si",
+          "start_ms": 26958,
+          "end_ms": 27105
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "text": "pierdo el control Ese",
+      "start_ms": 27118,
+      "end_ms": 28396,
+      "words": [
+        {
+          "index": 88,
+          "word": "pierdo",
+          "start_ms": 27118,
+          "end_ms": 27461
+        },
+        {
+          "index": 89,
+          "word": "el",
+          "start_ms": 27473,
+          "end_ms": 27547
+        },
+        {
+          "index": 90,
+          "word": "control",
+          "start_ms": 27559,
+          "end_ms": 28037
+        },
+        {
+          "index": 91,
+          "word": "Ese",
+          "start_ms": 28126,
+          "end_ms": 28396
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "text": "diálogo vuelve a presionar",
+      "start_ms": 28408,
+      "end_ms": 29670,
+      "words": [
+        {
+          "index": 92,
+          "word": "diálogo",
+          "start_ms": 28408,
+          "end_ms": 28849
+        },
+        {
+          "index": 93,
+          "word": "vuelve",
+          "start_ms": 28862,
+          "end_ms": 29143
+        },
+        {
+          "index": 94,
+          "word": "a",
+          "start_ms": 29156,
+          "end_ms": 29206
+        },
+        {
+          "index": 95,
+          "word": "presionar",
+          "start_ms": 29205,
+          "end_ms": 29670
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "text": "el botón de pánico",
+      "start_ms": 29683,
+      "end_ms": 30626,
+      "words": [
+        {
+          "index": 96,
+          "word": "el",
+          "start_ms": 29683,
+          "end_ms": 29768
+        },
+        {
+          "index": 97,
+          "word": "botón",
+          "start_ms": 29781,
+          "end_ms": 30087
+        },
+        {
+          "index": 98,
+          "word": "de",
+          "start_ms": 30099,
+          "end_ms": 30185
+        },
+        {
+          "index": 99,
+          "word": "pánico",
+          "start_ms": 30197,
+          "end_ms": 30626
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "text": "una y otra vez",
+      "start_ms": 30639,
+      "end_ms": 31680,
+      "words": [
+        {
+          "index": 100,
+          "word": "una",
+          "start_ms": 30639,
+          "end_ms": 30908
+        },
+        {
+          "index": 101,
+          "word": "y",
+          "start_ms": 30920,
+          "end_ms": 31043
+        },
+        {
+          "index": 102,
+          "word": "otra",
+          "start_ms": 31055,
+          "end_ms": 31276
+        },
+        {
+          "index": 103,
+          "word": "vez",
+          "start_ms": 31288,
+          "end_ms": 31680
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "text": "Si quieres conocer la",
+      "start_ms": 31770,
+      "end_ms": 32909,
+      "words": [
+        {
+          "index": 104,
+          "word": "Si",
+          "start_ms": 31770,
+          "end_ms": 32015
+        },
+        {
+          "index": 105,
+          "word": "quieres",
+          "start_ms": 32027,
+          "end_ms": 32358
+        },
+        {
+          "index": 106,
+          "word": "conocer",
+          "start_ms": 32370,
+          "end_ms": 32799
+        },
+        {
+          "index": 107,
+          "word": "la",
+          "start_ms": 32811,
+          "end_ms": 32909
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "text": "regla de los cinco",
+      "start_ms": 32922,
+      "end_ms": 33792,
+      "words": [
+        {
+          "index": 108,
+          "word": "regla",
+          "start_ms": 32922,
+          "end_ms": 33240
+        },
+        {
+          "index": 109,
+          "word": "de",
+          "start_ms": 33253,
+          "end_ms": 33363
+        },
+        {
+          "index": 110,
+          "word": "los",
+          "start_ms": 33375,
+          "end_ms": 33498
+        },
+        {
+          "index": 111,
+          "word": "cinco",
+          "start_ms": 33510,
+          "end_ms": 33792
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "text": "minutos que apaga este",
+      "start_ms": 33804,
+      "end_ms": 34932,
+      "words": [
+        {
+          "index": 112,
+          "word": "minutos",
+          "start_ms": 33804,
+          "end_ms": 34258
+        },
+        {
+          "index": 113,
+          "word": "que",
+          "start_ms": 34270,
+          "end_ms": 34368
+        },
+        {
+          "index": 114,
+          "word": "apaga",
+          "start_ms": 34380,
+          "end_ms": 34711
+        },
+        {
+          "index": 115,
+          "word": "este",
+          "start_ms": 34723,
+          "end_ms": 34932
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "text": "ciclo toca el video",
+      "start_ms": 34944,
+      "end_ms": 36108,
+      "words": [
+        {
+          "index": 116,
+          "word": "ciclo",
+          "start_ms": 34944,
+          "end_ms": 35348
+        },
+        {
+          "index": 117,
+          "word": "toca",
+          "start_ms": 35434,
+          "end_ms": 35679
+        },
+        {
+          "index": 118,
+          "word": "el",
+          "start_ms": 35691,
+          "end_ms": 35765
+        },
+        {
+          "index": 119,
+          "word": "video",
+          "start_ms": 35777,
+          "end_ms": 36108
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "text": "relacionado",
+      "start_ms": 36120,
+      "end_ms": 36868,
+      "words": [
+        {
+          "index": 120,
+          "word": "relacionado",
+          "start_ms": 36120,
+          "end_ms": 36868
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Miniatura YouTube 16:9 — reel-oso-blanco</title>
+  <style>
+    @font-face {
+      font-family: "Inter";
+      src: url("/__fonts__/Inter-700.woff2") format("woff2");
+      font-weight: 700;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("/__fonts__/JetBrainsMono-700.woff2") format("woff2");
+      font-weight: 700;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #0a0b0e;
+      font-family: "Inter", sans-serif;
+    }
+    .canvas { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+    .bg-art {
+      position: absolute;
+      inset: 0;
+      width: 1280px;
+      height: 720px;
+      object-fit: cover;
+      object-position: center center;
+    }
+    .scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        rgba(10, 11, 14, 0.96) 0%,
+        rgba(10, 11, 14, 0.88) 38%,
+        rgba(10, 11, 14, 0.25) 58%,
+        rgba(10, 11, 14, 0.04) 100%
+      );
+    }
+    .frame {
+      position: absolute;
+      inset: 28px;
+      border: 1px solid rgba(212, 163, 89, 0.2);
+      pointer-events: none;
+    }
+    .stack {
+      position: absolute;
+      left: 78px;
+      top: 90px;
+      width: 620px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .kicker {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #d4a359;
+      background: rgba(18, 20, 27, 0.94);
+      border: 1px solid rgba(212, 163, 89, 0.5);
+      padding: 8px 16px;
+      border-radius: 4px;
+      margin-bottom: 24px;
+    }
+    .hero-top {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 92px;
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      color: #f2efe9;
+      text-shadow: 0 10px 30px rgba(0, 0, 0, 0.95);
+    }
+    .hero-bot {
+      font-family: "Inter", sans-serif;
+      font-weight: 700;
+      font-size: 108px;
+      line-height: 0.92;
+      letter-spacing: -0.04em;
+      color: #ef4444;
+      margin-top: 8px;
+      text-shadow: 0 12px 34px rgba(0, 0, 0, 0.96), 0 0 42px rgba(239, 68, 68, 0.36);
+    }
+    .stamp {
+      margin-top: 32px;
+      background: #eae4d3;
+      color: #14171d;
+      border-left: 10px solid #c93b3b;
+      padding: 14px 22px;
+      border-radius: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 25px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.85);
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <img class="bg-art" src="bg-16x9.jpg" alt="" />
+    <div class="scrim"></div>
+    <div class="frame"></div>
+    <div class="stack">
+      <div class="kicker">PRUEBA EN VIVO · 5S</div>
+      <div class="hero-top">NO PIENSES</div>
+      <div class="hero-bot">EN EL OSO</div>
+      <div class="stamp">WEGNER 1987 · REBOTE MENTAL</div>
+    </div>
+  </div>
+</body>
+</html>
