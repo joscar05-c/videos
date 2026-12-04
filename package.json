@@ -9,13 +9,10 @@
     "catalog": ".venv\\Scripts\\python.exe studio/style_catalog.py",
     "qa": ".venv\\Scripts\\python.exe studio/qa_check.py",
     "thumb": "node studio/render_thumbnail.mjs",
+    "cal": ".venv\\Scripts\\python.exe studio/calendar_app.py",
     "cal:scan": ".venv\\Scripts\\python.exe studio/publishing_calendar.py scan",
     "cal:plan": ".venv\\Scripts\\python.exe studio/publishing_calendar.py auto-plan",
-    "cal:status": ".venv\\Scripts\\python.exe studio/publishing_calendar.py status",
-    "yt:check": ".venv\\Scripts\\python.exe studio/youtube_upload.py --auth-check",
-    "yt:dry": ".venv\\Scripts\\python.exe studio/youtube_upload.py --upload-scheduled --dry-run",
-    "yt:upload": ".venv\\Scripts\\python.exe studio/youtube_upload.py --upload-scheduled",
-    "yt:sync": ".venv\\Scripts\\python.exe studio/youtube_upload.py --sync"
+    "cal:status": ".venv\\Scripts\\python.exe studio/publishing_calendar.py status"
   },
   "dependencies": {
     "hyperframes": "^0.9.83"

@@ -26,12 +26,12 @@ PROJECTS_DIR = ROOT_DIR / "projects"
 RENDERS_DIR = ROOT_DIR / "renders"
 
 STATUS_LABELS = {
-    "draft_in_progress": "Falta producir",
+    "draft_in_progress": "En producción",
     "ready": "Listo (sin fecha)",
-    "scheduled_local": "Agendado local",
-    "uploaded_private": "Subido (Privado)",
-    "scheduled_youtube": "Programado YT",
-    "published": "Publicado YT",
+    "scheduled_local": "Por subir (Agendado)",
+    "uploaded_private": "Subido en Privado",
+    "scheduled_youtube": "Programado en plataforma",
+    "published": "Ya publicado",
 }
 
 PROTECTED_STATUSES = {"scheduled_local", "uploaded_private", "scheduled_youtube", "published"}
@@ -161,6 +161,23 @@ def parse_publishing_kit(kit_path: Path) -> dict[str, Any]:
             if quote_lines:
                 pinned_comment = strip_md("\n".join(quote_lines).rstrip("."))
 
+    reel_caption = None
+    m_cap = re.search(r"^#{2,3}\s+.*Caption\s+corto.*$", text, flags=re.IGNORECASE | re.MULTILINE)
+    if m_cap:
+        cap_lines: list[str] = []
+        for ln in text[m_cap.end():].splitlines():
+            s = ln.strip()
+            if not s and not cap_lines:
+                continue
+            if s.startswith(">"):
+                cap_lines.append(re.sub(r"^>\s*", "", s))
+            elif cap_lines:
+                break
+            elif s.startswith("#") or s.startswith("---"):
+                break
+        if cap_lines:
+            reel_caption = "\n".join(cap_lines).strip()
+
     bridge_offset_hours: int | None = None
     bridge_hint: str | None = None
     m_role = re.search(r"\*\*Rol en la Trilogía.*?\*\*\s*(.+)$", text, flags=re.IGNORECASE | re.MULTILINE)
@@ -181,6 +198,7 @@ def parse_publishing_kit(kit_path: Path) -> dict[str, Any]:
         "description": description,
         "tags": tags,
         "pinned_comment": pinned_comment,
+        "reel_caption": reel_caption,
         "bridge_offset_hours": bridge_offset_hours,
         "bridge_hint": bridge_hint,
         "metadata_source": "publishing-kit.md",
@@ -214,6 +232,7 @@ def parse_storyboard_fallback(sb_path: Path, slug: str) -> dict[str, Any]:
         "description": None,
         "tags": [],
         "pinned_comment": None,
+        "reel_caption": None,
         "bridge_offset_hours": None,
         "bridge_hint": None,
         "metadata_source": "storyboard.md (parcial)",
@@ -338,6 +357,7 @@ def scan_project_entry(
         "description": meta["description"],
         "tags": meta["tags"],
         "pinned_comment": meta["pinned_comment"],
+        "reel_caption": meta.get("reel_caption"),
         "bridge_offset_hours": meta["bridge_offset_hours"],
         "bridge_hint": meta["bridge_hint"],
         "metadata_source": meta["metadata_source"],
@@ -431,10 +451,24 @@ def cmd_scan(calendar_path: Path, dashboard_path: Path) -> dict[str, Any]:
         else:
             status = "ready" if fresh["is_ready"] else "draft_in_progress"
 
+        prev_platforms = prev.get("platforms") or {}
+        platforms = {
+            k: {
+                "done": bool((prev_platforms.get(k) or {}).get("done", False)),
+                "url": str((prev_platforms.get(k) or {}).get("url", "")),
+            }
+            for k in ("youtube", "instagram", "tiktok")
+        }
+        if (prev.get("youtube") or {}).get("url") and not platforms["youtube"]["url"]:
+            platforms["youtube"]["url"] = prev["youtube"]["url"]
+            platforms["youtube"]["done"] = True
+
         item = {
             **fresh,
             "status": status,
             "scheduled_for": prev.get("scheduled_for"),
+            "selected_title_variant": prev.get("selected_title_variant", 0),
+            "platforms": platforms,
             "youtube": prev.get("youtube", {}),
             "notes": prev.get("notes", ""),
         }

@@ -23,7 +23,7 @@
       72
     ]
   },
-  "updated_at": "2026-11-29T23:44:23-05:00",
+  "updated_at": "2026-11-29T23:53:42-05:00",
   "items": [
     {
       "id": "demo-efecto-zeigarnik-short",
@@ -39,6 +39,7 @@
       "description": null,
       "tags": [],
       "pinned_comment": null,
+      "reel_caption": null,
       "bridge_offset_hours": null,
       "bridge_hint": null,
       "metadata_source": "storyboard.md (parcial)",
@@ -65,6 +66,21 @@
       "is_ready": false,
       "status": "draft_in_progress",
       "scheduled_for": null,
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -82,6 +98,7 @@
       "description": null,
       "tags": [],
       "pinned_comment": null,
+      "reel_caption": null,
       "bridge_offset_hours": null,
       "bridge_hint": null,
       "metadata_source": "storyboard.md (parcial)",
@@ -108,6 +125,21 @@
       "is_ready": false,
       "status": "draft_in_progress",
       "scheduled_for": null,
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -141,6 +173,7 @@
         "psicologia del comportamiento"
       ],
       "pinned_comment": "Pregunta rápida para debatir con honestidad:\nSi hubieras entrado ese día en Yale por $4, sin saber el truco y con alguien en bata blanca repitiendo \"yo asumo toda la responsabilidad\"...\n👉 ¿En qué momento exacto te habrías levantado de la silla: 75V (primer quejido), 150V (cuando Wallace pide salir) o 300V (golpes en la pared)?",
+      "reel_caption": null,
       "bridge_offset_hours": null,
       "bridge_hint": null,
       "metadata_source": "publishing-kit.md",
@@ -163,6 +196,21 @@
       "is_ready": true,
       "status": "scheduled_local",
       "scheduled_for": "2026-12-01T18:00:00-05:00",
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -196,6 +244,7 @@
         "trilogia milgram 3d"
       ],
       "pinned_comment": "Dato perturbador que casi nadie nota: a los **150 voltios**, el actor gritaba *\"¡Sáquenme de aquí, sufro del corazón!\"*… y aun así la mayoría siguió subiendo hasta **450V** solo porque el hombre de bata gris dijo *\"El experimento requiere que usted continúe\"*. ¿Crees que hoy somos más libres o más obedientes que en 1961? 👇 *(Documental completo de 6 min fijado arriba en el botón de Video Relacionado)*",
+      "reel_caption": "Cruzamos en 3D la pared falsa del sótano de Yale en 1961: nadie recibió jamás una descarga, pero el 65% obedeció hasta el final. Mira el caso completo en nuestro canal. `#psicologia` `#milgram` `#conductahumana` `#experimentos` `#psicologiaoscura`",
       "bridge_offset_hours": 0,
       "bridge_hint": "Día 0",
       "metadata_source": "publishing-kit.md",
@@ -218,6 +267,21 @@
       "is_ready": true,
       "status": "scheduled_local",
       "scheduled_for": "2026-12-01T18:30:00-05:00",
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -250,6 +314,7 @@
         "shorts de psicologia"
       ],
       "pinned_comment": "La regla de los **+15 voltios** explica casi toda manipulación moderna: si ya aceptaste el paso 14 (210V), detenerte en el paso 15 (225V) te obliga a admitir que los 14 anteriores estuvieron mal. ¿En qué situación cotidiana te costó más decir *\"hasta aquí\"* a tiempo? 👇 *(En el Video Relacionado de arriba analizamos el experimento completo minuto a minuto)*",
+      "reel_caption": "Desarmamos en 3D el generador de descargas de Stanley Milgram: por dentro ni siquiera tenía transformador de alto voltaje, pero sus 30 palancas de +15V crearon la trampa perfecta. Documental completo en el perfil. `#psicologia` `#milgram` `#manipulacion` `#sesgoscognitivos` `#ingenieria3d`",
       "bridge_offset_hours": 24,
       "bridge_hint": "+24 h",
       "metadata_source": "publishing-kit.md",
@@ -272,6 +337,21 @@
       "is_ready": true,
       "status": "scheduled_local",
       "scheduled_for": "2026-12-02T18:30:00-05:00",
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -304,6 +384,7 @@
         "shorts psicologia"
       ],
       "pinned_comment": "La lección más luminosa de toda la psicología social: **el miedo es contagioso, pero el coraje lo es todavía más**. Solos, 26 de 40 cedieron; con dos aliados diciendo *\"No\"*, 36 de 40 se liberaron. Comparte este Short con esa persona que nunca tiene miedo de ser la primera en hablar. 👇 *(Las 19 variaciones completas están en el Video Relacionado de arriba)*",
+      "reel_caption": "40 psiquiatras apostaron que menos del 1% llegaría al interruptor final en Yale: solos obedeció el 65%, pero cuando 2 compañeros dijeron «NO», el 90% se rebeló al instante. La valentía también se contagia. `#psicologia` `#milgram` `#liderazgo` `#conductahumana` `#psicologiasocial`",
       "bridge_offset_hours": 72,
       "bridge_hint": "+72 h",
       "metadata_source": "publishing-kit.md",
@@ -326,6 +407,21 @@
       "is_ready": true,
       "status": "scheduled_local",
       "scheduled_for": "2026-12-04T18:30:00-05:00",
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     },
@@ -340,7 +436,7 @@
         "La Trampa Mental Que Se Activa Cada Vez Que Evitas Lo Incómodo",
         "El Experimento del Oso Blanco Que Explica Toda Tu Ansiedad"
       ],
-      "description": "¿Por qué intentar calmarte a la fuerza o evitar lo que te incomoda termina multiplicando tu ansiedad al día siguiente?\n\nEn este documental de psicología cognitiva y neurociencia desmontamos la paradoja del control emocional: desde el famoso experimento del \"oso blanco\" de Daniel Wegner en 1987 hasta el refuerzo negativo de la evitación experiencial, el Principio del Detector de Humo de Randolph Nesse y la regla biológica de los 90 segundos. Al final descubrirás 3 ajustes concretos respaldados por la terapia de exposición y aceptación (ACT) para desactivar la falsa alarma sin fingir calma.\n\n⏱️ CAPÍTULOS\n00:00 La prueba del oso blanco (y la trampa del alivio rápido)\n00:50 El experimento de Daniel Wegner (1987) y los procesos irónicos\n02:08 Refuerzo negativo: cómo escapar construye una jaula invisible\n03:23 El Detector de Humo (Randolph Nesse) y la ola de 90 segundos\n04:42 3 ajustes científicos para romper el ciclo sin pelear contra ti\n\n📚 FUENTES Y REFERENCIAS ACADÉMICAS\n• Wegner, D. M., Schneider, D. J., Carter, S. R., & White, T. L. (1987). Paradoxical effects of thought suppression. Journal of Personality and Social Psychology, 53(1), 5–13.\n• Wegner, D. M. (1994). Ironic processes of mental control. Psychological Review, 101(1), 34–52.\n• Nesse, R. M. (2005). Natural selection and the regulation of defensive responses: A signal detection analysis of the smoke detector principle. Evolution and Human Behavior, 26(1), 88–105.\n• Lieberman, M. D., et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421–428.\n• Craske, M. G., et al. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy, 58, 10–23.\n• Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment Therapy (ACT).\n\n💬 Cuéntame abajo: ¿cuál es la situación que más has evitado últimamente buscando \"estar tranquilo\" y terminó pesándote más? Te leo en los comentarios.\n\n🔔 Suscríbete y activa la campana para el próximo episodio: ¿por qué la ansiedad espera justo a que apagues la luz a las 3:00 AM?\n\n⚠️ Nota: Este contenido es divulgación científica y educativa; no sustituye evaluación ni tratamiento psicológico o médico profesional.\n\n#Psicologia #Ansiedad #Neurociencia #PsicologiaCognitiva #SaludMental",
+      "description": "¿Por qué intentar calmarte a la fuerza o evitar lo que te incomoda termina multiplicando tu ansiedad al día siguiente?\n\nEn este documental de psicología cognitiva y neurociencia desmontamos la paradoja del control emocional: desde el famoso experimento del \"oso blanco\" de Daniel Wegner en 1987 hasta el refuerzo negativo de la evitación experiencial, el Principio del Detector de Humo de Randolph Nesse y la regla biológica de los 90 segundos. Al final descubrirás 3 ajustes concretos respaldados por la terapia de exposición y aceptación (ACT) para desactivar la falsa alarma sin fingir calma.\n\n⏱️ CAPÍTULOS\n00:00 La prueba del oso blanco (y la trampa del alivio rápido)\n00:50 El experimento de Daniel Wegner (1987) y los procesos irónicos\n02:08 Refuerzo negativo: cómo escapar construye una jaula invisible\n03:24 El Detector de Humo (Randolph Nesse) y la ola de 90 segundos\n04:42 3 ajustes científicos para romper el ciclo sin pelear contra ti\n\n📚 FUENTES Y REFERENCIAS ACADÉMICAS\n• Wegner, D. M., Schneider, D. J., Carter, S. R., & White, T. L. (1987). Paradoxical effects of thought suppression. Journal of Personality and Social Psychology, 53(1), 5–13.\n• Wegner, D. M. (1994). Ironic processes of mental control. Psychological Review, 101(1), 34–52.\n• Nesse, R. M. (2005). Natural selection and the regulation of defensive responses: A signal detection analysis of the smoke detector principle. Evolution and Human Behavior, 26(1), 88–105.\n• Lieberman, M. D., et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421–428.\n• Craske, M. G., et al. (2014). Maximizing exposure therapy: An inhibitory learning approach. Behaviour Research and Therapy, 58, 10–23.\n• Hayes, S. C., Strosahl, K. D., & Wilson, K. G. (2012). Acceptance and Commitment Therapy (ACT).\n\n💬 Cuéntame abajo: ¿cuál es la situación que más has evitado últimamente buscando \"estar tranquilo\" y terminó pesándote más? Te leo en los comentarios.\n\n🔔 Suscríbete y activa la campana para el próximo episodio: ¿por qué la ansiedad espera justo a que apagues la luz a las 3:00 AM?\n\n⚠️ Nota: Este contenido es divulgación científica y educativa; no sustituye evaluación ni tratamiento psicológico o médico profesional.\n\n#Psicologia #Ansiedad #Neurociencia #PsicologiaCognitiva #SaludMental",
       "tags": [
         "paradoja de la ansiedad",
         "por que vuelve la ansiedad",
@@ -362,25 +458,44 @@
         "control mental ironico"
       ],
       "pinned_comment": "Hagamos la prueba del minuto 0:00 aquí abajo 👇\nCuando te dije *\"no pienses en un oso blanco\"*, ¿cuántos segundos aguantaste antes de verlo?\nY si te animas: ¿qué pequeña situación incómoda vas a sostener **5 minutos más** esta semana sin sacar el teléfono ni escapar?",
+      "reel_caption": "Cuanto más intentas apagar la ansiedad a la fuerza, más fuerte vuelve. 🧠🔴\nEn 1987 un experimento con un oso blanco demostró por qué tu cerebro te sabotea cada vez que huyes del malestar… y los 3 ajustes científicos para romper el ciclo.\n👉 Video completo de 6 min en el canal (link en el video relacionado).",
       "bridge_offset_hours": null,
       "bridge_hint": null,
       "metadata_source": "publishing-kit.md",
       "files": {
         "project_dir": "projects/paradoja-evitacion-ansiedad",
         "render_dir": "renders/paradoja-evitacion-ansiedad",
-        "video_mp4": null,
+        "video_mp4": "renders/paradoja-evitacion-ansiedad/paradoja-evitacion-ansiedad-completo-16x9.mp4",
         "thumb_16x9_jpg": "renders/paradoja-evitacion-ansiedad/thumb-16x9.jpg",
         "thumb_9x16_jpg": "renders/paradoja-evitacion-ansiedad/thumb-9x16.jpg",
-        "srt": null,
+        "srt": "projects/paradoja-evitacion-ansiedad/subtitles-completo.srt",
         "publishing_kit": "projects/paradoja-evitacion-ansiedad/publishing-kit.md"
       },
-      "media": {},
-      "missing": [
-        "video_mp4"
-      ],
-      "is_ready": false,
-      "status": "draft_in_progress",
+      "media": {
+        "size_mb": 24.11,
+        "duration_sec": 360.37,
+        "width": 1920,
+        "height": 1080
+      },
+      "missing": [],
+      "is_ready": true,
+      "status": "ready",
       "scheduled_for": null,
+      "selected_title_variant": 0,
+      "platforms": {
+        "youtube": {
+          "done": false,
+          "url": ""
+        },
+        "instagram": {
+          "done": false,
+          "url": ""
+        },
+        "tiktok": {
+          "done": false,
+          "url": ""
+        }
+      },
       "youtube": {},
       "notes": ""
     }

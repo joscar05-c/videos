@@ -17,8 +17,7 @@ Este repositorio es un **estudio local de producción de videos faceless para el
   - `studio/style_catalog.py` — Buscador unificado de estilos propios (`styles/`) y estilos `lemo-opuscar`.
   - `studio/qa_check.py` — Auditoría automática vía `ffprobe` (resolución, FPS, códec, audio y duración).
   - `studio/render_thumbnail.mjs` — Renderizador CPU local (Puppeteer + Sharp) de miniaturas HTML/CSS/SVG a `1280×720` (`16:9`) y `1080×1920` (`9:16`) en PNG y JPG `< 2 MB`, con guías de zona segura.
-  - `studio/publishing_calendar.py` + `studio/dashboard.py` — Escáner de proyectos/renders, extractor de `publishing-kit.md`, planificador automático de fechas y generador del panel visual `channels/psicologia/calendario.html` respaldado en `channels/psicologia/publishing-calendar.json`.
-  - `studio/youtube_upload.py` — Subida automatizada a YouTube (YouTube Data API v3, OAuth2 gratis) como `Programado` (`publishAt`) o `Privado`, con miniatura, descripción SEO, etiquetas, subtítulos `.srt` y sincronización de vistas/estados (`--sync`).
+  - `studio/publishing_calendar.py` + `studio/dashboard.py` + `studio/calendar_app.py` — Escáner de proyectos/renders, extractor de `publishing-kit.md`, planificador de fechas y calendario web interactivo (`npm run cal` / `channels/psicologia/calendario.html`) respaldado en `channels/psicologia/publishing-calendar.json` para controlar qué falta por producir, qué toca subir y qué ya se subió manualmente.
 - `styles/` — Estilos propios listos para usar (`dark-psychology-noir`, `mind-whiteboard-explainer`, `clinical-case-documentary`).
 - `channels/psicologia/` — Perfil del canal (`channel-profile.json`), backlog (`ideas-backlog.md`), calendario de publicaciones (`publishing-calendar.json`) y tablero visual (`calendario.html`).
 
